@@ -45,6 +45,28 @@ window.CONTENIDO = {
    "mision": "M2-mision"
   },
   {
+   "id": "M3",
+   "titulo": "IA responsable y derechos",
+   "ilus": "dimensiones",
+   "bajada": "Sesgos, transparencia, datos personales y supervisión humana.",
+   "mision_tras": "M3.3b",
+   "lecciones": [
+    "M3.1a",
+    "M3.1b",
+    "M3.2a",
+    "M3.2b",
+    "M3.2c",
+    "M3.3a",
+    "M3.3b",
+    "M3.4a",
+    "M3.5a",
+    "M3.5b",
+    "M3.6a",
+    "M3.6b"
+   ],
+   "mision": "M3-mision"
+  },
+  {
    "id": "M7.1",
    "titulo": "Que no te engañen: IA y ciberseguridad básica",
    "ilus": "faro",
@@ -2685,6 +2707,1345 @@ window.CONTENIDO = {
     "nota": ""
    }
   },
+  "M3.1a": {
+   "id": "M3.1a",
+   "titulo": "El Estado decide sobre derechos",
+   "explicacion": [
+    {
+     "t": "El Estado toma decisiones que afectan derechos: prestaciones sociales, sanciones, permisos, inspecciones."
+    },
+    {
+     "t": "Si una empresa usa IA para elegir a quién contratar, se puede evitar postularse ahí. Cuando la usa un gobierno, las personas no tienen opción. (ASO, cap. 1)"
+    },
+    {
+     "t": "Por eso la vara es más alta: el Estado tiene que poder explicar sus decisiones, corregirlas y responder por ellas. La Estrategia Nacional de IA pide que la información sobre los sistemas permita a las personas afectadas impugnar los resultados. (ENIA, principio 6)"
+    },
+    {
+     "t": "La recomendación de la OCDE pide dar a quienes resultan perjudicados por un sistema de IA información que les permita cuestionar el resultado. (OCDE, 1.3)"
+    },
+    {
+     "t": "La responsabilidad por lo que hace un sistema de IA en el Estado es del organismo que lo usa, no de la máquina. (UKPB; ENIA, principio 7)"
+    }
+   ],
+   "ejemplo": {
+    "F": "un sistema prioriza qué comercios inspeccionar. Si siempre manda inspectores a los mismos barrios, el organismo tiene que poder explicar por qué y corregirlo.",
+    "C": "te niegan un beneficio y la respuesta dice \"según la evaluación del sistema\". Tenés derecho a saber en qué se basó y a pedir que lo revise una persona (M3.3b)."
+   },
+   "preguntas": [
+    {
+     "flags": [
+      "S"
+     ],
+     "expl": "si no te gusta cómo decide una empresa, podés irte; ante el Estado, no tenés esa opción. Fuente: ASO, cap. 1.",
+     "tipo": "mc",
+     "texto": "¿Qué diferencia clave hay entre que una empresa use IA para decidir y que la use el Estado?",
+     "opciones": [
+      {
+       "t": "El Estado usa computadoras más lentas.",
+       "ok": false
+      },
+      {
+       "t": "Frente al Estado, las personas no pueden elegir otro proveedor.",
+       "ok": true
+      },
+      {
+       "t": "Las empresas no pueden usar IA.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "la información debe hacer inteligibles los resultados y habilitar la impugnación. Fuente: ENIA, principio 6.",
+     "tipo": "mc",
+     "texto": "¿Qué pide la Estrategia Nacional de IA sobre la información de los sistemas que usa el Estado?",
+     "opciones": [
+      {
+       "t": "Que permita a las personas afectadas entender e impugnar los resultados.",
+       "ok": true
+      },
+      {
+       "t": "Que sea secreta.",
+       "ok": false
+      },
+      {
+       "t": "Que solo la conozcan los técnicos.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "la responsabilidad es del organismo y de quienes lo usan. Fuentes: UKPB; ENIA, principio 7.",
+     "tipo": "vf",
+     "texto": "Verdadero o falso: si un sistema de IA se equivoca en una decisión pública, la responsabilidad es del sistema.",
+     "ok": false
+    },
+    {
+     "flags": [],
+     "expl": "las prestaciones, sanciones, permisos e inspecciones afectan derechos de las personas; ahí la IA exige más cuidado.",
+     "tipo": "mc",
+     "texto": "¿Cuál de estas decisiones públicas afecta derechos de forma directa?",
+     "opciones": [
+      {
+       "t": "Elegir el color de un folleto.",
+       "ok": false
+      },
+      {
+       "t": "Suspender una prestación social.",
+       "ok": true
+      },
+      {
+       "t": "Cambiar el horario de una reunión interna.",
+       "ok": false
+      }
+     ]
+    }
+   ],
+   "min": 6,
+   "objetivo": "explicar por qué el uso de IA en el Estado exige más cuidado que en una empresa.",
+   "arranque": {
+    "texto": "si una app de compras te trata mal, cambiás de app. Si un sistema del Estado se equivoca con tu prestación, ¿qué podés hacer? Pensalo un momento.",
+    "opciones": []
+   },
+   "cierre": {
+    "texto": "completá: \"Ante el Estado, las personas no pueden elegir otro ______.\"",
+    "resp": "proveedor",
+    "nota": ""
+   }
+  },
+  "M3.1b": {
+   "id": "M3.1b",
+   "titulo": "Cuando el algoritmo falla: cuatro casos",
+   "explicacion": [
+    {
+     "t": "**Países Bajos, asignaciones para cuidado infantil.** Desde 2013, la administración tributaria usó un \"modelo de clasificación de riesgo\" con partes que aprendían solas para detectar fraude. Entre sus factores de riesgo estaba la nacionalidad. Decenas de miles de madres, padres y cuidadores fueron acusados falsamente de fraude, debieron devolver grandes sumas y muchas familias quedaron endeudadas o perdieron su vivienda. Las autoridades se negaban a explicar sus decisiones. El escándalo llevó a la caída del gobierno en 2021. (AMN)"
+    },
+    {
+     "t": "**Australia, Robodebt.** Un programa para recuperar pagos sociales supuestamente excesivos calculaba los ingresos con un \"promedio\" anual. La Comisión Real concluyó en 2023 que producía resultados inexactos y no cumplía la ley de seguridad social. Las deudas calculadas así se llevaron a cero y el primer ministro pidió disculpas en 2020. (ROBO)"
+    },
+    {
+     "t": "**Reino Unido, notas de 2020.** Sin exámenes por la pandemia, un modelo ajustó las notas propuestas por los docentes. Tras las quejas, el organismo regulador dio marcha atrás y decidió dar a los estudiantes las notas de sus docentes. (OFQ)"
+    },
+    {
+     "t": "**Países Bajos, SyRI.** Un sistema cruzaba datos de distintos organismos para detectar posible fraude. En 2020 un tribunal resolvió que la ley que lo regulaba violaba el derecho a la vida privada del Convenio Europeo de Derechos Humanos, porque no era suficientemente transparente ni verificable. (SYRI)"
+    },
+    {
+     "t": "Lo que se repite: decisiones sobre personas en situación vulnerable, poca o ninguna explicación, dificultad para reclamar y organismos de control que no frenaron el problema a tiempo. (AMN; ROBO)"
+    }
+   ],
+   "ejemplo": {
+    "F": "si tu organismo evalúa un sistema para detectar fraude en una prestación, estos casos son la lista de preguntas incómodas: ¿qué variables usa? ¿cómo se explica una decisión? ¿cómo reclama una persona?",
+    "C": "si un organismo te acusa de una deuda calculada por un sistema, tenés derecho a pedir el detalle del cálculo y a reclamar."
+   },
+   "preguntas": [
+    {
+     "flags": [
+      "S"
+     ],
+     "expl": "la nacionalidad era uno de los factores de riesgo del modelo, lo que produjo perfilamiento discriminatorio. Fuente: AMN.",
+     "tipo": "mc",
+     "texto": "En el caso neerlandés de las asignaciones para cuidado infantil, ¿qué variable usó el sistema como factor de riesgo y llevó a discriminación?",
+     "opciones": [
+      {
+       "t": "La edad de los hijos.",
+       "ok": false
+      },
+      {
+       "t": "La nacionalidad.",
+       "ok": true
+      },
+      {
+       "t": "El horario de trabajo.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "el promedio de ingresos producía deudas que no correspondían. Fuente: ROBO.",
+     "tipo": "mc",
+     "texto": "¿Qué concluyó la Comisión Real australiana sobre Robodebt?",
+     "opciones": [
+      {
+       "t": "Que funcionaba bien pero era impopular.",
+       "ok": false
+      },
+      {
+       "t": "Que daba resultados inexactos y no cumplía la ley de seguridad social.",
+       "ok": true
+      },
+      {
+       "t": "Que había que ampliarlo.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "el tribunal resolvió que la legislación de SyRI violaba el artículo 8 del Convenio Europeo de Derechos Humanos. Fuente: SYRI.",
+     "tipo": "vf",
+     "texto": "Verdadero o falso: en el caso SyRI, el tribunal objetó que la ley no era suficientemente transparente ni verificable.",
+     "ok": true
+    },
+    {
+     "flags": [],
+     "expl": "la falta de explicación y de vías de reclamo agravó el daño. Fuentes: AMN; ROBO.",
+     "tipo": "mc",
+     "texto": "¿Qué tienen en común varios de estos casos?",
+     "opciones": [
+      {
+       "t": "Decisiones sobre personas vulnerables, poca explicación y dificultad para reclamar.",
+       "ok": true
+      },
+      {
+       "t": "Que usaban modelos de lenguaje.",
+       "ok": false
+      },
+      {
+       "t": "Que nadie resultó afectado.",
+       "ok": false
+      }
+     ]
+    }
+   ],
+   "min": 9,
+   "objetivo": "describir casos reales en que sistemas automatizados de gobiernos dañaron a personas y qué falló en cada uno.",
+   "arranque": {
+    "texto": "¿conocés algún caso en que un sistema automático de un gobierno haya perjudicado a personas?",
+    "opciones": [
+     "Sí",
+     "No",
+     "Me suena alguno"
+    ]
+   },
+   "mito": "\"Esto pasa en países sin controles.\" Los cuatro casos ocurrieron en democracias con organismos de control.",
+   "cierre": {
+    "texto": "nombrá uno de los cuatro casos y qué falló",
+    "resp": "Robodebt: calculaba deudas con un promedio que no cumplía la ley",
+    "nota": "por ejemplo"
+   }
+  },
+  "M3.2a": {
+   "id": "M3.2a",
+   "titulo": "De dónde vienen los sesgos",
+   "explicacion": [
+    {
+     "t": "Un modelo aprende de los datos que le damos, y con ellos también los sesgos, errores y falsedades que contienen. (MOL, cap. 1)"
+    },
+    {
+     "t": "**Datos del pasado:** muchas veces no se puede medir lo que importa y se usa algo parecido. Por ejemplo, no se sabe quién cometió un delito, entonces se usan los arrestos. Pero los arrestos también reflejan dónde y a quién se decidió vigilar. (FAIR)"
+    },
+    {
+     "t": "**Lo que se mide:** un sistema de salud quiso identificar a quién le serviría más un programa de cuidados y usó como objetivo el gasto en salud. Como históricamente se gastaba menos en pacientes negros con la misma necesidad, el sistema subestimó cuánto les serviría el programa. (FAIR)"
+    },
+    {
+     "t": "**Cómo se usa:** el sesgo también aparece cuando las personas confían de más en el sistema, incluso cuando se equivoca. La Estrategia Nacional de IA lo llama sesgo de automatización. (ENIA, principio 4)"
+    },
+    {
+     "t": "La Estrategia pide equipos diversos e interdisciplinarios y datos de calidad para reducir sesgos, y atender a grupos en situación de vulnerabilidad: niñas, niños y adolescentes, personas mayores y personas con discapacidad, entre otros. (ENIA, principio 4)"
+    }
+   ],
+   "ejemplo": {
+    "F": "un modelo para priorizar inspecciones aprende de las inspecciones de los últimos diez años. Si antes se inspeccionaba más en ciertos barrios, el modelo va a \"aprender\" que ahí hay más problemas.",
+    "C": "una app de empleo aprende de quiénes fueron contratados en el pasado. Si antes se contrataba sobre todo a hombres para un puesto, puede seguir recomendando hombres."
+   },
+   "preguntas": [
+    {
+     "flags": [
+      "S"
+     ],
+     "expl": "cuando no se puede medir lo que importa, se usa algo parecido, y ese sustituto arrastra sus propias distorsiones. Fuente: FAIR.",
+     "tipo": "mc",
+     "texto": "¿Por qué usar los arrestos para predecir delitos puede introducir sesgo?",
+     "opciones": [
+      {
+       "t": "Porque los arrestos son muy pocos.",
+       "ok": false
+      },
+      {
+       "t": "Porque los arrestos reflejan también dónde y a quién se decidió vigilar, no solo quién cometió delitos.",
+       "ok": true
+      },
+      {
+       "t": "Porque los arrestos son secretos.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "el objetivo elegido no representaba bien la necesidad real. Fuente: FAIR.",
+     "tipo": "mc",
+     "texto": "En el caso del programa de salud, ¿qué fue lo que falló?",
+     "opciones": [
+      {
+       "t": "El sistema usaba datos de otro país.",
+       "ok": false
+      },
+      {
+       "t": "Se usó el gasto en salud como objetivo, y se gastaba menos en un grupo con la misma necesidad.",
+       "ok": true
+      },
+      {
+       "t": "El sistema no tenía datos suficientes.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "la Estrategia Nacional de IA lo incluye dentro del principio de equidad y no discriminación. Fuente: ENIA, principio 4.",
+     "tipo": "vf",
+     "texto": "Verdadero o falso: el sesgo de automatización es la tendencia a confiar de más en un sistema, incluso cuando se equivoca.",
+     "ok": true
+    },
+    {
+     "flags": [],
+     "expl": "el sesgo puede entrar en cualquier etapa: en los datos, en el objetivo o en el uso. Fuentes: FAIR; ENIA.",
+     "tipo": "unir",
+     "texto": "Uní cada fuente de sesgo con su ejemplo.",
+     "pares": [
+      [
+       "datos del pasado",
+       "un modelo que aprende de inspecciones concentradas en ciertos barrios"
+      ],
+      [
+       "lo que se mide",
+       "usar el gasto en salud como si fuera la necesidad"
+      ],
+      [
+       "cómo se usa",
+       "aceptar la recomendación del sistema sin revisarla"
+      ]
+     ]
+    }
+   ],
+   "min": 7,
+   "objetivo": "reconocer tres fuentes de sesgo en un sistema de IA: los datos del pasado, lo que se mide y cómo se usa.",
+   "arranque": {
+    "texto": "si un sistema aprende de decisiones pasadas, ¿qué pasa si esas decisiones eran injustas?",
+    "opciones": []
+   },
+   "esquema": "tres puertas por donde entra el sesgo: datos del pasado, lo que se mide, cómo se usa.",
+   "mito": "\"Los números son neutrales.\" Los datos reflejan decisiones humanas sobre qué medir y cómo.",
+   "cierre": {
+    "texto": "nombrá las tres puertas por donde entra el sesgo",
+    "resp": "datos del pasado, lo que se mide y cómo se usa",
+    "nota": ""
+   }
+  },
+  "M3.2b": {
+   "id": "M3.2b",
+   "titulo": "Discriminar sin querer: variables sustitutas",
+   "explicacion": [
+    {
+     "t": "Una respuesta tentadora frente a la discriminación es borrar la variable sensible. No alcanza, por las **variables sustitutas**: otros datos que están relacionados con la variable borrada. (FAIR)"
+    },
+    {
+     "t": "Ejemplo: para un puesto de programación, la edad a la que alguien empezó a programar está relacionada con el género, por estereotipos sociales. Y a la vez es información relevante para el puesto. (FAIR)"
+    },
+    {
+     "t": "Cuando hay muchos datos, el modelo puede reconstruir la variable sensible combinando otras, aunque nadie se lo pida, si eso lo ayuda a acertar más. (FAIR)"
+    },
+    {
+     "t": "Una aseguradora en Estados Unidos propuso un modelo de precios que subía mucho las tarifas a personas mayores de 62 años. Probablemente el modelo detectó que comparan menos precios. El regulador de Maryland lo rechazó por discriminatorio. (ASO, cap. 1)"
+    },
+    {
+     "t": "Por eso se distingue la discriminación **directa** (usar la variable sensible) de la **indirecta** (llegar al mismo resultado a través de otras). Para detectarla hay que mirar los resultados por grupo, no solo las variables."
+    }
+   ],
+   "ejemplo": {
+    "F": "un modelo para asignar cupos en un programa no usa el barrio, pero sí el número de ómnibus que toma la persona. El resultado termina separando barrios igual.",
+    "C": "una tienda en línea no usa tu edad, pero sí el modelo de celular y los horarios en que comprás, y termina mostrándote precios distintos."
+   },
+   "preguntas": [
+    {
+     "flags": [
+      "S"
+     ],
+     "expl": "las variables sustitutas permiten llegar al mismo resultado. Fuente: FAIR.",
+     "tipo": "mc",
+     "texto": "¿Por qué borrar la variable \"género\" no garantiza que un sistema no discrimine por género?",
+     "opciones": [
+      {
+       "t": "Porque el sistema la recuerda igual.",
+       "ok": false
+      },
+      {
+       "t": "Porque otras variables relacionadas con el género pueden producir el mismo efecto.",
+       "ok": true
+      },
+      {
+       "t": "Porque es ilegal borrarla.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "estaban sobrerrepresentadas entre quienes tuvieron grandes aumentos, y el regulador rechazó el modelo por discriminatorio. Fuente: ASO, cap. 1.",
+     "tipo": "mc",
+     "texto": "En el caso de la aseguradora de Maryland, ¿qué grupo resultó perjudicado?",
+     "opciones": [
+      {
+       "t": "Las personas jóvenes.",
+       "ok": false
+      },
+      {
+       "t": "Las personas mayores de 62 años.",
+       "ok": true
+      },
+      {
+       "t": "Las personas con autos nuevos.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "con muchos datos, la variable sensible suele poder deducirse de las demás. Fuente: FAIR.",
+     "tipo": "vf",
+     "texto": "Verdadero o falso: un modelo puede reconstruir una variable sensible combinando otras, aunque nadie se lo pida.",
+     "ok": true
+    },
+    {
+     "flags": [],
+     "expl": "la discriminación indirecta no se ve en las variables, sino en los resultados.",
+     "tipo": "mc",
+     "texto": "¿Cómo se detecta mejor una discriminación indirecta?",
+     "opciones": [
+      {
+       "t": "Revisando solo la lista de variables.",
+       "ok": false
+      },
+      {
+       "t": "Mirando los resultados del sistema por grupo de personas.",
+       "ok": true
+      },
+      {
+       "t": "Preguntándole al sistema si discrimina.",
+       "ok": false
+      }
+     ]
+    }
+   ],
+   "min": 7,
+   "objetivo": "explicar por qué sacar una variable como el género o la nacionalidad no alcanza para evitar la discriminación.",
+   "arranque": {
+    "texto": "si a un sistema le sacás la variable \"género\", ¿ya no puede discriminar por género?",
+    "opciones": [
+     "Sí",
+     "No",
+     "No sé"
+    ]
+   },
+   "mito": "\"Si no le doy el dato sensible, el sistema es justo.\"",
+   "cierre": {
+    "texto": "¿cómo se llaman los datos que reemplazan sin querer a una variable sensible?",
+    "resp": "variables sustitutas",
+    "nota": ""
+   }
+  },
+  "M3.2c": {
+   "id": "M3.2c",
+   "titulo": "No hay una sola forma de ser justo",
+   "explicacion": [
+    {
+     "t": "Hay muchas definiciones técnicas de equidad. Un libro de referencia las agrupa en tres criterios principales que, en general, **no pueden cumplirse a la vez**. (FAIR)"
+    },
+    {
+     "t": "Cada criterio responde a una intuición moral distinta, y ninguno alcanza por sí solo para afirmar que un sistema es justo. Incluso cumplir uno puede dejar soluciones claramente injustas. (FAIR)"
+    },
+    {
+     "t": "Por eso, elegir qué significa \"justo\" en un sistema no es una decisión técnica: es una decisión política y ética que tienen que tomar las personas responsables, con participación de quienes se ven afectados."
+    },
+    {
+     "t": "Un sistema puede ser \"bueno\" por razones distintas de acertar mucho: considerar solo factores relevantes, permitir que las personas entiendan y cuestionen la regla. (FAIR)"
+    },
+    {
+     "t": "La UNESCO pide promover la justicia social y la no discriminación, y que los beneficios de la IA lleguen a todas las personas, con atención a distintos grupos de edad, idiomas, personas con discapacidad, mujeres y niñas, y zonas rurales y urbanas. (UNESCO, párr. 28)"
+    }
+   ],
+   "ejemplo": {
+    "F": "un modelo para priorizar visitas sociales acierta igual en todos los barrios, pero recomienda más visitas en unos que en otros porque hay más necesidad. ¿Es justo? Depende del criterio que se elija, y esa elección se tiene que explicar.",
+    "C": "un sistema de becas da la misma proporción de becas a cada liceo, aunque en algunos haya más estudiantes con necesidad. Cumple un criterio de equidad, pero no otro."
+   },
+   "preguntas": [
+    {
+     "flags": [
+      "S"
+     ],
+     "expl": "los tres criterios principales responden a intuiciones distintas y, en general, no se pueden cumplir juntos. Fuente: FAIR.",
+     "tipo": "mc",
+     "texto": "Según el libro de referencia, ¿pueden cumplirse a la vez los principales criterios técnicos de equidad?",
+     "opciones": [
+      {
+       "t": "Sí, siempre.",
+       "ok": false
+      },
+      {
+       "t": "En general, no: son mutuamente excluyentes.",
+       "ok": true
+      },
+      {
+       "t": "Solo con más datos.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "definir qué es justo es una decisión ética y política, no solo técnica.",
+     "tipo": "mc",
+     "texto": "¿Quién debería decidir qué criterio de equidad usa un sistema público?",
+     "opciones": [
+      {
+       "t": "Solo quien programa.",
+       "ok": false
+      },
+      {
+       "t": "Las personas responsables, con participación de quienes se ven afectados.",
+       "ok": true
+      },
+      {
+       "t": "El propio sistema.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "una decisión puede ser buena o mala por razones distintas de la precisión, como considerar factores relevantes o permitir cuestionarla. Fuente: FAIR.",
+     "tipo": "vf",
+     "texto": "Verdadero o falso: un sistema que acierta mucho es, por eso, justo.",
+     "ok": false
+    },
+    {
+     "flags": [],
+     "expl": "el principio de equidad y no discriminación pide un enfoque inclusivo. Fuente: UNESCO, párr. 28.",
+     "tipo": "mc",
+     "texto": "¿Qué pide la UNESCO sobre los beneficios de la IA?",
+     "opciones": [
+      {
+       "t": "Que lleguen a todas las personas, con atención a grupos en situación de vulnerabilidad y zonas rurales.",
+       "ok": true
+      },
+      {
+       "t": "Que se concentren donde hay más datos.",
+       "ok": false
+      },
+      {
+       "t": "Que los decidan las empresas.",
+       "ok": false
+      }
+     ]
+    }
+   ],
+   "min": 6,
+   "objetivo": "explicar por qué distintas definiciones de equidad pueden contradecirse y por qué elegir una es una decisión política.",
+   "arranque": {
+    "texto": "para que un sistema sea justo, ¿qué es más importante: que acierte igual con todos los grupos o que dé los mismos resultados a todos los grupos?",
+    "opciones": []
+   },
+   "cierre": {
+    "texto": "completá: \"Elegir qué es justo en un sistema es una decisión ______, no solo técnica.\"",
+    "resp": "política",
+    "nota": "(o ética)"
+   }
+  },
+  "M3.3a": {
+   "id": "M3.3a",
+   "titulo": "Transparencia y explicabilidad",
+   "explicacion": [
+    {
+     "t": "**Transparencia:** saber que se usa un sistema, para qué, con qué datos y quién es responsable. **Explicabilidad:** poder entender por qué dio un resultado concreto. (OCDE, 1.3)"
+    },
+    {
+     "t": "La OCDE pide informar a las personas cuando interactúan con sistemas de IA, también en el trabajo, y dar información clara sobre los factores y la lógica que llevaron a un resultado, cuando sea posible. (OCDE, 1.3)"
+    },
+    {
+     "t": "En Uruguay, AGESIC y la Unidad de Acceso a la Información Pública publicaron en 2024 recomendaciones de transparencia algorítmica para los equipos técnicos de los organismos públicos. (AGE-TA)"
+    },
+    {
+     "t": "Transparentar no implica necesariamente publicar el código: se trata de explicar las características del sistema y de sus datos. Las recomendaciones proponen documentar, entre otras cosas, los datos usados y su origen, el grado de automatización, si interviene una persona antes de decidir, la trazabilidad de las decisiones y la gestión de riesgos para los derechos humanos. (AGE-TA)"
+    },
+    {
+     "t": "La Estrategia Nacional de IA agrega que, en el sector público, la transparencia incluye garantizar el acceso a la información pública (Ley 18.381). (ENIA, principio 6)"
+    },
+    {
+     "t": "En el caso SyRI, la falta de transparencia fue central: ni las personas ni el tribunal podían saber qué datos llevaban a marcar a alguien como de riesgo. (SYRI)"
+    }
+   ],
+   "ejemplo": {
+    "F": "tu organismo usa un sistema para clasificar solicitudes. Una ficha pública podría decir: qué hace, qué datos usa, quién lo supervisa, si una persona revisa cada caso y cómo reclamar.",
+    "C": "pedís, por la ley de acceso a la información pública, que un organismo te diga si usa algoritmos para asignar turnos y con qué criterios."
+   },
+   "preguntas": [
+    {
+     "flags": [
+      "S"
+     ],
+     "expl": "una mira el sistema en general; la otra, cada decisión. Fuente: OCDE, 1.3.",
+     "tipo": "mc",
+     "texto": "¿Cuál es la diferencia entre transparencia y explicabilidad?",
+     "opciones": [
+      {
+       "t": "La transparencia dice qué sistema se usa y para qué; la explicabilidad, por qué dio un resultado concreto.",
+       "ok": true
+      },
+      {
+       "t": "Son lo mismo.",
+       "ok": false
+      },
+      {
+       "t": "La transparencia es para técnicos y la explicabilidad para abogados.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "la transparencia apunta a que se entienda el sistema, no necesariamente a liberar el código. Fuente: AGE-TA.",
+     "tipo": "mc",
+     "texto": "Según las recomendaciones de AGESIC, ¿transparentar un algoritmo obliga a publicar su código?",
+     "opciones": [
+      {
+       "t": "Sí, siempre.",
+       "ok": false
+      },
+      {
+       "t": "No necesariamente: se trata de explicar las características del sistema y sus datos.",
+       "ok": true
+      },
+      {
+       "t": "Solo si es de una empresa privada.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "los organismos que usan IA deben garantizar el acceso a la información respectiva según la Ley 18.381. Fuente: ENIA, principio 6.",
+     "tipo": "vf",
+     "texto": "Verdadero o falso: según la Estrategia Nacional de IA, en el sector público la transparencia incluye el acceso a la información pública.",
+     "ok": true
+    },
+    {
+     "flags": [
+      "F"
+     ],
+     "expl": "es parte de la documentación mínima que proponen las recomendaciones. Fuente: AGE-TA.",
+     "tipo": "mc",
+     "texto": "¿Qué conviene documentar sobre un sistema de IA de tu organismo?",
+     "opciones": [
+      {
+       "t": "Los datos y su origen, el grado de automatización, si interviene una persona y cómo se gestionan los riesgos.",
+       "ok": true
+      },
+      {
+       "t": "Solo el nombre del proveedor.",
+       "ok": false
+      },
+      {
+       "t": "Nada, si funciona bien.",
+       "ok": false
+      }
+     ]
+    }
+   ],
+   "min": 7,
+   "objetivo": "distinguir transparencia de explicabilidad y saber qué información debería publicar un organismo sobre sus algoritmos.",
+   "arranque": {
+    "texto": "¿sabés si algún organismo con el que hacés trámites usa IA para decidir?",
+    "opciones": [
+     "Sí",
+     "No",
+     "No tengo idea"
+    ]
+   },
+   "esquema": "dos preguntas. Transparencia: ¿qué sistema, para qué, con qué datos? Explicabilidad: ¿por qué este resultado para mí?",
+   "cierre": {
+    "texto": "completá: \"La ______ responde por qué el sistema dio este resultado para mí.\"",
+    "resp": "explicabilidad",
+    "nota": ""
+   }
+  },
+  "M3.3b": {
+   "id": "M3.3b",
+   "titulo": "Derecho a impugnar y a la revisión humana",
+   "explicacion": [
+    {
+     "t": "La Ley 18.331 reconoce el derecho a no verse sometido a una decisión con efectos jurídicos que te afecte de manera significativa, basada en un tratamiento automatizado de datos destinado a evaluar aspectos de tu personalidad, como tu rendimiento laboral, tu crédito, tu fiabilidad o tu conducta. (LEY, art. 16)"
+    },
+    {
+     "t": "La persona afectada puede **impugnar** los actos administrativos o decisiones privadas que impliquen una valoración de ese tipo. (LEY, art. 16)"
+    },
+    {
+     "t": "También tiene derecho a obtener información sobre los **criterios de valoración** y el programa utilizado. (LEY, art. 16)"
+    },
+    {
+     "t": "La OCDE recomienda dar a quienes se ven perjudicados por un sistema de IA información que les permita cuestionar el resultado. (OCDE, 1.3) La guía británica pide que las decisiones de alto riesgo influidas por IA las validen personas. (UKPB)"
+    },
+    {
+     "t": "En los casos de Países Bajos y Australia, uno de los problemas fue justamente que las personas no podían saber por qué se las acusaba ni reclamar de forma efectiva. (AMN; ROBO)"
+    }
+   ],
+   "ejemplo": {
+    "F": "si tu organismo usa un puntaje automático para asignar un beneficio, tiene que poder decirle a cada persona qué criterios se usaron y ofrecer una vía para impugnar.",
+    "C": "un comercio te niega un crédito por una \"evaluación automática\". Podés pedir los criterios de valoración e impugnar la decisión."
+   },
+   "preguntas": [
+    {
+     "flags": [
+      "S"
+     ],
+     "expl": "el artículo 16 reconoce el derecho a impugnar y a conocer los criterios de valoración. Fuente: LEY, art. 16.",
+     "tipo": "mc",
+     "texto": "Según la Ley 18.331, ¿qué podés pedir sobre una decisión automatizada que evaluó tu conducta o tu crédito?",
+     "opciones": [
+      {
+       "t": "Nada: las decisiones automáticas son definitivas.",
+       "ok": false
+      },
+      {
+       "t": "Información sobre los criterios de valoración y el programa utilizado, e impugnarla.",
+       "ok": true
+      },
+      {
+       "t": "Solo una copia de tus datos personales.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "se refiere a valoraciones automáticas sobre rendimiento laboral, crédito, fiabilidad o conducta, entre otras. Fuente: LEY, art. 16.",
+     "tipo": "mc",
+     "texto": "¿A qué tipo de decisiones se refiere el artículo 16 de la Ley 18.331?",
+     "opciones": [
+      {
+       "t": "A decisiones con efectos jurídicos significativos basadas en un tratamiento automatizado que evalúa aspectos de la persona.",
+       "ok": true
+      },
+      {
+       "t": "A cualquier correo automático.",
+       "ok": false
+      },
+      {
+       "t": "Solo a decisiones de empresas extranjeras.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "la falta de explicaciones y de vías de reclamo efectivas agravó el daño. Fuentes: AMN; ROBO.",
+     "tipo": "vf",
+     "texto": "Verdadero o falso: en los casos de Países Bajos y Australia, las personas afectadas podían reclamar fácilmente.",
+     "ok": false
+    },
+    {
+     "flags": [
+      "F"
+     ],
+     "expl": "conocer los criterios e impugnar son derechos de la persona afectada. Fuente: LEY, art. 16.",
+     "tipo": "mc",
+     "texto": "Tu organismo implementa un puntaje automático para un beneficio. ¿Qué tiene que poder ofrecer?",
+     "opciones": [
+      {
+       "t": "Solo el resultado final.",
+       "ok": false
+      },
+      {
+       "t": "Los criterios usados y una vía para impugnar la decisión.",
+       "ok": true
+      },
+      {
+       "t": "El código fuente completo a cada persona.",
+       "ok": false
+      }
+     ]
+    }
+   ],
+   "min": 6,
+   "objetivo": "explicar qué derechos tiene una persona frente a una decisión automatizada en Uruguay.",
+   "arranque": {
+    "texto": "si una decisión sobre vos la tomó un sistema automático, ¿podés pedir que la revise una persona?",
+    "opciones": [
+     "Sí",
+     "No",
+     "No sé"
+    ]
+   },
+   "cierre": {
+    "texto": "completá: \"Frente a una valoración automatizada, la persona puede ______ la decisión.\"",
+    "resp": "impugnar",
+    "nota": ""
+   }
+  },
+  "M3.4a": {
+   "id": "M3.4a",
+   "titulo": "Datos personales al diseñar un sistema de IA",
+   "explicacion": [
+    {
+     "t": "La Estrategia Nacional de IA incorpora los principios de la Ley 18.331 como propios: legalidad, veracidad, finalidad, previo consentimiento informado, seguridad, reserva y responsabilidad. (ENIA, principio 5; LEY, art. 5)"
+    },
+    {
+     "t": "**Finalidad:** los datos no pueden usarse para fines distintos o incompatibles con los que motivaron su recolección. Entrenar un sistema con datos recogidos para otra cosa exige revisar si es compatible. (LEY, art. 8)"
+    },
+    {
+     "t": "**Datos adecuados y no excesivos:** solo los necesarios para el fin. (LEY, art. 7) La UNESCO lo dice en términos de proporcionalidad: ningún proceso de un sistema de IA debe ir más allá de lo necesario para fines legítimos. (UNESCO, párr. 25)"
+    },
+    {
+     "t": "**Responsabilidad proactiva:** quien trata datos debe adoptar medidas como la privacidad desde el diseño, la privacidad por defecto y la **evaluación de impacto** en la protección de datos. (LEY, art. 12)"
+    },
+    {
+     "t": "En el caso SyRI, el tribunal se apoyó justamente en los principios de transparencia, limitación de la finalidad y minimización de datos. (SYRI)"
+    },
+    {
+     "t": "La Estrategia pide además cumplir las obligaciones formales (como inscribir las bases de datos y notificar vulneraciones de seguridad) y seguir los lineamientos de la URCDP. (ENIA, principio 5)"
+    }
+   ],
+   "ejemplo": {
+    "F": "antes de contratar un sistema que analiza solicitudes con datos de salud, tu organismo hace una evaluación de impacto en la protección de datos y define qué datos son realmente necesarios.",
+    "C": "una app municipal pide acceso a tu ubicación todo el tiempo para \"mejorar el servicio\". Podés preguntar para qué la necesita y si es indispensable."
+   },
+   "preguntas": [
+    {
+     "flags": [
+      "S"
+     ],
+     "expl": "el uso tiene que ser compatible con el fin original. Fuente: LEY, art. 8.",
+     "tipo": "mc",
+     "texto": "¿Qué dice el principio de finalidad de la Ley 18.331?",
+     "opciones": [
+      {
+       "t": "Que los datos se pueden usar para cualquier fin público.",
+       "ok": false
+      },
+      {
+       "t": "Que no pueden usarse para fines distintos o incompatibles con los que motivaron su recolección.",
+       "ok": true
+      },
+      {
+       "t": "Que hay que borrarlos al final del día.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "son medidas técnicas y organizativas que se adoptan antes de que haya problemas. Fuente: LEY, art. 12.",
+     "tipo": "mc",
+     "texto": "¿Qué medidas incluye la responsabilidad proactiva según la Ley 18.331?",
+     "opciones": [
+      {
+       "t": "Privacidad desde el diseño, privacidad por defecto y evaluación de impacto.",
+       "ok": true
+      },
+      {
+       "t": "Solo pedir disculpas si hay un problema.",
+       "ok": false
+      },
+      {
+       "t": "Contratar más personal.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "el principio de proporcionalidad pide no ir más allá de lo necesario para fines legítimos. Fuente: UNESCO, párr. 25.",
+     "tipo": "vf",
+     "texto": "Verdadero o falso: según la UNESCO, un sistema de IA puede procesar todos los datos disponibles aunque no sean necesarios.",
+     "ok": false
+    },
+    {
+     "flags": [],
+     "expl": "el tribunal los consideró fundamentales para evaluar si la intromisión en la vida privada era proporcional. Fuente: SYRI.",
+     "tipo": "mc",
+     "texto": "¿En qué principios de protección de datos se apoyó el tribunal en el caso SyRI?",
+     "opciones": [
+      {
+       "t": "Transparencia, limitación de la finalidad y minimización de datos.",
+       "ok": true
+      },
+      {
+       "t": "Velocidad y eficiencia.",
+       "ok": false
+      },
+      {
+       "t": "Libertad de mercado.",
+       "ok": false
+      }
+     ]
+    }
+   ],
+   "min": 7,
+   "objetivo": "aplicar los principios de la Ley 18.331 cuando un organismo diseña o compra un sistema de IA.",
+   "arranque": {
+    "texto": "si un organismo quiere entrenar un sistema con los datos de quienes hacen un trámite, ¿qué te preguntarías primero?",
+    "opciones": []
+   },
+   "cierre": {
+    "texto": "¿cómo se llama el análisis que se hace antes de tratar datos para prever riesgos para las personas?",
+    "resp": "evaluación de impacto",
+    "nota": ""
+   }
+  },
+  "M3.5a": {
+   "id": "M3.5a",
+   "titulo": "Los marcos internacionales",
+   "explicacion": [
+    {
+     "t": "**OCDE (2019, revisada en 2024):** fue el primer estándar intergubernamental sobre IA. Tiene cinco principios: crecimiento inclusivo y bienestar; derechos humanos y valores democráticos; transparencia y explicabilidad; robustez y seguridad; y responsabilidad. (OCDE)"
+    },
+    {
+     "t": "**UNESCO (2021):** la Recomendación sobre la ética de la IA, adoptada por los Estados miembros, propone valores como el respeto de los derechos humanos y la dignidad, y principios como proporcionalidad, equidad y no discriminación, privacidad, supervisión humana, transparencia y responsabilidad. (UNESCO)"
+    },
+    {
+     "t": "La UNESCO es clara en un punto: ningún sistema de IA puede reemplazar la responsabilidad humana final, y como regla, las decisiones de vida o muerte no deben dejarse en manos de la IA. (UNESCO, párr. 36)"
+    },
+    {
+     "t": "**Directrices de la Unión Europea (2019):** un grupo de expertos definió requisitos para una IA confiable, entre ellos la supervisión humana (M3.6a). (HLEG)"
+    },
+    {
+     "t": "**Declaración de Montevideo (2024):** en la Segunda Cumbre Ministerial sobre la Ética de la IA, realizada en Uruguay y organizada por AGESIC, UNESCO y CAF, los países participantes acordaron consolidar un enfoque regional de gobernanza de la IA, con cinco líneas: gobernanza y regulación; talento y futuro del trabajo; protección de grupos en situación de vulnerabilidad; ambiente y cambio climático; e infraestructura. (MVD24)"
+    },
+    {
+     "t": "Antes, en 2023, especialistas reunidos en Montevideo habían firmado otra declaración sobre IA y derechos humanos en América Latina. (ENIA)"
+    }
+   ],
+   "ejemplo": {},
+   "preguntas": [
+    {
+     "flags": [
+      "S"
+     ],
+     "expl": "la OCDE adoptó su Recomendación en mayo de 2019. Fuente: OCDE.",
+     "tipo": "mc",
+     "texto": "¿Qué marco fue el primer estándar intergubernamental sobre IA?",
+     "opciones": [
+      {
+       "t": "La Recomendación de la OCDE (2019).",
+       "ok": true
+      },
+      {
+       "t": "La Declaración de Montevideo.",
+       "ok": false
+      },
+      {
+       "t": "Una ley de Uruguay.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "un sistema de IA nunca puede reemplazar la responsabilidad humana final. Fuente: UNESCO, párr. 36.",
+     "tipo": "mc",
+     "texto": "Según la UNESCO, ¿qué decisiones no deberían dejarse en manos de la IA?",
+     "opciones": [
+      {
+       "t": "Las de bajo costo.",
+       "ok": false
+      },
+      {
+       "t": "Como regla, las decisiones de vida o muerte.",
+       "ok": true
+      },
+      {
+       "t": "Las que se toman de noche.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "definió cinco líneas de trabajo para la región. Fuente: MVD24.",
+     "tipo": "mc",
+     "texto": "¿Qué buscó la Declaración de Montevideo de 2024?",
+     "opciones": [
+      {
+       "t": "Consolidar un enfoque regional de gobernanza de la IA en América Latina y el Caribe.",
+       "ok": true
+      },
+      {
+       "t": "Prohibir la IA en la región.",
+       "ok": false
+      },
+      {
+       "t": "Crear una empresa regional de IA.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "2019, 2021 y 2024. Fuentes: OCDE; UNESCO; MVD24.",
+     "tipo": "orden",
+     "texto": "Ordená de más antiguo a más reciente.",
+     "items": [
+      "Recomendación de la OCDE",
+      "Recomendación de la UNESCO",
+      "Declaración de Montevideo de 2024"
+     ]
+    }
+   ],
+   "min": 7,
+   "objetivo": "nombrar los principales marcos internacionales de ética de la IA y una idea clave de cada uno.",
+   "arranque": {
+    "texto": "¿creés que hay acuerdos internacionales sobre cómo usar la IA de forma ética?",
+    "opciones": [
+     "Sí",
+     "No",
+     "No sé"
+    ]
+   },
+   "esquema": "línea de tiempo: OCDE 2019 → directrices UE 2019 → UNESCO 2021 → Declaración de Montevideo 2023 (especialistas) → Declaración de Montevideo 2024 (ministros).",
+   "cierre": {
+    "texto": "nombrá dos marcos internacionales de ética de la IA",
+    "resp": "OCDE y UNESCO",
+    "nota": "por ejemplo"
+   }
+  },
+  "M3.5b": {
+   "id": "M3.5b",
+   "titulo": "Los principios de Uruguay",
+   "explicacion": [
+    {
+     "t": "La Estrategia Nacional de IA 2024–2030 tiene diez principios rectores, basados en las recomendaciones de la UNESCO y la OCDE. (ENIA)"
+    },
+    {
+     "t": "Son: IA para el bienestar de las personas y el desarrollo sostenible; fortalecimiento de la democracia; respeto de la dignidad y los derechos humanos; equidad y no discriminación; protección y privacidad de los datos personales; transparencia y explicabilidad; responsabilidad y rendición de cuentas; fiabilidad y seguridad; innovación responsable y segura; y múltiples partes interesadas. (ENIA)"
+    },
+    {
+     "t": "**Equidad:** atender los impactos diferenciados en grupos en situación de vulnerabilidad y evitar que se reproduzcan estereotipos y sesgos. (ENIA, principio 4)"
+    },
+    {
+     "t": "**Transparencia:** informar a las personas cuando se usa IA y permitir que entiendan e impugnen los resultados. (ENIA, principio 6)"
+    },
+    {
+     "t": "**Responsabilidad:** definir responsables, asegurar que los sistemas sean auditables y que los procesos de supervisión sean visibles para el público. (ENIA, principio 7)"
+    },
+    {
+     "t": "**Múltiples partes interesadas:** la gobernanza de la IA se construye con el Estado, la academia, el sector privado y la sociedad civil. (ENIA, principio 10)"
+    }
+   ],
+   "ejemplo": {
+    "F": "al diseñar un asistente para atención ciudadana, tu equipo revisa los diez principios como lista de control: ¿avisa que es IA? ¿quién responde si se equivoca? ¿funciona igual para personas mayores?",
+    "C": "cuando un organismo anuncia un sistema de IA, podés preguntarte cuáles de estos principios cumple y pedir información."
+   },
+   "preguntas": [
+    {
+     "flags": [
+      "S"
+     ],
+     "expl": "Uruguay adoptó ambas recomendaciones y basó en ellas sus principios. Fuente: ENIA.",
+     "tipo": "mc",
+     "texto": "¿En qué se basan los principios de la Estrategia Nacional de IA de Uruguay?",
+     "opciones": [
+      {
+       "t": "En las recomendaciones de la UNESCO y la OCDE.",
+       "ok": true
+      },
+      {
+       "t": "En el reglamento de una empresa.",
+       "ok": false
+      },
+      {
+       "t": "En una ley de otro país.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "pide definir responsables y asegurar que los sistemas sean auditables. Fuente: ENIA, principio 7.",
+     "tipo": "mc",
+     "texto": "¿Cuál de estos es uno de los diez principios rectores?",
+     "opciones": [
+      {
+       "t": "Máxima velocidad.",
+       "ok": false
+      },
+      {
+       "t": "Responsabilidad y rendición de cuentas.",
+       "ok": true
+      },
+      {
+       "t": "Reducción de personal.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "la información debe hacer inteligibles los resultados y habilitar la impugnación. Fuente: ENIA, principio 6.",
+     "tipo": "vf",
+     "texto": "Verdadero o falso: el principio de transparencia de la Estrategia incluye permitir que las personas impugnen los resultados.",
+     "ok": true
+    },
+    {
+     "flags": [],
+     "expl": "cada principio orienta un aspecto distinto del diseño y el uso. Fuente: ENIA.",
+     "tipo": "unir",
+     "texto": "Uní cada principio con su idea.",
+     "pares": [
+      [
+       "equidad y no discriminación",
+       "atender a grupos en situación de vulnerabilidad"
+      ],
+      [
+       "responsabilidad y rendición de cuentas",
+       "sistemas auditables y con responsables"
+      ],
+      [
+       "múltiples partes interesadas",
+       "gobernanza con Estado, academia, empresas y sociedad civil"
+      ]
+     ]
+    }
+   ],
+   "min": 6,
+   "objetivo": "nombrar los principios rectores de la Estrategia Nacional de IA y aplicar uno a un caso.",
+   "arranque": {
+    "texto": "si tuvieras que elegir un solo principio para un sistema de IA del Estado, ¿cuál elegirías?",
+    "opciones": []
+   },
+   "cierre": {
+    "texto": "¿cuántos principios rectores tiene la Estrategia Nacional de IA?",
+    "resp": "diez",
+    "nota": ""
+   }
+  },
+  "M3.6a": {
+   "id": "M3.6a",
+   "titulo": "En el circuito, sobre el circuito, al mando",
+   "explicacion": [
+    {
+     "t": "Las directrices europeas para una IA confiable describen tres formas de supervisión humana. (HLEG)"
+    },
+    {
+     "t": "**Persona en el circuito:** una persona puede intervenir en cada decisión del sistema. Las directrices advierten que muchas veces no es posible ni deseable. (HLEG)"
+    },
+    {
+     "t": "**Persona sobre el circuito:** una persona interviene al diseñar el sistema y monitorea su funcionamiento. (HLEG)"
+    },
+    {
+     "t": "**Persona al mando:** alguien supervisa la actividad general del sistema, incluido su impacto económico, social, legal y ético, y decide cuándo y cómo usarlo. Incluye decidir no usarlo en una situación, fijar márgenes de criterio humano y poder anular una decisión del sistema. (HLEG)"
+    },
+    {
+     "t": "La supervisión tiene que ser real. Mollick describe cómo, con una IA muy buena, las personas tienden a \"dormirse al volante\" y aceptar todo. (MOL, cap. 6) Y la Estrategia Nacional de IA advierte sobre el sesgo de automatización. (ENIA, principio 4)"
+    }
+   ],
+   "ejemplo": {
+    "F": "en la asignación de un beneficio, una persona revisa cada caso antes de notificar (en el circuito); el equipo técnico monitorea los resultados por barrio (sobre el circuito); y la dirección decide si se sigue usando el sistema (al mando).",
+    "C": "en el banco, una persona puede revisar tu caso si el sistema te rechaza un préstamo. Preguntá si existe esa vía."
+   },
+   "preguntas": [
+    {
+     "flags": [
+      "S"
+     ],
+     "expl": "incluye decidir no usar el sistema, fijar márgenes de criterio humano y poder anular sus decisiones. Fuente: HLEG.",
+     "tipo": "mc",
+     "texto": "¿Qué significa \"persona al mando\" según las directrices europeas?",
+     "opciones": [
+      {
+       "t": "Que una persona aprieta \"aceptar\" en cada decisión.",
+       "ok": false
+      },
+      {
+       "t": "Que alguien supervisa la actividad general del sistema y decide cuándo y cómo usarlo, incluso no usarlo.",
+       "ok": true
+      },
+      {
+       "t": "Que el sistema elige a la persona responsable.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "por eso existen otras formas de supervisión, como monitorear y decidir el uso. Fuente: HLEG.",
+     "tipo": "mc",
+     "texto": "¿Qué advierten las directrices sobre la intervención humana en cada decisión?",
+     "opciones": [
+      {
+       "t": "Que muchas veces no es posible ni deseable.",
+       "ok": true
+      },
+      {
+       "t": "Que es siempre obligatoria.",
+       "ok": false
+      },
+      {
+       "t": "Que reemplaza cualquier otro control.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "son niveles distintos y complementarios. Fuente: HLEG.",
+     "tipo": "unir",
+     "texto": "Uní cada forma de supervisión con su descripción.",
+     "pares": [
+      [
+       "en el circuito",
+       "interviene en cada decisión"
+      ],
+      [
+       "sobre el circuito",
+       "interviene en el diseño y monitorea el funcionamiento"
+      ],
+      [
+       "al mando",
+       "decide cuándo y cómo se usa y puede anular decisiones"
+      ]
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "aceptar todo sin revisar es \"dormirse al volante\". Fuentes: MOL, cap. 6; ENIA, principio 4.",
+     "tipo": "vf",
+     "texto": "Verdadero o falso: si una persona acepta todas las recomendaciones del sistema sin revisarlas, hay supervisión humana real.",
+     "ok": false
+    }
+   ],
+   "min": 6,
+   "objetivo": "distinguir tres formas de supervisión humana de un sistema de IA y elegir la adecuada para cada caso.",
+   "arranque": {
+    "texto": "¿alcanza con que una persona \"apriete aceptar\" después de que el sistema decide?",
+    "opciones": [
+     "Sí",
+     "No",
+     "Depende"
+    ]
+   },
+   "esquema": "tres niveles. En el circuito (cada decisión) → sobre el circuito (diseño y monitoreo) → al mando (cuándo y cómo se usa, y poder de anular).",
+   "cierre": {
+    "texto": "nombrá las tres formas de supervisión humana",
+    "resp": "en el circuito, sobre el circuito y al mando",
+    "nota": ""
+   }
+  },
+  "M3.6b": {
+   "id": "M3.6b",
+   "titulo": "Cuándo no usar IA",
+   "explicacion": [
+    {
+     "t": "La UNESCO pide que la elección de usar IA, y de qué tipo, se justifique: tiene que ser apropiada y proporcional a un fin legítimo, no violar derechos humanos y basarse en fundamentos científicos sólidos. (UNESCO, párr. 26)"
+    },
+    {
+     "t": "Cuando una decisión tiene un impacto irreversible o difícil de revertir, la decisión final tiene que ser humana. (UNESCO, párr. 26)"
+    },
+    {
+     "t": "Predecir el comportamiento futuro de las personas es especialmente difícil. Muchos sistemas de IA predictiva sobre personas no funcionan como se promete. (ASO, cap. 1)"
+    },
+    {
+     "t": "Automatizar puede eliminar el margen de criterio humano, que es útil cuando no se puede especificar de antemano cómo tomar cada decisión. (FAIR)"
+    },
+    {
+     "t": "Antes de usar IA, preguntate: ¿hace falta? ¿hay alternativas más simples? ¿qué pasa si se equivoca? (GUIA-CP) Decidir no usar un sistema en una situación es parte de la supervisión humana. (HLEG)"
+    }
+   ],
+   "ejemplo": {
+    "F": "tu organismo evalúa un sistema que predice qué familias van a dejar de cumplir requisitos de un programa. Antes de comprarlo, pedís evidencia independiente de que funciona y analizás qué pasaría con quienes clasifique mal.",
+    "C": "un servicio ofrece \"detectar con IA\" si tu pareja te miente por la voz. No hay base científica sólida para algo así: mejor no usarlo."
+   },
+   "preguntas": [
+    {
+     "flags": [
+      "S"
+     ],
+     "expl": "el principio de proporcionalidad pide justificar el uso. Fuente: UNESCO, párr. 26.",
+     "tipo": "mc",
+     "texto": "Según la UNESCO, ¿qué tiene que cumplir la decisión de usar un sistema de IA?",
+     "opciones": [
+      {
+       "t": "Ser la opción más moderna.",
+       "ok": false
+      },
+      {
+       "t": "Ser apropiada y proporcional a un fin legítimo, respetar los derechos humanos y tener bases científicas sólidas.",
+       "ok": true
+      },
+      {
+       "t": "Ser la más barata.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "cuando el impacto es irreversible o difícil de revertir, debe aplicarse la determinación humana final. Fuente: UNESCO, párr. 26.",
+     "tipo": "mc",
+     "texto": "¿Qué pasa con las decisiones de impacto irreversible?",
+     "opciones": [
+      {
+       "t": "La decisión final tiene que ser humana.",
+       "ok": true
+      },
+      {
+       "t": "Se automatizan para evitar errores humanos.",
+       "ok": false
+      },
+      {
+       "t": "Se sortean.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "la supervisión \"al mando\" incluye decidir no usar el sistema. Fuente: HLEG.",
+     "tipo": "vf",
+     "texto": "Verdadero o falso: decidir no usar un sistema de IA en una situación puede ser parte de la supervisión humana.",
+     "ok": true
+    },
+    {
+     "flags": [
+      "F"
+     ],
+     "expl": "la IA predictiva sobre personas muchas veces no funciona como se promete. Fuente: ASO, cap. 1.",
+     "tipo": "mc",
+     "texto": "Un proveedor ofrece un sistema que predice el comportamiento futuro de beneficiarios. ¿Qué pedís primero?",
+     "opciones": [
+      {
+       "t": "Un descuento.",
+       "ok": false
+      },
+      {
+       "t": "Evidencia independiente de que funciona y un análisis de los errores posibles.",
+       "ok": true
+      },
+      {
+       "t": "Que lo instalen cuanto antes.",
+       "ok": false
+      }
+     ]
+    }
+   ],
+   "min": 6,
+   "objetivo": "reconocer situaciones en las que no conviene usar IA y justificar la decisión.",
+   "arranque": {
+    "texto": "¿alguna vez decidir no usar una tecnología puede ser la mejor decisión?",
+    "opciones": [
+     "Sí",
+     "No",
+     "Depende"
+    ]
+   },
+   "mito": "\"Si existe la tecnología, hay que usarla.\"",
+   "cierre": {
+    "texto": "completá: \"Cuando el impacto es irreversible, la decisión final tiene que ser ______.\"",
+    "resp": "humana",
+    "nota": ""
+   }
+  },
   "M7.1a": {
    "id": "M7.1a",
    "titulo": "Phishing potenciado con IA",
@@ -3488,6 +4849,165 @@ window.CONTENIDO = {
      "t": "Un capítulo de un libro de dominio público, para resumirlo",
      "caja": "si",
      "expl": "Es un texto público."
+    }
+   ]
+  },
+  "M3-mision": {
+   "id": "M3-mision",
+   "tipo": "clasificar",
+   "titulo": "Caso en lupa",
+   "insignia": "Lupa ética",
+   "minimo": 9,
+   "consigna": "Cada tarjeta describe un problema en un sistema de IA. Elegí qué principio se rompió primero.",
+   "cierre": [
+    "Para llevarte",
+    "La mayoría de los casos rompe varios principios a la vez.\nPor eso se revisan juntos: equidad, transparencia, supervisión humana y protección de datos.",
+    "Usá estos cuatro principios como lista de control antes de implementar un sistema."
+   ],
+   "cajas": [
+    {
+     "id": "equidad",
+     "t": "Equidad y no discriminación"
+    },
+    {
+     "id": "transparencia",
+     "t": "Transparencia y explicabilidad"
+    },
+    {
+     "id": "supervision",
+     "t": "Supervisión humana"
+    },
+    {
+     "id": "datos",
+     "t": "Protección de datos personales"
+    }
+   ],
+   "tarjetas": [
+    {
+     "id": "1",
+     "ruta": null,
+     "t": "Un sistema de detección de fraude usa la nacionalidad de las personas como factor de riesgo",
+     "caja": "equidad",
+     "expl": "Es el caso de las asignaciones para cuidado infantil en Países Bajos: la nacionalidad llevó a perfilamiento discriminatorio (AMN)."
+    },
+    {
+     "id": "2",
+     "ruta": null,
+     "t": "Las personas acusadas de fraude preguntan qué dato estaba mal y el organismo se niega a explicarlo",
+     "caja": "transparencia",
+     "expl": "Sin explicación, nadie puede defenderse ni corregir errores. También pasó en Países Bajos (AMN)."
+    },
+    {
+     "id": "3",
+     "ruta": null,
+     "t": "Un tribunal concluye que no se puede saber qué datos llevan a marcar a alguien como \"de riesgo\"",
+     "caja": "transparencia",
+     "expl": "Fue el centro del fallo sobre SyRI: la ley no era suficientemente transparente ni verificable (SYRI)."
+    },
+    {
+     "id": "4",
+     "ruta": null,
+     "t": "Un sistema cruza datos de muchos organismos sobre barrios enteros, más allá de lo necesario para el fin",
+     "caja": "datos",
+     "expl": "Va contra la limitación de la finalidad y la minimización de datos (SYRI; LEY, arts. 7 y 8)."
+    },
+    {
+     "id": "5",
+     "ruta": null,
+     "t": "Un equipo acepta todas las recomendaciones del sistema sin revisarlas porque \"casi nunca se equivoca\"",
+     "caja": "supervision",
+     "expl": "Es \"dormirse al volante\": la supervisión deja de ser real (MOL, cap. 6; ENIA, principio 4)."
+    },
+    {
+     "id": "6",
+     "ruta": null,
+     "t": "Un modelo de contratación no usa el género, pero sí variables muy relacionadas con él, y termina descartando más mujeres",
+     "caja": "equidad",
+     "expl": "Discriminación indirecta por variables sustitutas (FAIR)."
+    },
+    {
+     "id": "7F",
+     "ruta": "F",
+     "t": "Un programa calcula deudas de beneficiarios con un promedio de ingresos que no corresponde a la ley",
+     "caja": "supervision",
+     "expl": "En Robodebt, los controles no frenaron un sistema que producía resultados inexactos (ROBO). También afecta la legalidad."
+    },
+    {
+     "id": "8F",
+     "ruta": "F",
+     "t": "Un organismo usa un puntaje automático para negar un beneficio y no ofrece forma de impugnar",
+     "caja": "transparencia",
+     "expl": "La Ley 18.331 reconoce el derecho a impugnar y a conocer los criterios de valoración (LEY, art. 16)."
+    },
+    {
+     "id": "9F",
+     "ruta": "F",
+     "t": "Para entrenar un modelo, un organismo reutiliza datos de salud recogidos para otro trámite, sin evaluar si es compatible",
+     "caja": "datos",
+     "expl": "El principio de finalidad no permite usos incompatibles con el original (LEY, art. 8)."
+    },
+    {
+     "id": "10F",
+     "ruta": "F",
+     "t": "Un modelo para priorizar inspecciones aprende de diez años de inspecciones concentradas en los mismos barrios",
+     "caja": "equidad",
+     "expl": "Los datos del pasado arrastran decisiones pasadas (FAIR)."
+    },
+    {
+     "id": "11F",
+     "ruta": "F",
+     "t": "Nadie en el organismo sabe quién es responsable del sistema ni cómo se audita",
+     "caja": "supervision",
+     "expl": "La Estrategia pide definir responsables y sistemas auditables (ENIA, principio 7)."
+    },
+    {
+     "id": "12F",
+     "ruta": "F",
+     "t": "Un chat de atención responde como si fuera una persona y nunca avisa que es automático",
+     "caja": "transparencia",
+     "expl": "Las personas tienen derecho a saber cuándo interactúan con IA (OCDE, 1.3; ENIA, principio 6)."
+    },
+    {
+     "id": "7C",
+     "ruta": "C",
+     "t": "Un modelo ajusta las notas de un examen y, tras las quejas, las autoridades deciden volver a las notas de los docentes",
+     "caja": "supervision",
+     "expl": "En el Reino Unido, en 2020, el regulador dio marcha atrás y priorizó el criterio de los docentes (OFQ)."
+    },
+    {
+     "id": "8C",
+     "ruta": "C",
+     "t": "Una aseguradora sube mucho las tarifas a personas mayores porque el modelo detectó que comparan menos precios",
+     "caja": "equidad",
+     "expl": "El regulador de Maryland rechazó el modelo por discriminatorio (ASO, cap. 1)."
+    },
+    {
+     "id": "9C",
+     "ruta": "C",
+     "t": "Un comercio te rechaza un crédito por una \"evaluación automática\" y no te dice en qué se basó",
+     "caja": "transparencia",
+     "expl": "Tenés derecho a conocer los criterios de valoración e impugnar (LEY, art. 16)."
+    },
+    {
+     "id": "10C",
+     "ruta": "C",
+     "t": "Una app municipal pide tu ubicación permanente aunque solo la necesita para un trámite puntual",
+     "caja": "datos",
+     "expl": "Los datos tienen que ser adecuados y no excesivos para el fin (LEY, art. 7)."
+    },
+    {
+     "id": "11C",
+     "ruta": "C",
+     "t": "Un sistema de salud prioriza pacientes según cuánto se gastó antes en ellos, y perjudica a un grupo que históricamente recibió menos atención",
+     "caja": "equidad",
+     "expl": "El objetivo elegido (el gasto) no representaba la necesidad real (FAIR)."
+    },
+    {
+     "id": "12C",
+     "ruta": "C",
+     "t": "Un sistema decide automáticamente cortar un servicio básico y nadie puede revisar el caso",
+     "caja": "supervision",
+     "expl": "Las decisiones de impacto difícil de revertir requieren decisión humana final (UNESCO, párr. 26)."
     }
    ]
   },
