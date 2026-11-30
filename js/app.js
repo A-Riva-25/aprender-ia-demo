@@ -169,7 +169,7 @@
     var misionPend = C.modulos.filter(function (m) { var mi = S.misiones[m.mision]; return misionDisponible(m) && !(mi && mi.superada); })[0];
     if (misionPend && (!sig || moduloDe(sig) !== misionPend || sig === misionPend.mision_tras)) {
       var mi = C.misiones[misionPend.mision];
-      return accion(misionPend.id === "M1" ? "pasos-juego" : "mano-bandera", "Misión desbloqueada", mi.titulo, "Poné a prueba lo que aprendiste con casos.", "#/mision/" + mi.id, "Jugar la misión");
+      return accion(mi.tipo === "clasificar" ? "pasos-juego" : "mano-bandera", "Misión desbloqueada", mi.titulo, "Poné a prueba lo que aprendiste con casos.", "#/mision/" + mi.id, "Jugar la misión");
     }
     if (sig) {
       var L = C.lecciones[sig], emp = !!S.lecciones[sig];
@@ -186,12 +186,12 @@
       '<div class="hero"><div><p class="kicker">' + nombreRuta(S.ruta) + "</p><h1>Hola, <mark>¿seguimos?</mark></h1>" +
       '<p class="lead">Una acción por vez. Arrancá por lo que te proponemos acá abajo.</p></div>' + img("telescopio", "ilu") + "</div>" +
       avisoGuardado() + tarjetaAccion() +
-      '<section><div class="grid3">' +
+      '<section><div class="gridauto">' +
       '<div class="card"><p class="kicker">Meta de la semana</p><div class="avance"><div class="barra"><i style="width:' + Math.min(100, hechas / S.meta * 100) + '%"></i></div>' + hechas + "/" + S.meta + "</div>" +
       '<p class="small muted" style="margin:8px 0 0">' + (hechas >= S.meta ? "Cumpliste tu meta. Lo que sumes ahora es extra." : "Microlecciones terminadas desde el lunes.") + "</p></div>" +
       C.modulos.map(function (m) { var d = dominioModulo(m); return '<div class="card"><p class="kicker">Dominio ' + m.id + '</p><div class="avance"><div class="barra"><i style="width:' + (d.n / d.t * 100) + '%"></i></div>' + d.n + "/" + d.t + '</div><p class="small muted" style="margin:8px 0 0">Microlecciones dominadas.</p></div>'; }).join("") +
       "</div></section>" +
-      '<section><p class="kicker">Tu ruta</p><h2>Módulos</h2><div class="grid2">' +
+      '<section><p class="kicker">Tu ruta</p><h2>Módulos</h2><div class="gridmods">' +
       C.modulos.map(tarjetaModulo).join("") + "</div></section>";
   }
   function tarjetaModulo(m) {
@@ -202,7 +202,7 @@
   }
   function vRuta() {
     $app.innerHTML = '<div class="hero"><div><p class="kicker">Ruta guiada, acceso libre</p><h1>Tu <mark>ruta</mark></h1><p class="lead">Te sugerimos un orden, pero podés entrar a cualquier microlección. Si ya sabés un tema, practicá directo.</p></div>' + img("pasos-juego", "ilu") + "</div>" +
-      '<section><div class="grid2">' + C.modulos.map(tarjetaModulo).join("") + "</div></section>";
+      '<section><div class="gridmods">' + C.modulos.map(tarjetaModulo).join("") + "</div></section>";
   }
   function vModulo(id) {
     var m = C.modulos.filter(function (x) { return x.id === id; })[0]; if (!m) return ir("#/ruta");
@@ -339,7 +339,7 @@
       pasos.push({ tipo: "exp", e: e, n: i + 1, total: exp.length });
       if (i % 2 === 1 && i < exp.length - 1 && qi < qs.length - 1) pasos.push({ tipo: "preg", item: qs[qi++] });
     });
-    if (L.caso || L.ejemplo[S.ruta] || L.mito || L.esquema) pasos.push({ tipo: "cierre-exp" });
+    if (L.caso || L.ejemplo[S.ruta] || L.mito || L.esquema || L.tarea) pasos.push({ tipo: "cierre-exp" });
     while (qi < qs.length) pasos.push({ tipo: "preg", item: qs[qi++] });
     if (L.cierre) pasos.push({ tipo: "cierre" });
     pasos.push({ tipo: "resumen" });
@@ -379,6 +379,7 @@
         if (L.ejemplo[S.ruta]) h += '<div class="caja"><p class="kicker">' + (S.ruta === "F" ? "En tu trabajo" : "En tu vida") + '</p><p style="margin:0">' + md(L.ejemplo[S.ruta]) + "</p></div>";
         if (L.esquema) h += '<div class="caja"><p class="kicker">Esquema</p>' + flujo(L.esquema) + "</div>";
         if (L.mito) h += '<div class="caja mito"><p class="kicker">Mito frecuente</p><p style="margin:0">' + md(L.mito) + "</p></div>";
+        if (L.tarea) h += '<div class="caja"><p class="kicker">Tarea afuera, opcional</p><p style="margin:0">' + md(L.tarea) + '</p><p class="small muted" style="margin:8px 0 0">Hacela con tu propia herramienta. No se corrige en la plataforma.</p></div>';
         h += boton();
       } else if (p.tipo === "preg" || p.tipo === "cierre") {
         h += '<div id="q"></div>';
@@ -459,7 +460,7 @@
     var i = -1, puntos = 0, max = mi.tipo === "clasificar" ? lista.length : lista.length * 2, minimo = mi.minimo;
     function intro() {
       $app.innerHTML = '<div class="hero"><div><p class="kicker">Misión · ' + m.id + "</p><h1>" + esc(mi.titulo) + '</h1><p class="lead">' +
-        (mi.tipo === "clasificar" ? "Van a aparecer " + lista.length + " tarjetas. Decidí si cada una es IA y, si lo es, qué hace." : "Van a aparecer " + lista.length + " mensajes, llamadas y videos. Decidí si son confiables y qué harías.") + "</p>" +
+        (mi.tipo === "clasificar" ? "Van a aparecer " + lista.length + " tarjetas. " + esc(mi.consigna || "") : "Van a aparecer " + lista.length + " mensajes, llamadas y videos. Decidí si son confiables y qué harías.") + "</p>" +
         '<ul class="facts"><li>' + ico("estrella") + "Insignia: " + esc(mi.insignia) + "</li><li>" + ico("tilde") + "Para superarla: " + minimo + " de " + max + "</li></ul>" +
         '<div class="btn-row" style="margin-top:20px"><button class="btn" id="go">Empezar' + ico("flecha") + "</button></div></div>" + img(mi.tipo === "clasificar" ? "pasos-juego" : "mano-bandera", "ilu") + "</div>" +
         (mi.tipo !== "clasificar" ? '<p class="aviso">' + ico("alerta") + "Todos los mensajes son ejemplos ficticios con fines educativos. No usan personas ni marcas reales.</p>" : "");
@@ -473,7 +474,7 @@
       if (mi.tipo === "clasificar") {
         h += '<div class="pieza">' + md(t.t) + '</div><p class="kicker" style="margin-top:18px">¿En qué caja va?</p><div class="cajas">' +
           mi.cajas.map(function (c, k) { return '<button class="opcion caja-b" data-c="' + c.id + '"><span class="letra">' + (k + 1) + "</span><span>" + esc(c.t) + "</span></button>"; }).join("") + '</div><div id="fb" aria-live="polite"></div>' +
-          pie('<span class="teclas"><kbd>1</kbd>–<kbd>4</kbd> para elegir</span>');
+          pie('<span class="teclas"><kbd>1</kbd>–<kbd>' + mi.cajas.length + '</kbd> para elegir</span>');
       } else {
         var mt = t.t.match(/^([^:]{3,60}):\s*(.+)$/), tipo = mt ? mt[1] : "Mensaje", cuerpo = mt ? mt[2] : t.t;
         h += '<div class="pieza"><span class="tipo">' + esc(tipo) + "</span>" + md(cuerpo) + '<span class="ficticio">Ejemplo ficticio con fines educativos</span></div><div id="etapa"></div><div id="fb" aria-live="polite"></div>';
@@ -495,7 +496,7 @@
       }
       $app.querySelectorAll(".caja-b").forEach(function (b) { b.onclick = function () { elegir(b.dataset.c); }; });
       onTeclas(function (e) {
-        if (/^[1-4]$/.test(e.key)) elegir(mi.cajas[+e.key - 1].id);
+        if (/^[1-9]$/.test(e.key) && +e.key <= mi.cajas.length) elegir(mi.cajas[+e.key - 1].id);
         else if (e.key === "Enter" && hecho && !e.target.matches("button")) { i++; pintar(); }
       });
     }
@@ -536,7 +537,7 @@
       guardar();
       $app.innerHTML = '<div class="player"><div class="paso"><div class="celebra">' + img(mi.tipo === "clasificar" ? "pasos-juego" : "mano-bandera", "", "").replace("<img", '<img style="width:100px"') + '<div><p class="kicker">Misión terminada</p><h2 style="margin:0">' + (sup ? "Misión <mark>superada</mark>" : "Casi: <mark>probá otra vez</mark>") + "</h2></div></div>" +
         '<div class="grid2" style="margin-top:20px"><div class="card"><p class="kicker">Puntaje</p><p class="resumen-num" style="margin:0">' + puntos + "/" + max + '</p><p class="small muted">Para superarla: ' + minimo + '.</p></div><div class="card' + (sup ? " done" : "") + '"><p class="kicker">Insignia</p><h3>' + esc(mi.insignia) + '</h3><p class="small">' + (sup ? (primera ? "La ganaste ahora. +50 puntos de aprendizaje." : "Ya la tenías.") : "Te faltan " + (minimo - puntos) + " para ganarla.") + "</p></div></div>" +
-        (mi.tipo === "clasificar" ? '<div class="caja"><p class="kicker">Dos preguntas para cualquier caso</p><p style="margin:0">1. ¿El comportamiento salió de aprender de datos o lo escribió una persona?<br>2. ¿Qué tarea hace: clasifica, predice, reconoce o genera?</p><p class="small muted">La frontera es difusa: que algo se llame IA depende también del uso y del marketing.</p></div>'
+        (mi.tipo === "clasificar" && mi.cierre ? '<div class="caja"><p class="kicker">' + esc(mi.cierre[0]) + '</p><p style="margin:0">' + esc(mi.cierre[1]).replace(/\n/g, "<br>") + '</p><p class="small muted">' + esc(mi.cierre[2]) + "</p></div>"
           : '<div class="caja"><p class="kicker">El hábito</p><h3>Frená, cambiá de canal, confirmá</h3><p class="small" style="margin:0">No se trata de desconfiar de todo: algunas piezas eran confiables. La clave es verificar cuando hay urgencia, secreto o un pedido de datos o de dinero.</p></div>') +
         '<div class="btn-row" style="margin-top:20px">' + (sup ? '<a class="btn" href="#/inicio">Volver al inicio' + ico("flecha") + "</a>" : '<button class="btn" id="otra">Jugar otra vez' + ico("flecha") + "</button>") + '<a class="link" href="#/modulo/' + m.id + '">Ver el módulo' + ico("flecha") + "</a></div></div></div>";
       var o = document.getElementById("otra"); if (o) o.onclick = function () { vMision(id); };

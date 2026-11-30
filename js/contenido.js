@@ -23,6 +23,28 @@ window.CONTENIDO = {
    "mision": "M1-mision"
   },
   {
+   "id": "M2",
+   "titulo": "Usar IA en el trabajo",
+   "ilus": "rompecabezas-equipos",
+   "bajada": "Pedir bien, verificar siempre y saber qué no cargar.",
+   "mision_tras": "M2.4a",
+   "lecciones": [
+    "M2.1a",
+    "M2.1b",
+    "M2.2a",
+    "M2.2b",
+    "M2.3a",
+    "M2.3b",
+    "M2.3c",
+    "M2.4a",
+    "M2.4b",
+    "M2.5a",
+    "M2.5b",
+    "M2.6a"
+   ],
+   "mision": "M2-mision"
+  },
+  {
    "id": "M7.1",
    "titulo": "Que no te engañen: IA y ciberseguridad básica",
    "ilus": "faro",
@@ -1286,6 +1308,1383 @@ window.CONTENIDO = {
     "abierta": true
    }
   },
+  "M2.1a": {
+   "id": "M2.1a",
+   "titulo": "Qué pasa cuando le escribís a un chat",
+   "explicacion": [
+    {
+     "t": "Los asistentes de texto funcionan con **modelos de lenguaje grandes**. Lo que hacen es predecir la siguiente pieza de texto, llamada **token** (una palabra o parte de una palabra), y repetir eso una y otra vez. En el fondo, son un autocompletado muy elaborado, como el del teclado del celular. (MOL, cap. 1)"
+    },
+    {
+     "t": "Si escribís \"Pienso, luego…\", casi siempre va a completar \"existo\", porque es lo más probable. Si la frase es rara, hay muchas continuaciones posibles, y la mayoría de los modelos agrega un poco de azar: por eso la misma pregunta puede dar respuestas distintas. (MOL, cap. 1)"
+    },
+    {
+     "t": "Para aprender, el modelo lee enormes cantidades de texto (sitios web, libros, artículos) y ajusta miles de millones de valores internos llamados **pesos**. El primer ChatGPT tenía 175.000 millones. Nadie los programó a mano: el modelo los aprende solo. (MOL, cap. 1)"
+    },
+    {
+     "t": "Después viene un ajuste con personas: evaluadores califican respuestas y el modelo se entrena para dar más de las buenas y menos de las malas. Se llama aprendizaje por refuerzo con retroalimentación humana. (MOL, cap. 1)"
+    },
+    {
+     "t": "El modelo también aprende sesgos, errores y falsedades de los textos que leyó. (MOL, cap. 1)"
+    }
+   ],
+   "ejemplo": {
+    "F": "pedís dos veces \"redactá un saludo para la apertura de la feria departamental\" y obtenés dos textos distintos. No es un error: el modelo agrega azar a propósito.",
+    "C": "le pedís una receta con lo que tenés en la heladera y, al repetir la pregunta, te propone otra. Las dos pueden servir."
+   },
+   "preguntas": [
+    {
+     "flags": [
+      "S"
+     ],
+     "expl": "predice el siguiente token, lo agrega y repite el proceso. Por eso Mollick lo compara con un autocompletado muy elaborado. Fuente: MOL, cap. 1.",
+     "tipo": "mc",
+     "texto": "¿Qué hace, en esencia, un modelo de lenguaje cuando responde?",
+     "opciones": [
+      {
+       "t": "Busca la respuesta en una base de datos.",
+       "ok": false
+      },
+      {
+       "t": "Predice, una y otra vez, la siguiente pieza de texto más probable.",
+       "ok": true
+      },
+      {
+       "t": "Copia la respuesta de una persona que está conectada.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "cuando hay muchas continuaciones posibles, el azar hace que cada respuesta sea algo diferente. Fuente: MOL, cap. 1.",
+     "tipo": "mc",
+     "texto": "¿Por qué la misma pregunta puede dar respuestas distintas?",
+     "opciones": [
+      {
+       "t": "Porque el modelo se olvida de lo que respondió.",
+       "ok": false
+      },
+      {
+       "t": "Porque la mayoría de los modelos agrega un poco de azar al elegir la continuación.",
+       "ok": true
+      },
+      {
+       "t": "Porque cada respuesta la escribe una persona distinta.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "los pesos los aprende el propio modelo durante el entrenamiento, leyendo grandes cantidades de texto. Fuente: MOL, cap. 1.",
+     "tipo": "vf",
+     "texto": "Verdadero o falso: los miles de millones de pesos de un modelo los programaron personas, uno por uno.",
+     "ok": false
+    },
+    {
+     "flags": [],
+     "expl": "aprende de todo lo que lee, incluidos sesgos, errores y falsedades. Fuente: MOL, cap. 1.",
+     "tipo": "vf",
+     "texto": "Verdadero o falso: un modelo puede aprender sesgos y errores de los textos con los que se entrenó.",
+     "ok": true
+    }
+   ],
+   "min": 7,
+   "objetivo": "explicar con tus palabras cómo genera texto un asistente de IA y por qué no siempre responde lo mismo.",
+   "arranque": {
+    "texto": "si le hacés la misma pregunta dos veces a un asistente, ¿te va a responder exactamente lo mismo?",
+    "opciones": [
+     "Sí",
+     "No",
+     "No sé"
+    ]
+   },
+   "esquema": "tu mensaje → el modelo predice un token → lo agrega → predice el siguiente → … → respuesta.",
+   "mito": "\"Adentro tiene una base de datos con todas las respuestas.\" No guarda textos: guarda patrones sobre qué tokens suelen ir juntos. (MOL, cap. 5)",
+   "cierre": {
+    "texto": "completá: \"Un modelo de lenguaje predice el siguiente ______.\"",
+    "resp": "token",
+    "nota": ""
+   }
+  },
+  "M2.1b": {
+   "id": "M2.1b",
+   "titulo": "Contexto, memoria y conexiones",
+   "explicacion": [
+    {
+     "t": "La **ventana de contexto** es todo el texto que el modelo puede tener en cuenta al responder: tus mensajes, sus respuestas y lo que adjuntaste. Es distinta de lo que aprendió en el entrenamiento: funciona como una memoria de trabajo. (ANTH-CTX)"
+    },
+    {
+     "t": "En una conversación, cada mensaje y cada respuesta se van acumulando. Cuando la conversación es muy larga, algunas herramientas descartan lo más viejo. (ANTH-CTX)"
+    },
+    {
+     "t": "Más contexto no siempre es mejor: cuando el texto es muy largo, la precisión baja. Conviene darle lo relevante, no todo lo que tenés. (ANTH-CTX)"
+    },
+    {
+     "t": "Los asistentes se conectan cada vez más con el mundo: leen y escriben documentos, ven imágenes, escuchan, navegan la web y se integran al correo y al navegador. (MOL, cap. 3)"
+    },
+    {
+     "t": "Lo que cargás no suele cambiar al modelo en el momento, pero podría usarse en entrenamientos futuros. Algunas empresas ofrecen modos privados; igual, vos decidís cuánto confiar en esas promesas. (MOL, cap. 3) Lo vemos a fondo en M2.4."
+    },
+    {
+     "t": "Hay asistentes de uso general (por ejemplo ChatGPT, Claude o Gemini) y asistentes integrados en programas de oficina (por ejemplo Copilot en Microsoft 365). (GUIA-CP; UKPB)"
+    }
+   ],
+   "ejemplo": {
+    "F": "pegás un reglamento de 80 páginas y preguntás por un artículo. Rinde más si pegás solo el capítulo que importa y decís qué buscás.",
+    "C": "en una conversación larga sobre un viaje, el asistente \"olvida\" un dato que diste al principio. Repetirlo en el mensaje nuevo suele resolverlo."
+   },
+   "preguntas": [
+    {
+     "flags": [
+      "S"
+     ],
+     "expl": "es una memoria de trabajo, distinta de lo aprendido en el entrenamiento. Fuente: ANTH-CTX.",
+     "tipo": "mc",
+     "texto": "¿Qué es la ventana de contexto de un asistente?",
+     "opciones": [
+      {
+       "t": "La pantalla donde escribís.",
+       "ok": false
+      },
+      {
+       "t": "Todo el texto que el modelo puede tener en cuenta al responder: la conversación y lo que adjuntaste.",
+       "ok": true
+      },
+      {
+       "t": "Todo lo que el modelo leyó durante su entrenamiento.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "con textos muy largos la precisión baja. Importa elegir bien qué le das. Fuente: ANTH-CTX.",
+     "tipo": "vf",
+     "texto": "Verdadero o falso: cuanto más texto le des, siempre mejor responde.",
+     "ok": false
+    },
+    {
+     "flags": [],
+     "expl": "no suele cambiar al modelo en el momento, pero puede usarse en entrenamientos futuros. Hay que revisar las condiciones de cada herramienta. Fuente: MOL, cap. 3.",
+     "tipo": "mc",
+     "texto": "¿Qué puede pasar con la información que cargás en un asistente?",
+     "opciones": [
+      {
+       "t": "Se borra siempre apenas cerrás la ventana.",
+       "ok": false
+      },
+      {
+       "t": "Podría usarse para entrenar versiones futuras del modelo, según la herramienta.",
+       "ok": true
+      },
+      {
+       "t": "Queda publicada en internet.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "los asistentes integrados viven dentro de las herramientas que ya usás y tienen sus propios riesgos y reglas. Fuente: UKPB.",
+     "tipo": "mc",
+     "texto": "¿Cuál de estos es un asistente integrado en programas de oficina?",
+     "opciones": [
+      {
+       "t": "Copilot en Microsoft 365.",
+       "ok": true
+      },
+      {
+       "t": "Una calculadora.",
+       "ok": false
+      },
+      {
+       "t": "Un buscador de expedientes por número.",
+       "ok": false
+      }
+     ]
+    }
+   ],
+   "min": 7,
+   "objetivo": "explicar qué \"ve\" un asistente cuando le escribís y qué puede pasar con lo que le cargás.",
+   "arranque": {
+    "texto": "si mañana abrís una conversación nueva, ¿el asistente se acuerda de lo que le contaste hoy?",
+    "opciones": [
+     "Sí",
+     "No",
+     "Depende"
+    ]
+   },
+   "cierre": {
+    "texto": "completá: \"La ventana de contexto funciona como la memoria de ______ del modelo.\"",
+    "resp": "trabajo",
+    "nota": ""
+   }
+  },
+  "M2.2a": {
+   "id": "M2.2a",
+   "titulo": "Las partes de una buena instrucción",
+   "explicacion": [
+    {
+     "t": "Sin contexto, la respuesta suena genérica, porque el modelo sigue los patrones más comunes de lo que leyó. Para romper el patrón, dale **contexto y restricciones**. (MOL, cap. 3)"
+    },
+    {
+     "t": "Decirle **qué papel cumplir** le da una perspectiva: \"actuá como docente de adultos\" da otro resultado que \"actuá como payaso de circo\". No es magia, pero orienta el tono y el enfoque. (MOL, cap. 3; ANTH)"
+    },
+    {
+     "t": "Sé **claro y explícito**. Una prueba útil: mostrale tu instrucción a un colega que no sabe nada de la tarea. Si él no podría seguirla, el asistente tampoco. (ANTH)"
+    },
+    {
+     "t": "Contale **para qué** lo necesitás: explicar el motivo ayuda a que entienda el objetivo. (ANTH)"
+    },
+    {
+     "t": "Dale **ejemplos** de lo que querés. La guía de Anthropic recomienda de 3 a 5, relevantes y variados. (ANTH)"
+    },
+    {
+     "t": "Decí qué hacer, en lugar de qué no hacer. Y si el orden importa, poné los pasos numerados. (ANTH)"
+    },
+    {
+     "t": "Una guía para empleados públicos propone esta estructura: contexto general, objetivo específico, elementos necesarios y formato requerido. (GUIA-CP)"
+    }
+   ],
+   "ejemplo": {
+    "F": "en lugar de \"escribí una nota\", probá: \"Actuá como redactor de una intendencia. Redactá una respuesta a un vecino que reclamó por una luminaria apagada en su calle. Tono cordial y claro, máximo 120 palabras. Incluí el plazo estimado de reparación y cómo seguir el reclamo.\" (Sin datos personales: ver M2.4.)",
+    "C": "en lugar de \"armame un menú\", probá: \"Soy celíaca y cocino para cuatro. Armame un menú semanal de cenas económicas, en una tabla con día, plato e ingredientes.\""
+   },
+   "preguntas": [
+    {
+     "flags": [
+      "S"
+     ],
+     "expl": "sin contexto ni restricciones, el modelo va a lo más típico. Romper ese patrón da respuestas más útiles. Fuente: MOL, cap. 3.",
+     "tipo": "mc",
+     "texto": "¿Por qué una instrucción sin contexto suele dar una respuesta genérica?",
+     "opciones": [
+      {
+       "t": "Porque el asistente está cansado.",
+       "ok": false
+      },
+      {
+       "t": "Porque el modelo sigue los patrones más comunes de lo que leyó.",
+       "ok": true
+      },
+      {
+       "t": "Porque las respuestas cortas son más baratas.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "si una persona sin contexto no la entiende, el asistente tampoco. Fuente: ANTH.",
+     "tipo": "mc",
+     "texto": "¿Qué prueba propone la guía de Anthropic para saber si una instrucción es clara?",
+     "opciones": [
+      {
+       "t": "Mostrársela a un colega sin contexto y ver si podría seguirla.",
+       "ok": true
+      },
+      {
+       "t": "Escribirla en mayúsculas.",
+       "ok": false
+      },
+      {
+       "t": "Repetirla tres veces.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "cada parte orienta algo distinto: quién habla, cómo se entrega, qué límites tiene y para qué sirve. Fuentes: ANTH; GUIA-CP.",
+     "tipo": "unir",
+     "texto": "Uní cada parte de la instrucción con un ejemplo.",
+     "pares": [
+      [
+       "rol",
+       "\"Actuá como redactor de una intendencia\""
+      ],
+      [
+       "formato",
+       "\"en una tabla con tres columnas\""
+      ],
+      [
+       "restricción",
+       "\"máximo 120 palabras\""
+      ],
+      [
+       "motivo",
+       "\"es para publicar en la web del organismo\""
+      ]
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "funciona mejor indicar lo que querés que lo que no querés. Fuente: ANTH.",
+     "tipo": "mc",
+     "texto": "¿Cuál de estas instrucciones sigue mejor la recomendación de decir qué hacer?",
+     "opciones": [
+      {
+       "t": "\"No uses viñetas.\"",
+       "ok": false
+      },
+      {
+       "t": "\"Escribí en párrafos breves y conectados.\"",
+       "ok": true
+      },
+      {
+       "t": "\"Nada de listas, por favor.\"",
+       "ok": false
+      }
+     ]
+    }
+   ],
+   "min": 8,
+   "objetivo": "escribir una instrucción con rol, tarea, contexto, formato, restricciones y ejemplos.",
+   "arranque": {
+    "texto": "¿cómo le pedirías a un asistente que redacte una nota? Pensá la frase antes de seguir.",
+    "opciones": []
+   },
+   "esquema": "una instrucción armada por piezas: rol + tarea + contexto + formato + restricciones + ejemplos.",
+   "mito": "\"Hay una frase mágica que hace que la IA responda mejor.\" Lo que funciona es dar contexto claro, no trucos.",
+   "cierre": {
+    "texto": "completá: \"Para que la respuesta no sea genérica, dale contexto y ______.\"",
+    "resp": "restricciones",
+    "nota": ""
+   }
+  },
+  "M2.2b": {
+   "id": "M2.2b",
+   "titulo": "Iterar y trabajar con documentos",
+   "explicacion": [
+    {
+     "t": "Trabajá con el asistente como con un **coeditor**: con idas y vueltas. Mollick cuenta que sus estudiantes, al principio, daban instrucciones vagas y obtenían ensayos mediocres; cuando empezaron a refinar y redirigir, la calidad mejoró mucho. (MOL, cap. 3)"
+    },
+    {
+     "t": "**Pedí por partes:** primero la estructura general, después cada apartado, al final adaptá el contenido técnico. (GUIA-CP)"
+    },
+    {
+     "t": "Si estás trabado, **pedí opciones**: por ejemplo, diez versiones de un párrafo en estilos distintos. Aunque no uses ninguna tal cual, te muestran caminos. (MOL, cap. 6)"
+    },
+    {
+     "t": "Usalo como **revisor**: pedile que lea tu texto como lo leería una persona común y te diga qué no se entiende. Mollick creó un \"lector promedio\" que le marcaba dónde faltaban definiciones y transiciones. (MOL, cap. 6)"
+    },
+    {
+     "t": "Podés **adjuntar un documento** para resumirlo o compararlo. Después, revisá el resultado contra el original: Mollick hizo resumir con IA un artículo de un colega, lo corrigió y se lo mandó al autor para que lo validara. (MOL, cap. 6) Y recordá qué no se carga (M2.4)."
+    },
+    {
+     "t": "Cuando una instrucción te funcione, **guardala** para reutilizarla y compartila con tu equipo."
+    }
+   ],
+   "ejemplo": {
+    "F": "pedís la estructura de un informe técnico sobre el estado de los espacios públicos; después, el apartado de diagnóstico; después, ajustás los términos técnicos y verificás la normativa citada. (GUIA-CP, adaptado)",
+    "C": "escribiste una carta de reclamo a tu proveedor de internet. Le pedís al asistente que la lea como un empleado de atención al cliente y te diga qué parte no queda clara."
+   },
+   "preguntas": [
+    {
+     "flags": [
+      "S"
+     ],
+     "expl": "tratar al asistente como coeditor, con idas y vueltas, mejoró mucho la calidad. Fuente: MOL, cap. 3.",
+     "tipo": "mc",
+     "texto": "¿Qué hicieron los estudiantes de Mollick para mejorar mucho sus resultados?",
+     "opciones": [
+      {
+       "t": "Usaron instrucciones más cortas.",
+       "ok": false
+      },
+      {
+       "t": "Trabajaron con idas y vueltas, refinando y redirigiendo al asistente.",
+       "ok": true
+      },
+      {
+       "t": "Cambiaron de herramienta en cada pregunta.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "es la \"consulta escalonada\" que propone la guía para empleados públicos. Fuente: GUIA-CP.",
+     "tipo": "orden",
+     "texto": "Ordená la consulta por partes.",
+     "items": [
+      "pedir la estructura general",
+      "pedir cada apartado",
+      "adaptar el contenido y verificar"
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "el resumen puede omitir o deformar ideas. Mollick revisó y corrigió el resumen y lo validó con el autor. Fuente: MOL, cap. 6.",
+     "tipo": "vf",
+     "texto": "Verdadero o falso: después de pedirle a un asistente que resuma un documento, conviene revisar el resumen contra el original.",
+     "ok": true
+    },
+    {
+     "flags": [],
+     "expl": "un revisor simulado te da una primera devolución rápida antes de pasárselo a una persona. Fuente: MOL, cap. 6.",
+     "tipo": "mc",
+     "texto": "¿Para qué sirve pedirle al asistente que lea tu texto \"como una persona común\"?",
+     "opciones": [
+      {
+       "t": "Para que lo publique.",
+       "ok": false
+      },
+      {
+       "t": "Para detectar partes que no se entienden o falta de definiciones.",
+       "ok": true
+      },
+      {
+       "t": "Para que lo traduzca.",
+       "ok": false
+      }
+     ]
+    }
+   ],
+   "min": 7,
+   "objetivo": "mejorar un resultado con idas y vueltas, pedir por partes y usar al asistente como revisor.",
+   "arranque": {
+    "texto": "si la primera respuesta del asistente no te sirve, ¿qué hacés?",
+    "opciones": [
+     "Lo dejo",
+     "Pregunto de nuevo igual",
+     "Le explico qué cambiar"
+    ]
+   },
+   "mito": "\"Si la primera respuesta no sirve, la IA no sirve para esa tarea.\"",
+   "cierre": {
+    "texto": "completá: \"Trabajá con el asistente como con un ______, con idas y vueltas.\"",
+    "resp": "coeditor",
+    "nota": ""
+   }
+  },
+  "M2.3a": {
+   "id": "M2.3a",
+   "titulo": "Por qué inventa",
+   "explicacion": [
+    {
+     "t": "Cuando un asistente da un dato falso con tono convincente se dice que **alucina**. No miente a propósito: produce lo que suena probable. (ASO, cap. 1; PRI, 1.2.1)"
+    },
+    {
+     "t": "Una investigación de 2025 explica una causa de fondo: el entrenamiento y la forma de evaluar a estos modelos premian adivinar en lugar de reconocer que no se sabe. (KAL)"
+    },
+    {
+     "t": "Pasa algo parecido a un examen en el que adivinar suma puntos y dejar en blanco no: a la larga conviene arriesgar. Por eso un asistente rara vez dice \"no sé\"."
+    },
+    {
+     "t": "Los errores aparecen sobre todo en datos precisos: números de ley, fechas, cifras, citas textuales, nombres y referencias bibliográficas."
+    },
+    {
+     "t": "Una guía para empleados públicos lo dice en dos líneas: la IA generativa \"no garantiza la precisión al 100 %\" y, si cita normativa incorrecta, el resultado no se usa. (GUIA-CP)"
+    },
+    {
+     "t": "Un caso real: en 2023, un abogado de Estados Unidos presentó ante un tribunal un escrito con seis casos judiciales que había buscado con ChatGPT. Ninguno existía. El juez lo multó junto con su colega. (MOL, cap. 5)"
+    },
+    {
+     "t": "Tampoco sirve preguntarle por qué se equivocó: no conoce sus propios procesos y va a generar una explicación que suene bien. (MOL, cap. 5)"
+    }
+   ],
+   "ejemplo": {
+    "F": "le pedís un informe y cita \"el artículo 14 del decreto que regula el trámite\". El artículo existe, pero dice otra cosa. Sin verificar, el error queda firmado por vos.",
+    "C": "le preguntás qué documentos pide un trámite y te da una lista ordenada y prolija. Uno de los requisitos no existe."
+   },
+   "preguntas": [
+    {
+     "flags": [
+      "S"
+     ],
+     "expl": "los autores muestran que la forma de evaluar a los modelos favorece arriesgar una respuesta antes que decir \"no sé\". Fuente: KAL.",
+     "tipo": "mc",
+     "texto": "Según la investigación de 2025, ¿por qué alucinan los modelos de lenguaje?",
+     "opciones": [
+      {
+       "t": "Porque están conectados a internet y leen noticias falsas.",
+       "ok": false
+      },
+      {
+       "t": "Porque el entrenamiento y la evaluación premian adivinar en lugar de reconocer la incertidumbre.",
+       "ok": true
+      },
+      {
+       "t": "Porque las empresas los programan para mentir.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "los datos precisos son donde un error pasa más desapercibido y hace más daño. Las ideas o el tono se revisan leyendo; los datos, contrastando con la fuente. Fuente: GUIA-CP.",
+     "tipo": "mc",
+     "texto": "¿En qué tipo de contenido es más importante verificar lo que dice un asistente?",
+     "opciones": [
+      {
+       "t": "En una lluvia de ideas para un título.",
+       "ok": false
+      },
+      {
+       "t": "En números de normas, fechas, cifras y citas.",
+       "ok": true
+      },
+      {
+       "t": "En el tono de un correo.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "el asistente no tiene intención. Genera el texto que suena más probable, que no siempre es el verdadero. Fuentes: ASO, cap. 1; PRI, 1.2.1.",
+     "tipo": "vf",
+     "texto": "Verdadero o falso: una alucinación es una mentira intencional del asistente.",
+     "ok": false
+    },
+    {
+     "flags": [
+      "F"
+     ],
+     "expl": "ante normativa citada incorrectamente, la guía para empleados públicos indica no usar el resultado y verificar más. Fuente: GUIA-CP.",
+     "tipo": "mc",
+     "texto": "Un asistente te cita una norma para fundamentar una resolución y, al buscarla, ves que dice otra cosa. ¿Qué hacés?",
+     "opciones": [
+      {
+       "t": "La uso igual, porque la estructura del texto estaba bien.",
+       "ok": false
+      },
+      {
+       "t": "No uso ese resultado y fundamento con la norma verificada.",
+       "ok": true
+      },
+      {
+       "t": "Le pido al asistente que la reescriba hasta que coincida.",
+       "ok": false
+      }
+     ]
+    }
+   ],
+   "min": 6,
+   "objetivo": "explicar por qué un asistente de IA a veces da respuestas falsas con total seguridad.",
+   "arranque": {
+    "texto": "si un asistente no sabe algo, ¿creés que te lo dice?",
+    "opciones": [
+     "Siempre",
+     "A veces",
+     "Casi nunca"
+    ]
+   },
+   "mito": "\"Si no supiera, me lo diría.\"",
+   "cierre": {
+    "texto": "completá: \"Los modelos alucinan porque se los premia por ______ en lugar de reconocer que no saben.\"",
+    "resp": "adivinar",
+    "nota": ""
+   }
+  },
+  "M2.3b": {
+   "id": "M2.3b",
+   "titulo": "Verificar: pedir fuentes y leer en paralelo",
+   "explicacion": [
+    {
+     "t": "Pedile fuentes al asistente, pero no te quedes con eso: las fuentes también pueden estar inventadas. Lo que vale es abrir la fuente y comprobar que dice lo mismo. (GUIA-CP)"
+    },
+    {
+     "t": "Un estudio de Stanford comparó a 10 historiadores con doctorado, 10 verificadores profesionales y 25 estudiantes evaluando sitios web reales. (WIN)"
+    },
+    {
+     "t": "Historiadores y estudiantes se dejaron engañar por logos y nombres de dominio que parecían oficiales. Leían **en vertical**: se quedaban dentro del sitio para juzgarlo. (WIN)"
+    },
+    {
+     "t": "Los verificadores leían **en lateral**: miraban el sitio un momento, abrían otras pestañas para averiguar quién estaba detrás y llegaban a conclusiones mejor fundadas en una fracción del tiempo. (WIN)"
+    },
+    {
+     "t": "Aplicado a la IA: si el asistente te da un dato, no le preguntes al mismo asistente si está seguro. Salí a buscarlo en la fuente oficial: IMPO para normas, el sitio del organismo para trámites, la publicación original para cifras."
+    }
+   ],
+   "ejemplo": {
+    "F": "el asistente dice que un trámite tiene un plazo de 10 días hábiles. Lo buscás en la ficha oficial del trámite en gub.uy y lo confirmás antes de responder al vecino.",
+    "C": "el asistente te recomienda una fundación para donar. Antes de hacerlo, buscás qué dicen otros sitios y la prensa sobre esa fundación."
+   },
+   "preguntas": [
+    {
+     "flags": [
+      "S"
+     ],
+     "expl": "leían en lateral y llegaban a conclusiones mejor fundadas en una fracción del tiempo. Fuente: WIN.",
+     "tipo": "mc",
+     "texto": "En el estudio de Stanford, ¿qué hacían distinto los verificadores profesionales?",
+     "opciones": [
+      {
+       "t": "Leían cada sitio con más detenimiento, de arriba abajo.",
+       "ok": false
+      },
+      {
+       "t": "Salían del sitio y abrían otras pestañas para averiguar quién estaba detrás.",
+       "ok": true
+      },
+      {
+       "t": "Confiaban en los sitios con dominio .org.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "son rasgos fáciles de imitar, y por eso no sirven para juzgar la confiabilidad de un sitio. Fuente: WIN.",
+     "tipo": "mc",
+     "texto": "¿Qué engañó con más frecuencia a historiadores y estudiantes?",
+     "opciones": [
+      {
+       "t": "Logos y nombres de dominio que parecían oficiales.",
+       "ok": true
+      },
+      {
+       "t": "Los errores de ortografía.",
+       "ok": false
+      },
+      {
+       "t": "La cantidad de publicidad.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "hay que abrir la fuente y comprobar que dice lo mismo. A veces el enlace no existe o dice otra cosa. Fuente: GUIA-CP.",
+     "tipo": "vf",
+     "texto": "Verdadero o falso: si un asistente de IA te da el enlace de una fuente, el dato ya está verificado.",
+     "ok": false
+    },
+    {
+     "flags": [],
+     "expl": "la verificación se hace afuera del asistente, en la fuente original. Fuentes: WIN; GUIA-CP.",
+     "tipo": "orden",
+     "texto": "Ordená los pasos para verificar un dato de IA.",
+     "items": [
+      "identificar el dato preciso",
+      "buscar la fuente oficial por tu cuenta",
+      "comparar lo que dice",
+      "recién ahí usarlo"
+     ]
+    }
+   ],
+   "min": 7,
+   "objetivo": "verificar una respuesta de IA buscando la fuente original y usando la lectura lateral.",
+   "arranque": {
+    "texto": "para saber si un sitio web es confiable, ¿qué mirás primero?",
+    "opciones": [
+     "El diseño y el logo",
+     "Lo que dice de sí mismo",
+     "Lo que dicen otros sitios sobre él"
+    ]
+   },
+   "esquema": "dos flechas. Vertical: quedarse en la misma pantalla. Lateral: abrir pestañas y contrastar.",
+   "mito": "\"Si me dio el enlace, ya está verificado.\"",
+   "cierre": {
+    "texto": "¿cómo se llama la técnica de salir del sitio y abrir otras pestañas para contrastar?",
+    "resp": "lectura lateral",
+    "nota": ""
+   }
+  },
+  "M2.3c": {
+   "id": "M2.3c",
+   "titulo": "Confiar de más: quien firma responde",
+   "explicacion": [
+    {
+     "t": "Cuando una herramienta funciona bien muchas veces, tendemos a dejar de revisarla. Ese exceso de confianza lleva a usar la IA como reemplazo del criterio experto, en lugar de usarla para potenciarlo. (ASO, cap. 1)"
+    },
+    {
+     "t": "La guía del gobierno británico es clara: la responsabilidad por cualquier resultado o decisión apoyada en IA es siempre de la organización pública, y cada persona que usa la herramienta se hace cargo de lo que produce. (UKPB)"
+    },
+    {
+     "t": "Un estudio con 181 reclutadores encontró que quienes usaban una IA de alta calidad trabajaban con menos cuidado y seguían sus recomendaciones a ciegas, y decidían peor que quienes usaban una IA más floja. El autor lo llamó \"dormirse al volante\". (MOL, cap. 6)"
+    },
+    {
+     "t": "Las decisiones de alto riesgo influidas por IA tienen que validarlas personas. (UKPB) La IA generativa no toma decisiones administrativas ni sustituye el criterio de quien trabaja en el Estado. (GUIA-CP)"
+    },
+    {
+     "t": "Antes de usarla, preguntate: ¿hace falta la IA para esta tarea? ¿Qué pasa si se equivoca? (GUIA-CP)"
+    },
+    {
+     "t": "Una regla simple: **quien firma responde**. La IA puede proponer; vos revisás, corregís y decidís."
+    }
+   ],
+   "ejemplo": {
+    "F": "un asistente te ayuda a redactar la respuesta a un reclamo. Antes de enviarla, la leés completa, verificás los datos y ajustás el tono. Si sale con un error, el error es tuyo.",
+    "C": "usás un asistente para preparar tu declaración en un trámite. La información que presentás sigue siendo tu responsabilidad."
+   },
+   "preguntas": [
+    {
+     "flags": [
+      "S"
+     ],
+     "expl": "la responsabilidad por cualquier resultado o decisión apoyada en IA es siempre de la organización pública, y quien usa la herramienta se hace cargo de lo que produce. Fuente: UKPB.",
+     "tipo": "mc",
+     "texto": "Según la guía del gobierno británico, ¿de quién es la responsabilidad por un resultado producido con IA en el Estado?",
+     "opciones": [
+      {
+       "t": "De la empresa que creó la herramienta.",
+       "ok": false
+      },
+      {
+       "t": "De la organización pública, y de la persona que usa la herramienta.",
+       "ok": true
+      },
+      {
+       "t": "De nadie, porque lo hizo una máquina.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "el principio de control humano significativo pide que las decisiones de alto riesgo las validen personas. Fuente: UKPB.",
+     "tipo": "mc",
+     "texto": "¿Qué tipo de decisiones influidas por IA tienen que validar personas?",
+     "opciones": [
+      {
+       "t": "Las de alto riesgo.",
+       "ok": true
+      },
+      {
+       "t": "Ninguna.",
+       "ok": false
+      },
+      {
+       "t": "Solo las que la IA marca como dudosas.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "la IA generativa no puede tomar decisiones administrativas ni sustituye el criterio de quien trabaja en el Estado. Fuente: GUIA-CP.",
+     "tipo": "vf",
+     "texto": "Verdadero o falso: un asistente de IA puede tomar una decisión administrativa si está bien configurado.",
+     "ok": false
+    },
+    {
+     "flags": [],
+     "expl": "la evaluación previa mira la necesidad y el riesgo de la tarea. Fuente: GUIA-CP.",
+     "tipo": "mc",
+     "texto": "¿Qué dos preguntas conviene hacerse antes de usar IA para una tarea?",
+     "opciones": [
+      {
+       "t": "¿Hace falta usarla? ¿Qué impacto tendría un error?",
+       "ok": true
+      },
+      {
+       "t": "¿Es gratis? ¿Es rápida?",
+       "ok": false
+      },
+      {
+       "t": "¿La usa todo el mundo? ¿Es nueva?",
+       "ok": false
+      }
+     ]
+    }
+   ],
+   "min": 6,
+   "objetivo": "reconocer el riesgo de confiar de más en la IA y explicar por qué la responsabilidad sigue siendo de la persona.",
+   "arranque": {
+    "texto": "si un texto que firmaste tenía un error que puso la IA, ¿de quién es la responsabilidad?",
+    "opciones": [
+     "De la IA",
+     "De la empresa que la hizo",
+     "Mía"
+    ]
+   },
+   "mito": "\"Si lo hizo la IA, no es mi culpa.\"",
+   "cierre": {
+    "texto": "completá la regla: \"Quien ______ responde.\"",
+    "resp": "firma",
+    "nota": ""
+   }
+  },
+  "M2.4a": {
+   "id": "M2.4a",
+   "titulo": "Datos que no van",
+   "explicacion": [
+    {
+     "t": "En Uruguay, la Ley 18.331 llama **dato personal** a cualquier información referida a personas físicas o jurídicas determinadas o determinables. (LEY, art. 4)"
+    },
+    {
+     "t": "Algunos son **datos sensibles**: los que revelan origen racial o étnico, preferencias políticas, convicciones religiosas o morales, afiliación sindical, salud o vida sexual. Solo se tratan con consentimiento expreso y escrito, salvo excepciones que fija la ley. (LEY, arts. 4 y 18)"
+    },
+    {
+     "t": "Quien accede a datos por su trabajo debe guardar **estricto secreto profesional** sobre ellos, incluso después de dejar ese trabajo. (LEY, art. 11) Pegarlos en una herramienta externa puede romper ese deber."
+    },
+    {
+     "t": "La ley también prohíbe transferir datos personales a países u organismos sin un nivel de protección adecuado, salvo excepciones. (LEY, art. 23) Por eso, antes de cargar datos personales en una herramienta, hay que saber quién los procesa y dónde."
+    },
+    {
+     "t": "Si necesitás ayuda con un caso concreto, **anonimizá** la consulta: identificá los datos sensibles, cambialos por términos genéricos, revisá el contexto y confirmá que no se pueda rastrear a la persona. (GUIA-CP)"
+    },
+    {
+     "t": "A veces alcanza con preguntar por la estructura en lugar del caso. En vez de \"respondé el recurso de tal persona contra su multa\", pedí \"¿cuál es la estructura recomendada para responder un recurso contra una sanción de tránsito?\". (GUIA-CP)"
+    }
+   ],
+   "ejemplo": {
+    "F": "querés ayuda para responder la queja de una vecina por ruidos. En lugar de pegar su correo con nombre y dirección, preguntás: \"¿cuál es el procedimiento general para gestionar quejas vecinales por ruidos de un comercio?\". (GUIA-CP, adaptado)",
+    "C": "querés entender un informe médico de tu madre. Es un dato de salud de otra persona: no lo pegues completo. Preguntá por los términos que no entendés, sin datos que la identifiquen."
+   },
+   "preguntas": [
+    {
+     "flags": [
+      "S"
+     ],
+     "expl": "la ley define como sensibles los datos que revelan, entre otros, la salud de una persona. Fuente: LEY, art. 4.",
+     "tipo": "mc",
+     "texto": "¿Cuál de estos es un dato sensible según la Ley 18.331?",
+     "opciones": [
+      {
+       "t": "El nombre de una calle.",
+       "ok": false
+      },
+      {
+       "t": "Un diagnóstico de salud.",
+       "ok": true
+      },
+      {
+       "t": "El horario de atención de una oficina.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "el deber de secreto profesional subsiste aun después de finalizada la relación. Fuente: LEY, art. 11.",
+     "tipo": "mc",
+     "texto": "¿Qué dice la Ley 18.331 sobre quien accede a datos personales por su trabajo?",
+     "opciones": [
+      {
+       "t": "Puede usarlos libremente dentro del horario laboral.",
+       "ok": false
+      },
+      {
+       "t": "Debe guardar estricto secreto, incluso después de terminar esa relación.",
+       "ok": true
+      },
+      {
+       "t": "Puede compartirlos con cualquier herramienta que use la oficina.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "es el proceso que propone la guía para empleados públicos. Fuente: GUIA-CP.",
+     "tipo": "orden",
+     "texto": "Ordená los pasos para anonimizar una consulta.",
+     "items": [
+      "identificar los datos sensibles",
+      "cambiarlos por términos genéricos",
+      "revisar el contexto",
+      "confirmar que no se pueda rastrear a la persona"
+     ]
+    },
+    {
+     "flags": [
+      "F"
+     ],
+     "expl": "pedir la estructura general en lugar del caso evita exponer datos personales. Fuente: GUIA-CP.",
+     "tipo": "mc",
+     "texto": "¿Cuál es la forma más segura de pedir ayuda para responder un recurso de una persona concreta?",
+     "opciones": [
+      {
+       "t": "Pegar el recurso completo para que el asistente tenga todo el contexto.",
+       "ok": false
+      },
+      {
+       "t": "Preguntar por la estructura recomendada para ese tipo de recurso, sin datos del caso.",
+       "ok": true
+      },
+      {
+       "t": "Pegar el recurso, pero pedirle al asistente que no lo guarde.",
+       "ok": false
+      }
+     ]
+    }
+   ],
+   "min": 8,
+   "objetivo": "reconocer qué información no se puede cargar en un asistente de IA y cómo anonimizar una consulta.",
+   "arranque": {
+    "texto": "¿alguna vez pegaste en un asistente de IA un texto con nombres o datos de otras personas?",
+    "opciones": [
+     "Sí",
+     "No",
+     "No me acuerdo"
+    ]
+   },
+   "esquema": "antes y después de anonimizar. \"Expediente 123/2024 de [nombre] sobre licencia de obra en [calle y número]\" → \"Expediente de licencia de obra en zona residencial del centro\". (GUIA-CP, adaptado)",
+   "mito": "\"Si borro el nombre, ya está anonimizado.\" La dirección, el número de expediente o un detalle muy particular también pueden identificar a alguien.",
+   "cierre": {
+    "texto": "¿cómo se llama cambiar los datos que identifican a una persona por términos genéricos?",
+    "resp": "anonimizar",
+    "nota": ""
+   }
+  },
+  "M2.4b": {
+   "id": "M2.4b",
+   "titulo": "Herramientas públicas e institucionales",
+   "explicacion": [
+    {
+     "t": "En una **herramienta pública** (la versión web de un asistente que cualquiera puede usar) no controlás qué pasa con lo que escribís: quedás sujeto a su licencia comercial y su política de privacidad. (UKPB)"
+    },
+    {
+     "t": "Por ejemplo, la guía británica señala que OpenAI usa lo que se escribe en el sitio de ChatGPT para mejorar sus modelos, aunque cada persona puede desactivarlo. (UKPB) Las condiciones cambian según el producto y el plan: hay que leerlas."
+    },
+    {
+     "t": "Por eso esa guía fija una regla para funcionarios británicos: en aplicaciones públicas de IA no se carga información oficial que no esté publicada o autorizada para publicarse. (UKPB) Es una buena referencia mientras no haya una regla local."
+    },
+    {
+     "t": "Las **herramientas integradas** en programas de oficina (por ejemplo, Copilot en Microsoft 365) tienen sus propios riesgos. Antes de usarlas conviene hablar con el equipo de seguridad o de informática. (UKPB)"
+    },
+    {
+     "t": "Ojo con los **asistentes que transcriben reuniones**: suben la grabación a un servicio externo y pueden filtrar información. Quien organiza una reunión puede pedir que no se usen. (UKPB)"
+    },
+    {
+     "t": "Usar herramientas no autorizadas por tu organización para tareas de trabajo se suele llamar \"IA en la sombra\". Mollick cuenta que, cuando algunas empresas prohibieron ChatGPT, muchas personas empezaron a usarlo desde su celular personal y a ocultarlo. (MOL, cap. 6) El camino es preguntar qué está permitido y, si no hay reglas, proponer que se definan."
+    }
+   ],
+   "ejemplo": {
+    "F": "en una reunión virtual aparece un participante llamado \"Asistente de notas\". Nadie sabe quién lo invitó. Quien organiza lo saca y aclara que no se permiten herramientas externas de transcripción. (UKPB)",
+    "C": "antes de usar un asistente nuevo, revisás en su configuración si usa tus conversaciones para entrenar el modelo y lo desactivás si podés."
+   },
+   "preguntas": [
+    {
+     "flags": [
+      "S"
+     ],
+     "expl": "como no se controla lo que pasa con los datos en esas herramientas, solo se carga lo que ya es público o está autorizado. Fuente: UKPB.",
+     "tipo": "mc",
+     "texto": "¿Qué regla fija la guía británica para usar aplicaciones públicas de IA en el gobierno?",
+     "opciones": [
+      {
+       "t": "Se puede cargar cualquier información si se borra después.",
+       "ok": false
+      },
+      {
+       "t": "No se carga información oficial que no esté publicada o autorizada para publicarse.",
+       "ok": true
+      },
+      {
+       "t": "Solo se pueden usar los fines de semana.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "la guía británica los señala como un riesgo serio de fuga de datos. Fuente: UKPB.",
+     "tipo": "mc",
+     "texto": "¿Por qué los asistentes de transcripción de reuniones son un riesgo?",
+     "opciones": [
+      {
+       "t": "Porque suben la grabación a un servicio externo y pueden filtrar información.",
+       "ok": true
+      },
+      {
+       "t": "Porque transcriben con errores de ortografía.",
+       "ok": false
+      },
+      {
+       "t": "Porque hacen la reunión más larga.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "cada herramienta integrada tiene su propia arquitectura y sus propios riesgos. Fuente: UKPB.",
+     "tipo": "vf",
+     "texto": "Verdadero o falso: antes de usar una función de IA integrada en un programa de oficina, conviene consultar con el equipo de seguridad o de informática.",
+     "ok": true
+    },
+    {
+     "flags": [
+      "F"
+     ],
+     "expl": "sin reglas, conviene aplicar el criterio más prudente y promover una política clara. Fuentes: UKPB; GUIA-CP.",
+     "tipo": "mc",
+     "texto": "En tu organización no hay reglas sobre IA. ¿Qué es lo más responsable?",
+     "opciones": [
+      {
+       "t": "Usar cualquier herramienta, ya que nada lo prohíbe.",
+       "ok": false
+      },
+      {
+       "t": "Usar solo información pública o anonimizada y proponer que se definan reglas.",
+       "ok": true
+      },
+      {
+       "t": "No usar IA nunca.",
+       "ok": false
+      }
+     ]
+    }
+   ],
+   "min": 7,
+   "objetivo": "distinguir una herramienta de IA de uso público de una institucional y saber qué consultar antes de usarlas en el trabajo.",
+   "arranque": {
+    "texto": "¿sabés si en tu trabajo hay una herramienta de IA autorizada?",
+    "opciones": [
+     "Sí",
+     "No",
+     "No sé"
+    ]
+   },
+   "mito": "\"Si es una herramienta conocida, es segura para cualquier dato.\"",
+   "cierre": {
+    "texto": "completá: \"En una herramienta pública, no controlás qué pasa con lo que ______.\"",
+    "resp": "escribís",
+    "nota": ""
+   }
+  },
+  "M2.5a": {
+   "id": "M2.5a",
+   "titulo": "La frontera irregular",
+   "explicacion": [
+    {
+     "t": "Mollick llama **frontera irregular** a la forma de lo que la IA hace bien. Imaginá una muralla invisible: lo que queda adentro, la IA lo hace bien; lo que queda afuera, no. Y tareas que parecen igual de difíciles caen de lados distintos. (MOL, cap. 3)"
+    },
+    {
+     "t": "Ejemplos: escribe muy bien un soneto, pero falla con un poema de exactamente 50 palabras, porque procesa tokens y no palabras. Generar ideas le resulta fácil; hacer cuentas básicas, no tanto. (MOL, cap. 3)"
+    },
+    {
+     "t": "Un experimento con casi 800 consultores de Boston Consulting Group comparó a quienes trabajaban con IA y sin ella en 18 tareas típicas. Con IA fueron más rápidos y su trabajo fue mejor evaluado. (MOL, cap. 6)"
+    },
+    {
+     "t": "Pero en una tarea diseñada para quedar **afuera** de la frontera, sin IA acertó el 84 %, y con IA solo entre el 60 % y el 70 %. Confiaron en la herramienta justo donde fallaba. (MOL, cap. 6)"
+    },
+    {
+     "t": "Por eso Mollick propone \"invitar a la IA a la mesa\" en todo lo que hacés, salvo que haya barreras legales o éticas: es la única forma de descubrir dónde está la frontera en tus propias tareas. (MOL, cap. 3)"
+    },
+    {
+     "t": "La frontera se mueve: lo que hoy hace mal, quizá mañana lo haga bien. Mollick lo resume así: la IA que usás hoy es la peor que vas a usar. (MOL, cap. 3)"
+    }
+   ],
+   "ejemplo": {
+    "F": "el asistente te ayuda muy bien a ordenar las ideas de un informe, pero se equivoca al sumar una planilla de gastos que pegaste. Las cuentas, hacelas con la planilla.",
+    "C": "te propone muchas ideas para un cumpleaños, pero se equivoca al calcular cuánto tiene que poner cada persona."
+   },
+   "preguntas": [
+    {
+     "flags": [
+      "S"
+     ],
+     "expl": "la frontera es invisible e irregular, por eso hay que experimentar para conocerla. Fuente: MOL, cap. 3.",
+     "tipo": "mc",
+     "texto": "¿Qué es la \"frontera irregular\" de la IA?",
+     "opciones": [
+      {
+       "t": "El límite de palabras que acepta un asistente.",
+       "ok": false
+      },
+      {
+       "t": "La forma desigual de lo que la IA hace bien: tareas parecidas pueden quedar de lados distintos.",
+       "ok": true
+      },
+      {
+       "t": "La frontera entre países que permiten la IA y los que no.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "confiaron en la IA justo en una tarea donde fallaba. Fuente: MOL, cap. 6.",
+     "tipo": "mc",
+     "texto": "En el experimento con consultores, ¿qué pasó en la tarea que quedaba afuera de la frontera?",
+     "opciones": [
+      {
+       "t": "Con IA acertaron más.",
+       "ok": false
+      },
+      {
+       "t": "Con IA acertaron menos (entre 60 % y 70 %) que sin IA (84 %).",
+       "ok": true
+      },
+      {
+       "t": "Nadie la pudo resolver.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "el modelo procesa tokens, no palabras, y por eso le cuesta contar palabras con exactitud. Fuente: MOL, cap. 3.",
+     "tipo": "vf",
+     "texto": "Verdadero o falso: si un asistente escribe bien un soneto, también va a escribir sin error un poema de exactamente 50 palabras.",
+     "ok": false
+    },
+    {
+     "flags": [],
+     "expl": "\"invitar a la IA a la mesa\" es la forma de aprender dónde ayuda y dónde no. Fuente: MOL, cap. 3.",
+     "tipo": "mc",
+     "texto": "¿Cuál es la forma que propone Mollick para descubrir la frontera en tu trabajo?",
+     "opciones": [
+      {
+       "t": "Probar la IA en tus tareas, salvo cuando haya barreras legales o éticas.",
+       "ok": true
+      },
+      {
+       "t": "Esperar a que tu organización publique una lista.",
+       "ok": false
+      },
+      {
+       "t": "Usarla solo en tareas que ya sabés que hace bien.",
+       "ok": false
+      }
+     ]
+    }
+   ],
+   "min": 7,
+   "objetivo": "explicar por qué la IA hace muy bien algunas tareas y muy mal otras que parecen igual de difíciles, y cómo descubrirlo en tu trabajo.",
+   "arranque": {
+    "texto": "¿qué te parece más difícil para una IA: escribir un soneto o escribir un poema de exactamente 50 palabras?",
+    "opciones": []
+   },
+   "esquema": "una muralla irregular con tareas adentro (ideas, soneto, resumen) y afuera (poema de 50 palabras exactas, cuentas, datos precisos sin fuente).",
+   "mito": "\"Si hace bien algo difícil, va a hacer bien algo más fácil.\"",
+   "cierre": {
+    "texto": "completá: \"La IA que usás hoy es la ______ que vas a usar.\"",
+    "resp": "peor",
+    "nota": ""
+   }
+  },
+  "M2.5b": {
+   "id": "M2.5b",
+   "titulo": "Repartir el trabajo con la IA",
+   "explicacion": [
+    {
+     "t": "Mollick propone tres tipos de tareas. **Solo mías:** las que la IA no hace bien o que querés que sigan siendo humanas, como tomar decisiones importantes o expresar tus valores. (MOL, cap. 6)"
+    },
+    {
+     "t": "**Delegadas:** las que le das a la IA y revisás con cuidado. Lo ideal son tareas tediosas o repetitivas para una persona, pero fáciles para la IA. (MOL, cap. 6)"
+    },
+    {
+     "t": "**Automatizadas:** las que la IA hace sola, sin revisión, como el filtro de spam. Por ahora son pocas, porque la IA comete demasiados errores. (MOL, cap. 6)"
+    },
+    {
+     "t": "Hay dos formas de trabajar en equipo con la IA. **Centauro:** dividís claramente qué hacés vos y qué hace la IA. **Cyborg:** trabajás entrelazado con ella, pasándole partes chicas de la tarea todo el tiempo. (MOL, cap. 6)"
+    },
+    {
+     "t": "Un buen punto de partida: dale a la IA tareas que no te gustan pero que podés revisar fácilmente, y fijate si te mejora el trabajo. (MOL, cap. 6)"
+    },
+    {
+     "t": "En gestión pública, algunos usos frecuentes son redactar y revisar notas, resumir actas o normativa, pasar textos a lenguaje claro, ordenar datos de una planilla, preparar reuniones y responder preguntas frecuentes. La guía para empleados públicos recomienda usarla para la estructura y el contenido general, no para decidir. (GUIA-CP)"
+    }
+   ],
+   "ejemplo": {
+    "F": "solo mía: decidir si se otorga un permiso. Delegada: el primer borrador del acta de una reunión, que después revisás. Automatizada: el filtro de spam del correo institucional.",
+    "C": "solo mía: escribir la carta para el cumpleaños de tu madre. Delegada: ordenar en una tabla los gastos del mes. Automatizada: las sugerencias del corrector del celular."
+   },
+   "preguntas": [
+    {
+     "flags": [
+      "S"
+     ],
+     "expl": "las tareas delegadas se revisan con cuidado, y conviene que sean fáciles de verificar. Fuente: MOL, cap. 6.",
+     "tipo": "mc",
+     "texto": "Según Mollick, ¿qué tipo de tarea es ideal para delegar en la IA?",
+     "opciones": [
+      {
+       "t": "Una decisión importante sobre una persona.",
+       "ok": false
+      },
+      {
+       "t": "Una tarea tediosa o repetitiva para vos, fácil para la IA y que podés revisar.",
+       "ok": true
+      },
+      {
+       "t": "Cualquier tarea, sin revisión.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "son dos formas de colaborar: división clara de tareas o integración continua. Fuente: MOL, cap. 6.",
+     "tipo": "mc",
+     "texto": "¿Qué diferencia a un \"centauro\" de un \"cyborg\" al trabajar con IA?",
+     "opciones": [
+      {
+       "t": "El centauro divide claramente las tareas; el cyborg trabaja entrelazado con la IA.",
+       "ok": true
+      },
+      {
+       "t": "El centauro usa IA en el celular y el cyborg en la computadora.",
+       "ok": false
+      },
+      {
+       "t": "No hay diferencia.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "las decisiones sobre personas quedan en manos humanas; lo tedioso y verificable se delega; solo lo muy confiable se automatiza. Fuentes: MOL, cap. 6; GUIA-CP.",
+     "tipo": "unir",
+     "texto": "Uní cada tarea con su tipo.",
+     "pares": [
+      [
+       "decidir si se otorga un permiso",
+       "solo mía"
+      ],
+      [
+       "primer borrador de un acta que después revisás",
+       "delegada"
+      ],
+      [
+       "filtro de spam del correo",
+       "automatizada"
+      ]
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "las tareas automatizadas son pocas, porque la IA todavía comete demasiados errores. Fuente: MOL, cap. 6.",
+     "tipo": "vf",
+     "texto": "Verdadero o falso: hoy la mayoría de las tareas de oficina se pueden automatizar por completo con IA, sin revisión.",
+     "ok": false
+    }
+   ],
+   "min": 8,
+   "objetivo": "clasificar tus tareas según cuánto conviene delegar en la IA y elegir una forma de trabajar con ella.",
+   "arranque": {
+    "texto": "pensá en una tarea de tu semana que te aburre. ¿Se la darías a una IA?",
+    "opciones": [
+     "Sí",
+     "No",
+     "Depende"
+    ]
+   },
+   "esquema": "tres columnas (solo mías, delegadas, automatizadas) y, debajo, las figuras del centauro y del cyborg.",
+   "tarea": "elegí una tarea real de tu semana, resolvela con un asistente aplicando lo de M2.2 y revisá el resultado con esta lista: ¿la información que cargué era pública o estaba anonimizada? ¿verifiqué los datos precisos en la fuente? ¿el texto final lo revisé y lo firmo yo? ¿corresponde avisar que usé IA? (GUIA-CP; UKPB)",
+   "cierre": {
+    "texto": "nombrá los tres tipos de tareas",
+    "resp": "solo mías, delegadas y automatizadas",
+    "nota": ""
+   }
+  },
+  "M2.6a": {
+   "id": "M2.6a",
+   "titulo": "Transparencia y derechos de autor",
+   "explicacion": [
+    {
+     "t": "La Estrategia Nacional de IA de Uruguay pide que las personas estén informadas cuando interactúan con un sistema de IA y que entiendan cuándo un contenido fue generado o manipulado por IA. (ENIA)"
+    },
+    {
+     "t": "La recomendación de la OCDE incluye que las personas sepan cuándo interactúan con sistemas de IA, también en el trabajo. (OCDE, 1.3)"
+    },
+    {
+     "t": "La guía británica pide señalar con claridad cuándo se usó IA para crear contenido o cuando una IA conversa con la ciudadanía, e identificar cualquier respuesta automática. (UKPB)"
+    },
+    {
+     "t": "Una práctica útil en la oficina es **registrar el uso**: qué tarea, qué herramienta y qué verificaste. Así queda trazabilidad. (GUIA-CP)"
+    },
+    {
+     "t": "**Derechos de autor:** cada país tiene sus reglas. Como referencia, la Oficina de Derechos de Autor de Estados Unidos concluyó en 2025 que el material generado solo por IA no se protege, que sí se protege la expresión original de una persona aunque la obra incluya partes generadas, y que cada caso se analiza por separado. (USCO)"
+    },
+    {
+     "t": "Usar la IA como herramienta para asistir tu trabajo, y no para reemplazarlo, no impide que tu obra tenga protección. (USCO)"
+    }
+   ],
+   "ejemplo": {
+    "F": "el chat de atención de tu organismo responde con IA. Al empezar, el chat avisa: \"Soy un asistente automático. Si querés hablar con una persona, escribí 'persona'\". (UKPB, adaptado)",
+    "C": "usaste IA para ordenar las ideas de una carta. La revisaste y la reescribiste con tus palabras: el texto final es tuyo, y podés contar cómo lo hiciste si te preguntan."
+   },
+   "preguntas": [
+    {
+     "flags": [
+      "S"
+     ],
+     "expl": "es parte del enfoque de la Estrategia frente a los contenidos generados por IA. Fuente: ENIA.",
+     "tipo": "mc",
+     "texto": "¿Qué pide la Estrategia Nacional de IA de Uruguay sobre los contenidos generados por IA?",
+     "opciones": [
+      {
+       "t": "Que se prohíban en el Estado.",
+       "ok": false
+      },
+      {
+       "t": "Que las personas sepan cuándo interactúan con IA y cuándo un contenido fue generado o manipulado por IA.",
+       "ok": true
+      },
+      {
+       "t": "Que se publiquen solo en inglés.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "el derecho de autor no se extiende al material puramente generado por IA, y cada caso con aporte humano se analiza por separado. Fuente: USCO.",
+     "tipo": "mc",
+     "texto": "Según la Oficina de Derechos de Autor de Estados Unidos, ¿se protege el material generado solo por IA?",
+     "opciones": [
+      {
+       "t": "Sí, siempre.",
+       "ok": false
+      },
+      {
+       "t": "No; se protege la expresión original que aporta una persona.",
+       "ok": true
+      },
+      {
+       "t": "Solo si se paga una licencia.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "la guía británica pide identificar con claridad cualquier respuesta automática al público. Fuente: UKPB.",
+     "tipo": "vf",
+     "texto": "Verdadero o falso: si un organismo usa un chat con IA para responder a la ciudadanía, conviene avisar que es una respuesta automática.",
+     "ok": true
+    },
+    {
+     "flags": [
+      "F"
+     ],
+     "expl": "registrar el uso deja trazabilidad. Fuente: GUIA-CP.",
+     "tipo": "mc",
+     "texto": "¿Qué conviene registrar cuando usás IA en una tarea de trabajo?",
+     "opciones": [
+      {
+       "t": "La tarea, la herramienta y qué verificaste.",
+       "ok": true
+      },
+      {
+       "t": "Solo el resultado final.",
+       "ok": false
+      },
+      {
+       "t": "Nada: es una herramienta más.",
+       "ok": false
+      }
+     ]
+    }
+   ],
+   "min": 6,
+   "objetivo": "decidir cuándo declarar que usaste IA y explicar qué pasa con los derechos de autor del contenido generado.",
+   "arranque": {
+    "texto": "si usaste IA para redactar parte de un informe, ¿lo aclarás?",
+    "opciones": [
+     "Siempre",
+     "Depende",
+     "Nunca"
+    ]
+   },
+   "mito": "\"Si lo generó la IA, puedo decir que lo hice yo sin más.\"",
+   "cierre": {
+    "texto": "¿qué conviene hacer cuando una IA conversa con la ciudadanía?",
+    "resp": "avisar que es una respuesta automática",
+    "nota": ""
+   }
+  },
   "M7.1a": {
    "id": "M7.1a",
    "titulo": "Phishing potenciado con IA",
@@ -1770,6 +3169,12 @@ window.CONTENIDO = {
    "titulo": "¿Esto es IA?",
    "insignia": "Ojo clínico",
    "minimo": 12,
+   "consigna": "Decidí si cada una es IA y, si lo es, qué hace.",
+   "cierre": [
+    "Dos preguntas para cualquier caso",
+    "1. ¿El comportamiento salió de aprender de datos o lo escribió una persona?\n2. ¿Qué tarea hace: clasifica, predice, reconoce o genera?",
+    "La frontera es difusa: que algo se llame IA depende también del uso y del marketing."
+   ],
    "cajas": [
     {
      "id": "no",
@@ -1928,6 +3333,161 @@ window.CONTENIDO = {
      "t": "La app de fotos que junta automáticamente las fotos de cada persona",
      "caja": "reconoce",
      "expl": "Reconocimiento facial que agrupa imágenes (ASO, cap. 1)."
+    }
+   ]
+  },
+  "M2-mision": {
+   "id": "M2-mision",
+   "tipo": "clasificar",
+   "titulo": "¿Lo cargo o no lo cargo?",
+   "insignia": "Guardián de datos",
+   "minimo": 10,
+   "consigna": "Cada tarjeta es algo que alguien quiere pegar en un asistente de IA de uso público. Decidí qué hacer.",
+   "cierre": [
+    "La regla para llevarte",
+    "Si identifica a alguien, anonimizalo. Si es sensible o reservado, no va. Si es público o genérico, adelante.",
+    "Ante la duda, consultá las reglas de tu organización."
+   ],
+   "cajas": [
+    {
+     "id": "si",
+     "t": "Se puede: es pública o genérica"
+    },
+    {
+     "id": "anon",
+     "t": "Anonimizalo primero"
+    },
+    {
+     "id": "no",
+     "t": "No va: es sensible o reservada"
+    }
+   ],
+   "tarjetas": [
+    {
+     "id": "1",
+     "ruta": null,
+     "t": "El texto de una ley publicada en IMPO, para pedir un resumen",
+     "caja": "si",
+     "expl": "Es información pública. Igual, verificá el resumen contra el texto original (M2.3b)."
+    },
+    {
+     "id": "2",
+     "ruta": null,
+     "t": "Un borrador de correo sin datos de nadie, para mejorar la redacción",
+     "caja": "si",
+     "expl": "No contiene datos personales ni información reservada."
+    },
+    {
+     "id": "3",
+     "ruta": null,
+     "t": "Una consulta con el nombre, la cédula y la dirección de una persona",
+     "caja": "anon",
+     "expl": "Son datos personales: cambialos por términos genéricos antes de pedir ayuda (LEY, art. 4; GUIA-CP)."
+    },
+    {
+     "id": "4",
+     "ruta": null,
+     "t": "La historia clínica de un familiar, para que la explique",
+     "caja": "no",
+     "expl": "Es un dato sensible de salud de otra persona (LEY, art. 4). Preguntá por los términos que no entendés, sin datos que la identifiquen."
+    },
+    {
+     "id": "5",
+     "ruta": null,
+     "t": "Una contraseña o un código de verificación, \"para que el asistente configure la cuenta\"",
+     "caja": "no",
+     "expl": "Nadie debe pedirte contraseñas ni códigos, tampoco una herramienta (AG-PH, M7.1)."
+    },
+    {
+     "id": "6",
+     "ruta": null,
+     "t": "Una pregunta general: \"¿Cómo se estructura un informe técnico?\"",
+     "caja": "si",
+     "expl": "Es una consulta genérica: la forma más segura de pedir ayuda (GUIA-CP)."
+    },
+    {
+     "id": "7F",
+     "ruta": "F",
+     "t": "El expediente de una licencia de obra con el nombre del solicitante y la dirección",
+     "caja": "anon",
+     "expl": "Cambiá los datos por términos genéricos: \"expediente de licencia de obra en zona residencial\" (GUIA-CP)."
+    },
+    {
+     "id": "8F",
+     "ruta": "F",
+     "t": "Un pliego con el nombre del proveedor actual y el precio del contrato vigente",
+     "caja": "anon",
+     "expl": "Pedí la estructura del pliego con especificaciones genéricas, sin proveedores ni precios (GUIA-CP)."
+    },
+    {
+     "id": "9F",
+     "ruta": "F",
+     "t": "La lista de beneficiarios de un programa social, con sus cédulas",
+     "caja": "no",
+     "expl": "Son datos personales que conocés por tu trabajo: tenés deber de secreto (LEY, art. 11)."
+    },
+    {
+     "id": "10F",
+     "ruta": "F",
+     "t": "Un informe interno, no publicado, sobre una investigación administrativa en curso",
+     "caja": "no",
+     "expl": "Es información oficial no publicada. La regla de referencia es no cargarla en herramientas públicas (UKPB)."
+    },
+    {
+     "id": "11F",
+     "ruta": "F",
+     "t": "\"¿Cuál es la estructura recomendada para responder un recurso administrativo?\"",
+     "caja": "si",
+     "expl": "Es una consulta genérica, sin datos del caso (GUIA-CP)."
+    },
+    {
+     "id": "12F",
+     "ruta": "F",
+     "t": "La grabación de una reunión de trabajo, para que una app externa la transcriba",
+     "caja": "no",
+     "expl": "Las herramientas externas de transcripción suben la grabación a otro servicio y pueden filtrar información (UKPB)."
+    },
+    {
+     "id": "7C",
+     "ruta": "C",
+     "t": "Una foto de tu cédula, \"para completar un formulario más rápido\"",
+     "caja": "no",
+     "expl": "Es un documento de identidad: con él pueden suplantarte."
+    },
+    {
+     "id": "8C",
+     "ruta": "C",
+     "t": "Ideas de menú para un cumpleaños de 20 personas",
+     "caja": "si",
+     "expl": "No hay datos de nadie."
+    },
+    {
+     "id": "9C",
+     "ruta": "C",
+     "t": "Un conflicto con tu vecino, con su nombre y su dirección",
+     "caja": "anon",
+     "expl": "Contá la situación sin datos que identifiquen a la otra persona (GUIA-CP)."
+    },
+    {
+     "id": "10C",
+     "ruta": "C",
+     "t": "Los resultados de tus análisis médicos",
+     "caja": "no",
+     "expl": "Son tus datos y decidís vos, pero son datos de salud: en una herramienta pública perdés el control sobre ellos (LEY, art. 4; UKPB)."
+    },
+    {
+     "id": "11C",
+     "ruta": "C",
+     "t": "Tu contrato de alquiler, con tus datos y los del propietario, para entender una cláusula",
+     "caja": "anon",
+     "expl": "Copiá solo la cláusula que no entendés, sin nombres, cédulas ni dirección."
+    },
+    {
+     "id": "12C",
+     "ruta": "C",
+     "t": "Un capítulo de un libro de dominio público, para resumirlo",
+     "caja": "si",
+     "expl": "Es un texto público."
     }
    ]
   },
