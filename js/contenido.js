@@ -87,10 +87,10 @@ window.CONTENIDO = {
    "titulo": "¿Qué es un sistema de IA?",
    "explicacion": [
     {
-     "t": "\"Inteligencia artificial\" es una palabra paraguas. Pasa algo parecido con \"vehículo\": nombra a la vez una bici, un ómnibus y un cohete. Un chat como ChatGPT y el programa que evalúa créditos en un banco se llaman igual, pero funcionan, se usan y fallan de maneras muy distintas. (Narayanan y Kapoor, AI Snake Oil, cap. 1)"
+     "t": "\"Inteligencia artificial\" es una palabra paraguas. Pasa algo parecido con \"vehículo\": nombra a la vez una bici, un ómnibus y un cohete. Un chat como ChatGPT y el programa que evalúa créditos en un banco se llaman igual, pero funcionan, se usan y fallan de maneras muy distintas. (Narayanan y Kapoor, 2024, cap. 1)"
     },
     {
-     "t": "Uruguay adoptó la definición de la OCDE en su Estrategia Nacional de IA: un sistema de IA es un sistema basado en máquinas que, para objetivos explícitos o implícitos, **infiere**, a partir de los datos de entrada que recibe, cómo generar salidas como predicciones, contenidos, recomendaciones o decisiones, que pueden influir en entornos reales o virtuales. (Estrategia Nacional de IA de Uruguay; Recomendación de la OCDE sobre IA)"
+     "t": "Uruguay adoptó la definición de la OCDE en su Estrategia Nacional de IA: un sistema de IA es un sistema basado en máquinas que, para objetivos explícitos o implícitos, **infiere**, a partir de los datos de entrada que recibe, cómo generar salidas como predicciones, contenidos, recomendaciones o decisiones, que pueden influir en entornos reales o virtuales. (Agesic, 2024; OCDE, 2024)"
     },
     {
      "t": "La palabra clave es **infiere**: el sistema no sigue una lista cerrada de instrucciones para cada caso, sino que saca una conclusión a partir de lo que recibe."
@@ -99,7 +99,7 @@ window.CONTENIDO = {
      "t": "La definición nombra cuatro tipos de salida: predicciones, contenidos, recomendaciones y decisiones."
     },
     {
-     "t": "Hay sistemas más autónomos que otros, y algunos siguen cambiando después de empezar a funcionar. (Estrategia Nacional de IA de Uruguay; Recomendación de la OCDE sobre IA)"
+     "t": "Hay sistemas más autónomos que otros, y algunos siguen cambiando después de empezar a funcionar. (Agesic, 2024; OCDE, 2024)"
     }
    ],
    "ejemplo": {
@@ -111,7 +111,7 @@ window.CONTENIDO = {
      "flags": [
       "S"
      ],
-     "expl": "la definición de la OCDE, adoptada por la Estrategia Nacional de IA, pone el foco en inferir. Guardar o mostrar datos lo hace cualquier programa. Fuente: Estrategia Nacional de IA de Uruguay, \"Definiciones\".",
+     "expl": "la definición de la OCDE, adoptada por la Estrategia Nacional de IA, pone el foco en inferir. Guardar o mostrar datos lo hace cualquier programa. Fuente: Agesic, 2024, \"Definiciones\".",
      "tipo": "mc",
      "texto": "Según la definición que usa Uruguay, ¿qué hace un sistema de IA con los datos que recibe?",
      "opciones": [
@@ -135,7 +135,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "la definición nombra predicciones, contenidos, recomendaciones y decisiones. Ningún sistema de IA da garantías: sus salidas pueden fallar. Fuente: Recomendación de la OCDE sobre IA, sección I.",
+     "expl": "la definición nombra predicciones, contenidos, recomendaciones y decisiones. Ningún sistema de IA da garantías: sus salidas pueden fallar. Fuente: OCDE, 2024, sección I.",
      "tipo": "mc",
      "texto": "¿Cuál de estas NO es una de las salidas que nombra la definición?",
      "opciones": [
@@ -159,14 +159,14 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "los dos se llaman IA, pero funcionan, se usan y fallan de maneras distintas. Por eso conviene preguntar siempre \"¿qué tipo de IA?\". Fuente: Narayanan y Kapoor, AI Snake Oil, cap. 1.",
+     "expl": "los dos se llaman IA, pero funcionan, se usan y fallan de maneras distintas. Por eso conviene preguntar siempre \"¿qué tipo de IA?\". Fuente: Narayanan y Kapoor, 2024, cap. 1.",
      "tipo": "vf",
      "texto": "Verdadero o falso: un chat que escribe textos y un programa que asigna puntajes de crédito son, en el fondo, la misma tecnología.",
      "ok": false
     },
     {
      "flags": [],
-     "expl": "la definición describe ese recorrido: a partir de la entrada, el sistema infiere y genera una salida que puede influir en el entorno. Fuente: Estrategia Nacional de IA de Uruguay.",
+     "expl": "la definición describe ese recorrido: a partir de la entrada, el sistema infiere y genera una salida que puede influir en el entorno. Fuente: Agesic, 2024.",
      "tipo": "orden",
      "texto": "Ordená las partes de un sistema de IA.",
      "items": [
@@ -188,46 +188,51 @@ window.CONTENIDO = {
     ]
    },
    "esquema": "entrada → el sistema infiere → salida (predicción / contenido / recomendación / decisión) → efecto en el mundo.",
-   "mito": "\"Si se llama IA, es una sola tecnología y se puede juzgar toda junta.\" Cada tipo de IA tiene usos, límites y riesgos propios. (Narayanan y Kapoor, AI Snake Oil, cap. 1)",
+   "mito": "\"Si se llama IA, es una sola tecnología y se puede juzgar toda junta.\" Cada tipo de IA tiene usos, límites y riesgos propios. (Narayanan y Kapoor, 2024, cap. 1)",
    "cierre": {
     "texto": "completá la frase: \"Un sistema de IA ______ a partir de los datos que recibe cómo generar una salida.\"",
     "resp": "infiere",
     "nota": ""
-   }
+   },
+   "fuentes": [
+    "ASO",
+    "ENIA",
+    "OCDE"
+   ]
   },
   "M1.1b": {
    "id": "M1.1b",
    "titulo": "Una historia corta de la IA",
    "explicacion": [
     {
-     "t": "La idea es vieja. En 1950, Alan Turing abrió un artículo con la pregunta \"¿Pueden pensar las máquinas?\". (Turing (1950)) En 1956, John McCarthy organizó un taller en Dartmouth (Estados Unidos) que se considera el nacimiento del campo; a él se le atribuye el primer uso del término \"inteligencia artificial\". (Dartmouth College; Stanford, informe AI100)"
+     "t": "La idea es vieja. En 1950, Alan Turing abrió un artículo con la pregunta \"¿Pueden pensar las máquinas?\". (Turing, 1950) En 1956, John McCarthy organizó un taller en Dartmouth (Estados Unidos) que se considera el nacimiento del campo; a él se le atribuye el primer uso del término \"inteligencia artificial\". (Dartmouth College, s. f.; One Hundred Year Study on AI, 2016)"
     },
     {
-     "t": "Durante décadas se probaron \"sistemas expertos\": depósitos de conocimiento armados para áreas especializadas, como la química o el diagnóstico médico. Las promesas fueron más grandes que los resultados: a mediados de los años 80 el interés cayó y el financiamiento se cortó. Ese período se conoce como \"invierno de la IA\". (Stanford, informe AI100)"
+     "t": "Durante décadas se probaron \"sistemas expertos\": depósitos de conocimiento armados para áreas especializadas, como la química o el diagnóstico médico. Las promesas fueron más grandes que los resultados: a mediados de los años 80 el interés cayó y el financiamiento se cortó. Ese período se conoce como \"invierno de la IA\". (One Hundred Year Study on AI, 2016)"
     },
     {
-     "t": "En 2012, mejoras sorprendentes en la clasificación de imágenes dieron inicio a la era moderna del aprendizaje profundo. (Prince, Understanding Deep Learning, notas del cap. 4) En 2017 se publicó la arquitectura *transformer*, basada en mecanismos de atención (Vaswani y otros (2017)), que está en la base de los chats actuales."
+     "t": "En 2012, mejoras sorprendentes en la clasificación de imágenes dieron inicio a la era moderna del aprendizaje profundo. (Prince, 2023, notas del cap. 4) En 2017 se publicó la arquitectura *transformer*, basada en mecanismos de atención (Vaswani et al., 2017), que está en la base de los chats actuales."
     },
     {
-     "t": "En noviembre de 2022 se lanzó ChatGPT. Según se informó, dos meses después tenía más de cien millones de usuarios. (Narayanan y Kapoor, AI Snake Oil, cap. 1)"
+     "t": "En noviembre de 2022 se lanzó ChatGPT. Según se informó, dos meses después tenía más de cien millones de usuarios. (Narayanan y Kapoor, 2024, cap. 1)"
     },
     {
-     "t": "**En Uruguay:** en 2018 empezó a funcionar el Centro Nacional de Supercomputación (ClusterUY); en 2020 se aprobó la Estrategia de IA para el Gobierno Digital; en 2024 se lanzó el Observatorio de IA en el Estado y se aprobó la Estrategia Nacional de IA 2024–2030. (Estrategia Nacional de IA de Uruguay)"
+     "t": "**En Uruguay:** en 2018 empezó a funcionar el Centro Nacional de Supercomputación (ClusterUY); en 2020 se aprobó la Estrategia de IA para el Gobierno Digital; en 2024 se lanzó el Observatorio de IA en el Estado y se aprobó la Estrategia Nacional de IA 2024–2030. (Agesic, 2024)"
     },
     {
-     "t": "Hay una broma conocida: \"IA es todo lo que todavía no se logró\". Cuando algo empieza a funcionar bien, como el corrector ortográfico o el filtro de spam, deja de parecernos IA. (Narayanan y Kapoor, AI Snake Oil, cap. 1)"
+     "t": "Hay una broma conocida: \"IA es todo lo que todavía no se logró\". Cuando algo empieza a funcionar bien, como el corrector ortográfico o el filtro de spam, deja de parecernos IA. (Narayanan y Kapoor, 2024, cap. 1)"
     }
    ],
    "ejemplo": {
-    "F": "la Estrategia de IA para el Gobierno Digital (2020) ya tenía nueve principios, entre ellos transparencia, privacidad por diseño y seguridad. (Estrategia Nacional de IA de Uruguay)",
-    "C": "desde 2022 el programa de Ceibal enseña cómo funciona la IA en primaria. En 2024 pasó a llamarse Pensamiento Computacional e Inteligencia Artificial y llegaba al 74 % del alumnado de 4.º a 6.º de escuelas públicas. (Estrategia Nacional de IA de Uruguay)"
+    "F": "la Estrategia de IA para el Gobierno Digital (2020) ya tenía nueve principios, entre ellos transparencia, privacidad por diseño y seguridad. (Agesic, 2024)",
+    "C": "desde 2022 el programa de Ceibal enseña cómo funciona la IA en primaria. En 2024 pasó a llamarse Pensamiento Computacional e Inteligencia Artificial y llegaba al 74 % del alumnado de 4.º a 6.º de escuelas públicas. (Agesic, 2024)"
    },
    "preguntas": [
     {
      "flags": [
       "S"
      ],
-     "expl": "ChatGPT salió en noviembre de 2022 y se volvió masivo en semanas. La Estrategia Nacional de IA de Uruguay es de 2024. Fuentes: Narayanan y Kapoor, AI Snake Oil, cap. 1; Estrategia Nacional de IA de Uruguay.",
+     "expl": "ChatGPT salió en noviembre de 2022 y se volvió masivo en semanas. La Estrategia Nacional de IA de Uruguay es de 2024. Fuentes: Narayanan y Kapoor, 2024, cap. 1; Agesic, 2024.",
      "tipo": "mc",
      "texto": "¿Qué pasó en noviembre de 2022?",
      "opciones": [
@@ -251,7 +256,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "2018, 2020 y 2024. Fuente: Estrategia Nacional de IA de Uruguay, \"Principales hitos\".",
+     "expl": "2018, 2020 y 2024. Fuente: Agesic, 2024, \"Principales hitos\".",
      "tipo": "orden",
      "texto": "Ordená de más viejo a más nuevo.",
      "items": [
@@ -262,14 +267,14 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "cuando una aplicación funciona de forma confiable, pasa a segundo plano y deja de llamarse IA. Pasó con el filtro de spam, el corrector ortográfico y el reconocimiento de voz. Fuente: Narayanan y Kapoor, AI Snake Oil, cap. 1.",
+     "expl": "cuando una aplicación funciona de forma confiable, pasa a segundo plano y deja de llamarse IA. Pasó con el filtro de spam, el corrector ortográfico y el reconocimiento de voz. Fuente: Narayanan y Kapoor, 2024, cap. 1.",
      "tipo": "vf",
      "texto": "Verdadero o falso: el filtro de spam del correo es un ejemplo de IA que hoy casi nadie considera IA.",
      "ok": true
     },
     {
      "flags": [],
-     "expl": "a mediados de los años 80 el interés en la IA cayó y se cortó el financiamiento. Sirve para leer con cuidado las promesas de hoy. Fuente: Stanford, informe AI100.",
+     "expl": "a mediados de los años 80 el interés en la IA cayó y se cortó el financiamiento. Sirve para leer con cuidado las promesas de hoy. Fuente: One Hundred Year Study on AI, 2016.",
      "tipo": "mc",
      "texto": "¿Qué fue el \"invierno de la IA\"?",
      "opciones": [
@@ -304,26 +309,35 @@ window.CONTENIDO = {
     "texto": "¿qué organismo uruguayo lideró la Estrategia Nacional de IA 2024–2030?",
     "resp": "AGESIC",
     "nota": ""
-   }
+   },
+   "fuentes": [
+    "TUR",
+    "DART",
+    "AI100",
+    "PRI",
+    "VAS",
+    "ASO",
+    "ENIA"
+   ]
   },
   "M1.2a": {
    "id": "M1.2a",
    "titulo": "Reglas o ejemplos",
    "explicacion": [
     {
-     "t": "Hay dos maneras de lograr que una computadora haga una tarea. La primera es escribirle las reglas a mano: \"si pasa esto, hacé aquello\". La segunda es darle muchos ejemplos y dejar que encuentre el patrón. (Narayanan y Kapoor, AI Snake Oil, cap. 1)"
+     "t": "Hay dos maneras de lograr que una computadora haga una tarea. La primera es escribirle las reglas a mano: \"si pasa esto, hacé aquello\". La segunda es darle muchos ejemplos y dejar que encuentre el patrón. (Narayanan y Kapoor, 2024, cap. 1)"
     },
     {
-     "t": "Aprender de ejemplos se llama **aprendizaje automático**. Es la parte de la IA que más creció, tanto que hoy casi se usa como sinónimo de IA, aunque no lo sea. (Prince, Understanding Deep Learning, cap. 1)"
+     "t": "Aprender de ejemplos se llama **aprendizaje automático**. Es la parte de la IA que más creció, tanto que hoy casi se usa como sinónimo de IA, aunque no lo sea. (Prince, 2023, cap. 1)"
     },
     {
-     "t": "**Dato:** cada ejemplo registrado, como un correo, una foto o una fila de una planilla. **Algoritmo:** la receta que usa la computadora para buscar el patrón. **Modelo:** el resultado de ese aprendizaje, una fórmula que después se aplica a casos nuevos. (Prince, Understanding Deep Learning, cap. 1)"
+     "t": "**Dato:** cada ejemplo registrado, como un correo, una foto o una fila de una planilla. **Algoritmo:** la receta que usa la computadora para buscar el patrón. **Modelo:** el resultado de ese aprendizaje, una fórmula que después se aplica a casos nuevos. (Prince, 2023, cap. 1)"
     },
     {
-     "t": "Entrenar un modelo es buscar, entre muchas fórmulas posibles, la que mejor describe los ejemplos. Prince lo muestra con la altura de niñas y niños según la edad: con muchos pares edad-altura, el modelo encuentra una curva que después sirve para estimar la altura a cualquier edad. (Prince, Understanding Deep Learning, cap. 1)"
+     "t": "Entrenar un modelo es buscar, entre muchas fórmulas posibles, la que mejor describe los ejemplos. Prince lo muestra con la altura de niñas y niños según la edad: con muchos pares edad-altura, el modelo encuentra una curva que después sirve para estimar la altura a cualquier edad. (Prince, 2023, cap. 1)"
     },
     {
-     "t": "Un detalle curioso: la misma regla puede ser IA o no según cómo se obtuvo. Una fórmula de precios de un seguro se considera IA si la computadora la sacó de los datos de reclamos anteriores, pero no si la escribió una persona experta, aunque las dos reglas sean idénticas. (Narayanan y Kapoor, AI Snake Oil, cap. 1)"
+     "t": "Un detalle curioso: la misma regla puede ser IA o no según cómo se obtuvo. Una fórmula de precios de un seguro se considera IA si la computadora la sacó de los datos de reclamos anteriores, pero no si la escribió una persona experta, aunque las dos reglas sean idénticas. (Narayanan y Kapoor, 2024, cap. 1)"
     }
    ],
    "ejemplo": {
@@ -335,7 +349,7 @@ window.CONTENIDO = {
      "flags": [
       "S"
      ],
-     "expl": "solo el filtro sacó su comportamiento de los ejemplos. Los otros siguen reglas fijas escritas por una persona. Fuente: Narayanan y Kapoor, AI Snake Oil, cap. 1.",
+     "expl": "solo el filtro sacó su comportamiento de los ejemplos. Los otros siguen reglas fijas escritas por una persona. Fuente: Narayanan y Kapoor, 2024, cap. 1.",
      "tipo": "mc",
      "texto": "¿Cuál de estos sistemas aprende de ejemplos?",
      "opciones": [
@@ -359,7 +373,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "el algoritmo es el método y el modelo es lo que sale de aplicarlo a los datos. Fuente: Prince, Understanding Deep Learning, cap. 1.",
+     "expl": "el algoritmo es el método y el modelo es lo que sale de aplicarlo a los datos. Fuente: Prince, 2023, cap. 1.",
      "tipo": "unir",
      "texto": "Uní cada término con su definición.",
      "pares": [
@@ -379,14 +393,14 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "el aprendizaje automático es una parte de la IA. También hay IA basada en lógica, búsqueda o reglas. Fuente: Prince, Understanding Deep Learning, cap. 1.",
+     "expl": "el aprendizaje automático es una parte de la IA. También hay IA basada en lógica, búsqueda o reglas. Fuente: Prince, 2023, cap. 1.",
      "tipo": "vf",
      "texto": "Verdadero o falso: \"aprendizaje automático\" e \"inteligencia artificial\" significan exactamente lo mismo.",
      "ok": false
     },
     {
      "flags": [],
-     "expl": "lo que suele definir la etiqueta es si el comportamiento surgió de aprender de datos. Fuente: Narayanan y Kapoor, AI Snake Oil, cap. 1 (adaptado del ejemplo del seguro).",
+     "expl": "lo que suele definir la etiqueta es si el comportamiento surgió de aprender de datos. Fuente: Narayanan y Kapoor, 2024, cap. 1 (adaptado del ejemplo del seguro).",
      "tipo": "mc",
      "texto": "Una intendencia arma una fórmula para priorizar reclamos de alumbrado. En el caso A la escribe el equipo técnico; en el caso B la calcula una computadora a partir de los reclamos de los últimos cinco años. ¿Cuál se suele llamar IA?",
      "opciones": [
@@ -421,26 +435,30 @@ window.CONTENIDO = {
     "texto": "¿cómo se llama aprender de ejemplos en lugar de seguir reglas escritas a mano?",
     "resp": "aprendizaje automático",
     "nota": ""
-   }
+   },
+   "fuentes": [
+    "ASO",
+    "PRI"
+   ]
   },
   "M1.2b": {
    "id": "M1.2b",
    "titulo": "Por qué la IA explotó ahora",
    "explicacion": [
     {
-     "t": "Aprender de ejemplos necesita **muchos datos**. La digitalización y la web pusieron a disposición cantidades enormes de texto, imágenes y registros. Los chats actuales aprenden sobre todo de texto de la web. (Narayanan y Kapoor, AI Snake Oil, cap. 1)"
+     "t": "Aprender de ejemplos necesita **muchos datos**. La digitalización y la web pusieron a disposición cantidades enormes de texto, imágenes y registros. Los chats actuales aprenden sobre todo de texto de la web. (Narayanan y Kapoor, 2024, cap. 1)"
     },
     {
-     "t": "También necesita **mucho cómputo**. Entrenar modelos grandes exige procesadores especializados (GPU) trabajando en paralelo. Cuando salió ChatGPT, OpenAI no tenía suficiente capacidad de cómputo para atender a toda la gente que quería usarlo. (Narayanan y Kapoor, AI Snake Oil, cap. 1)"
+     "t": "También necesita **mucho cómputo**. Entrenar modelos grandes exige procesadores especializados (GPU) trabajando en paralelo. Cuando salió ChatGPT, OpenAI no tenía suficiente capacidad de cómputo para atender a toda la gente que quería usarlo. (Narayanan y Kapoor, 2024, cap. 1)"
     },
     {
-     "t": "Y necesita **mejores algoritmos**. Las redes neuronales profundas son modelos capaces de procesar entradas muy grandes, como imágenes, audio o textos largos, y hoy son los más potentes y prácticos. (Prince, Understanding Deep Learning, cap. 1)"
+     "t": "Y necesita **mejores algoritmos**. Las redes neuronales profundas son modelos capaces de procesar entradas muy grandes, como imágenes, audio o textos largos, y hoy son los más potentes y prácticos. (Prince, 2023, cap. 1)"
     },
     {
      "t": "Los tres ingredientes avanzaron juntos. Si falta uno, el avance se frena."
     },
     {
-     "t": "**En Uruguay:** ClusterUY tiene más de 2.240 núcleos de CPU y 100.352 núcleos de GPU, y da cómputo a proyectos de investigación en IA. (Estrategia Nacional de IA de Uruguay)"
+     "t": "**En Uruguay:** ClusterUY tiene más de 2.240 núcleos de CPU y 100.352 núcleos de GPU, y da cómputo a proyectos de investigación en IA. (Agesic, 2024)"
     }
    ],
    "ejemplo": {
@@ -452,7 +470,7 @@ window.CONTENIDO = {
      "flags": [
       "S"
      ],
-     "expl": "datos para aprender, cómputo para procesarlos y algoritmos para encontrar los patrones. Fuentes: Narayanan y Kapoor, AI Snake Oil y Prince, Understanding Deep Learning, cap. 1.",
+     "expl": "datos para aprender, cómputo para procesarlos y algoritmos para encontrar los patrones. Fuentes: Narayanan y Kapoor, 2024 y Prince, 2023, cap. 1.",
      "tipo": "mc",
      "texto": "¿Cuáles son los tres ingredientes de la IA actual?",
      "opciones": [
@@ -476,7 +494,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "funciona desde 2018 y combina miles de núcleos de CPU y GPU. Fuente: Estrategia Nacional de IA de Uruguay, \"Principales hitos\".",
+     "expl": "funciona desde 2018 y combina miles de núcleos de CPU y GPU. Fuente: Agesic, 2024, \"Principales hitos\".",
      "tipo": "mc",
      "texto": "¿Para qué sirve ClusterUY?",
      "opciones": [
@@ -496,7 +514,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "un sistema que aprende de ejemplos sin ejemplos no tiene de dónde aprender. Por eso la Estrategia Nacional de IA incluye una línea entera sobre datos para la IA. Fuente: Estrategia Nacional de IA de Uruguay, línea 2.2.",
+     "expl": "un sistema que aprende de ejemplos sin ejemplos no tiene de dónde aprender. Por eso la Estrategia Nacional de IA incluye una línea entera sobre datos para la IA. Fuente: Agesic, 2024, línea 2.2.",
      "tipo": "vf",
      "texto": "Verdadero o falso: con un buen algoritmo alcanza, aunque no haya datos.",
      "ok": false
@@ -533,26 +551,31 @@ window.CONTENIDO = {
     "texto": "nombrá los tres ingredientes sin mirar",
     "resp": "datos, cómputo, algoritmos",
     "nota": ""
-   }
+   },
+   "fuentes": [
+    "ASO",
+    "PRI",
+    "ENIA"
+   ]
   },
   "M1.3a": {
    "id": "M1.3a",
    "titulo": "Las familias del aprendizaje automático",
    "explicacion": [
     {
-     "t": "El aprendizaje automático se divide, a grandes rasgos, en tres familias. (Prince, Understanding Deep Learning, cap. 1)"
+     "t": "El aprendizaje automático se divide, a grandes rasgos, en tres familias. (Prince, 2023, cap. 1)"
     },
     {
-     "t": "**Supervisado:** aprende de ejemplos con la respuesta correcta, como audios con su género musical anotado por una persona. Esas respuestas cumplen el papel de un maestro o supervisor, y de ahí el nombre. Sirve para **clasificar** (positivo o negativo, spam o no spam) o para **estimar un número** (el precio de una casa). (Prince, Understanding Deep Learning, cap. 1)"
+     "t": "**Supervisado:** aprende de ejemplos con la respuesta correcta, como audios con su género musical anotado por una persona. Esas respuestas cumplen el papel de un maestro o supervisor, y de ahí el nombre. Sirve para **clasificar** (positivo o negativo, spam o no spam) o para **estimar un número** (el precio de una casa). (Prince, 2023, cap. 1)"
     },
     {
-     "t": "**No supervisado:** aprende de datos sin respuestas y busca su estructura. Por ejemplo, agrupa casos parecidos. A esta familia pertenecen los **modelos generativos**, que aprenden a crear ejemplos nuevos parecidos a los que vieron. (Prince, Understanding Deep Learning, cap. 1)"
+     "t": "**No supervisado:** aprende de datos sin respuestas y busca su estructura. Por ejemplo, agrupa casos parecidos. A esta familia pertenecen los **modelos generativos**, que aprenden a crear ejemplos nuevos parecidos a los que vieron. (Prince, 2023, cap. 1)"
     },
     {
-     "t": "**Por refuerzo:** un agente prueba acciones y recibe recompensas. Así aprende qué le conviene hacer, como un programa que juega al ajedrez y solo sabe al final si ganó. (Prince, Understanding Deep Learning, cap. 1)"
+     "t": "**Por refuerzo:** un agente prueba acciones y recibe recompensas. Así aprende qué le conviene hacer, como un programa que juega al ajedrez y solo sabe al final si ganó. (Prince, 2023, cap. 1)"
     },
     {
-     "t": "Las **redes neuronales profundas** se usan en las tres familias. El \"aprendizaje profundo\" no es una cuarta familia: es una forma de construir los modelos. (Prince, Understanding Deep Learning, cap. 1)"
+     "t": "Las **redes neuronales profundas** se usan en las tres familias. El \"aprendizaje profundo\" no es una cuarta familia: es una forma de construir los modelos. (Prince, 2023, cap. 1)"
     },
     {
      "t": "Antes del aprendizaje automático, y todavía hoy, existen los **sistemas basados en reglas**, que siguen instrucciones escritas por especialistas."
@@ -567,7 +590,7 @@ window.CONTENIDO = {
      "flags": [
       "S"
      ],
-     "expl": "hay ejemplos con la respuesta correcta (el tema), que hacen de supervisor. Fuente: Prince, Understanding Deep Learning, 1.1.",
+     "expl": "hay ejemplos con la respuesta correcta (el tema), que hacen de supervisor. Fuente: Prince, 2023, 1.1.",
      "tipo": "mc",
      "texto": "Un sistema aprende de 10.000 reclamos que un equipo ya clasificó por tema. ¿Qué tipo de aprendizaje es?",
      "opciones": [
@@ -587,7 +610,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "sin respuestas no hay supervisión. El objetivo es describir o entender la estructura de los datos. Fuente: Prince, Understanding Deep Learning, 1.2.",
+     "expl": "sin respuestas no hay supervisión. El objetivo es describir o entender la estructura de los datos. Fuente: Prince, 2023, 1.2.",
      "tipo": "mc",
      "texto": "¿Qué tipo de aprendizaje busca estructura en datos que no tienen respuestas?",
      "opciones": [
@@ -607,7 +630,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "recompensa, estructura sin etiquetas y ejemplos con respuesta. Fuente: Prince, Understanding Deep Learning, cap. 1.",
+     "expl": "recompensa, estructura sin etiquetas y ejemplos con respuesta. Fuente: Prince, 2023, cap. 1.",
      "tipo": "unir",
      "texto": "Uní cada caso con su familia.",
      "pares": [
@@ -627,7 +650,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "las redes neuronales profundas son un tipo de modelo que se usa dentro de las tres familias. Fuente: Prince, Understanding Deep Learning, cap. 1, figura 1.1.",
+     "expl": "las redes neuronales profundas son un tipo de modelo que se usa dentro de las tres familias. Fuente: Prince, 2023, cap. 1, figura 1.1.",
      "tipo": "vf",
      "texto": "Verdadero o falso: el aprendizaje profundo es una cuarta familia, separada de las otras tres.",
      "ok": false
@@ -644,26 +667,29 @@ window.CONTENIDO = {
     "texto": "¿qué familia aprende probando acciones y recibiendo recompensas?",
     "resp": "por refuerzo",
     "nota": ""
-   }
+   },
+   "fuentes": [
+    "PRI"
+   ]
   },
   "M1.3b": {
    "id": "M1.3b",
    "titulo": "IA generativa, IA predictiva y lo que viene",
    "explicacion": [
     {
-     "t": "**IA generativa:** crea contenido nuevo (texto, imágenes, audio, música o código) en segundos. Los chats y los generadores de imágenes son IA generativa. (Narayanan y Kapoor, AI Snake Oil, cap. 1)"
+     "t": "**IA generativa:** crea contenido nuevo (texto, imágenes, audio, música o código) en segundos. Los chats y los generadores de imágenes son IA generativa. (Narayanan y Kapoor, 2024, cap. 1)"
     },
     {
-     "t": "Funciona aprendiendo las estadísticas de muchísimos ejemplos y produciendo algo nuevo que se les parece. Por eso puede sonar muy convincente sin entender lo que dice. (Prince, Understanding Deep Learning, 1.2.1)"
+     "t": "Funciona aprendiendo las estadísticas de muchísimos ejemplos y produciendo algo nuevo que se les parece. Por eso puede sonar muy convincente sin entender lo que dice. (Prince, 2023, 1.2.1)"
     },
     {
-     "t": "**IA predictiva:** hace predicciones sobre el futuro para orientar decisiones de hoy. Por ejemplo, cuántos delitos habrá mañana en una zona, si una máquina va a fallar o cómo le va a ir a una persona en un trabajo. (Narayanan y Kapoor, AI Snake Oil, cap. 1)"
+     "t": "**IA predictiva:** hace predicciones sobre el futuro para orientar decisiones de hoy. Por ejemplo, cuántos delitos habrá mañana en una zona, si una máquina va a fallar o cómo le va a ir a una persona en un trabajo. (Narayanan y Kapoor, 2024, cap. 1)"
     },
     {
-     "t": "Las dos tienen problemas distintos. La generativa es muy capaz pero todavía poco confiable y fácil de usar mal. La predictiva sobre personas muchas veces no funciona tan bien como se promete, porque predecir el comportamiento humano es muy difícil. (Narayanan y Kapoor, AI Snake Oil, cap. 1)"
+     "t": "Las dos tienen problemas distintos. La generativa es muy capaz pero todavía poco confiable y fácil de usar mal. La predictiva sobre personas muchas veces no funciona tan bien como se promete, porque predecir el comportamiento humano es muy difícil. (Narayanan y Kapoor, 2024, cap. 1)"
     },
     {
-     "t": "**Multimodal:** un modelo que combina varios tipos de dato, por ejemplo recibe un texto y genera una imagen. (Prince, Understanding Deep Learning, 1.1.5) **Agente:** un sistema que percibe su entorno y actúa sobre él con cierto grado de autonomía, usando herramientas para lograr objetivos, como buscar en la web o completar un formulario. (OCDE, agentes de IA (2026); se profundiza en M12)"
+     "t": "**Multimodal:** un modelo que combina varios tipos de dato, por ejemplo recibe un texto y genera una imagen. (Prince, 2023, 1.1.5) **Agente:** un sistema que percibe su entorno y actúa sobre él con cierto grado de autonomía, usando herramientas para lograr objetivos, como buscar en la web o completar un formulario. (Rendtorff-Smith et al., 2026; se profundiza en M12)"
     }
    ],
    "ejemplo": {
@@ -675,7 +701,7 @@ window.CONTENIDO = {
      "flags": [
       "S"
      ],
-     "expl": "predice un comportamiento futuro para orientar una decisión de hoy. Es justamente el tipo de uso sobre personas que pide más cuidado. Fuente: Narayanan y Kapoor, AI Snake Oil, cap. 1.",
+     "expl": "predice un comportamiento futuro para orientar una decisión de hoy. Es justamente el tipo de uso sobre personas que pide más cuidado. Fuente: Narayanan y Kapoor, 2024, cap. 1.",
      "tipo": "mc",
      "texto": "Un sistema estima qué solicitantes de un subsidio tienen más probabilidad de dejar de cumplir requisitos el año próximo. ¿Qué tipo de IA es?",
      "opciones": [
@@ -695,7 +721,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "crea contenido nuevo a partir de una instrucción. Fuente: Narayanan y Kapoor, AI Snake Oil, cap. 1.",
+     "expl": "crea contenido nuevo a partir de una instrucción. Fuente: Narayanan y Kapoor, 2024, cap. 1.",
      "tipo": "mc",
      "texto": "¿Cuál es un ejemplo de IA generativa?",
      "opciones": [
@@ -715,14 +741,14 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "los modelos generativos aprenden las estadísticas del lenguaje, no el significado de sus respuestas. Fuente: Prince, Understanding Deep Learning, 1.2.1.",
+     "expl": "los modelos generativos aprenden las estadísticas del lenguaje, no el significado de sus respuestas. Fuente: Prince, 2023, 1.2.1.",
      "tipo": "vf",
      "texto": "Verdadero o falso: un texto escrito por un chat puede sonar muy seguro y aun así estar equivocado.",
      "ok": true
     },
     {
      "flags": [],
-     "expl": "según la OCDE, un agente percibe y actúa sobre su entorno con cierto grado de autonomía y usa herramientas para lograr objetivos. Por eso se le dan permisos con cuidado (M7 y M12). Fuente: OCDE, agentes de IA (2026).",
+     "expl": "según la OCDE, un agente percibe y actúa sobre su entorno con cierto grado de autonomía y usa herramientas para lograr objetivos. Por eso se le dan permisos con cuidado (M7 y M12). Fuente: Rendtorff-Smith et al., 2026.",
      "tipo": "mc",
      "texto": "¿Qué distingue a un agente de un chat común?",
      "opciones": [
@@ -748,12 +774,17 @@ window.CONTENIDO = {
     "opciones": []
    },
    "esquema": "dos tarjetas enfrentadas. Generativa (\"crea\": carta, imagen, resumen) y predictiva (\"anticipa\": riesgo, demanda, fallas).",
-   "mito": "\"Si la IA puede escribir un poema, también puede predecir quién va a cometer un delito.\" Son tecnologías distintas, con límites distintos. (Narayanan y Kapoor, AI Snake Oil, cap. 1)",
+   "mito": "\"Si la IA puede escribir un poema, también puede predecir quién va a cometer un delito.\" Son tecnologías distintas, con límites distintos. (Narayanan y Kapoor, 2024, cap. 1)",
    "cierre": {
     "texto": "¿qué tipo de IA \"anticipa\" y cuál \"crea\"?",
     "resp": "predictiva anticipa, generativa crea",
     "nota": ""
-   }
+   },
+   "fuentes": [
+    "ASO",
+    "PRI",
+    "OCDE-AG"
+   ]
   },
   "M1.4a": {
    "id": "M1.4a",
@@ -763,13 +794,13 @@ window.CONTENIDO = {
      "t": "Más que preguntar \"¿esto tiene IA?\", sirve preguntar **qué tarea hace**."
     },
     {
-     "t": "**Clasificar:** asignar una categoría (spam o no spam, el tema de un reclamo). **Predecir o estimar:** dar un número o una probabilidad (demanda, tiempo, riesgo). (Prince, Understanding Deep Learning, 1.1.1)"
+     "t": "**Clasificar:** asignar una categoría (spam o no spam, el tema de un reclamo). **Predecir o estimar:** dar un número o una probabilidad (demanda, tiempo, riesgo). (Prince, 2023, 1.1.1)"
     },
     {
      "t": "**Recomendar:** sugerir opciones según lo que hiciste antes. **Detectar anomalías:** marcar lo que no encaja (una factura rara, un pago sospechoso). **Agrupar:** juntar casos parecidos sin categorías previas."
     },
     {
-     "t": "**Generar:** crear texto, imágenes o audio. **Traducir, transcribir y resumir:** pasar un contenido a otra forma. Prince los muestra como tareas de salida \"estructurada\": audio a texto, inglés a francés, descripción a imagen. (Prince, Understanding Deep Learning, 1.1.5)"
+     "t": "**Generar:** crear texto, imágenes o audio. **Traducir, transcribir y resumir:** pasar un contenido a otra forma. Prince los muestra como tareas de salida \"estructurada\": audio a texto, inglés a francés, descripción a imagen. (Prince, 2023, 1.1.5)"
     },
     {
      "t": "**Conversar:** mantener un diálogo, como los asistentes de voz o los chats."
@@ -801,7 +832,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "cada tarea transforma la entrada de una manera distinta. Fuente: Prince, Understanding Deep Learning, 1.1.",
+     "expl": "cada tarea transforma la entrada de una manera distinta. Fuente: Prince, 2023, 1.1.",
      "tipo": "unir",
      "texto": "Uní tarea y ejemplo.",
      "pares": [
@@ -825,7 +856,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "asigna una de dos categorías. Prince lo llama clasificación binaria. Fuente: Prince, Understanding Deep Learning, 1.1.1.",
+     "expl": "asigna una de dos categorías. Prince lo llama clasificación binaria. Fuente: Prince, 2023, 1.1.1.",
      "tipo": "mc",
      "texto": "Un modelo lee una reseña de un restaurante y dice si es positiva o negativa. ¿Qué tarea hace?",
      "opciones": [
@@ -862,20 +893,23 @@ window.CONTENIDO = {
     "texto": "nombrá tres tareas típicas de la IA",
     "resp": "clasificar, predecir y generar",
     "nota": "por ejemplo"
-   }
+   },
+   "fuentes": [
+    "PRI"
+   ]
   },
   "M1.4b": {
    "id": "M1.4b",
    "titulo": "La IA en el Estado y en tu vida",
    "explicacion": [
     {
-     "t": "Mucha IA es invisible: el corrector ortográfico, el filtro de spam, el autocompletado, el reconocimiento de voz. Funciona tan bien que ya no la notamos. (Narayanan y Kapoor, AI Snake Oil, cap. 1)"
+     "t": "Mucha IA es invisible: el corrector ortográfico, el filtro de spam, el autocompletado, el reconocimiento de voz. Funciona tan bien que ya no la notamos. (Narayanan y Kapoor, 2024, cap. 1)"
     },
     {
-     "t": "Hay IA que ayuda y no genera problemas, e IA que plantea dudas: o porque no funciona como se promete, o porque funciona demasiado bien en manos equivocadas. El reconocimiento facial, por ejemplo, puede ser muy preciso y aun así usarse para vigilar a manifestantes. (Narayanan y Kapoor, AI Snake Oil, cap. 1)"
+     "t": "Hay IA que ayuda y no genera problemas, e IA que plantea dudas: o porque no funciona como se promete, o porque funciona demasiado bien en manos equivocadas. El reconocimiento facial, por ejemplo, puede ser muy preciso y aun así usarse para vigilar a manifestantes. (Narayanan y Kapoor, 2024, cap. 1)"
     },
     {
-     "t": "Uruguay tiene un **Observatorio de IA en el Estado** (2024), que incluyó un primer relevamiento de casos de uso de IA en organismos públicos y una guía de transparencia algorítmica. (Estrategia Nacional de IA de Uruguay) Su listado reúne decenas de iniciativas de organismos uruguayos. (Observatorio de IA en el Estado)",
+     "t": "Uruguay tiene un **Observatorio de IA en el Estado** (2024), que incluyó un primer relevamiento de casos de uso de IA en organismos públicos y una guía de transparencia algorítmica. (Agesic, 2024) Su listado reúne decenas de iniciativas de organismos uruguayos. (Agesic, s. f.)",
      "ruta": "F"
     },
     {
@@ -885,11 +919,11 @@ window.CONTENIDO = {
       "AGESIC: un modelo lee la descripción de cada pedido que llega a su mesa de soporte interno y le asigna categoría y técnico responsable. Está en producción desde 2022.",
       "Intendencia de Montevideo: búsqueda de la reglamentación del Digesto sobre permisos de construcción.",
       "Gobiernos departamentales: un asistente que responde consultas sobre normativa interna de recursos humanos.",
-      "Ceibal: un sistema que asiste en la corrección de la prueba Acredita EBI de ANEP. (Observatorio de IA en el Estado)"
+      "Ceibal: un sistema que asiste en la corrección de la prueba Acredita EBI de ANEP. (Agesic, s. f.)"
      ]
     },
     {
-     "t": "Cuando el Estado usa IA para decidir sobre personas, la persona no puede \"elegir otro proveedor\". Por eso la vara es más alta que en una empresa. (Narayanan y Kapoor, AI Snake Oil, cap. 1; se profundiza en M3)",
+     "t": "Cuando el Estado usa IA para decidir sobre personas, la persona no puede \"elegir otro proveedor\". Por eso la vara es más alta que en una empresa. (Narayanan y Kapoor, 2024, cap. 1; se profundiza en M3)",
      "ruta": "F"
     },
     {
@@ -897,7 +931,7 @@ window.CONTENIDO = {
      "ruta": "C"
     },
     {
-     "t": "En la educación pública uruguaya, Ceibal enseña cómo funciona la IA, su potencial y sus límites desde primaria. (Estrategia Nacional de IA de Uruguay)",
+     "t": "En la educación pública uruguaya, Ceibal enseña cómo funciona la IA, su potencial y sus límites desde primaria. (Agesic, 2024)",
      "ruta": "C"
     },
     {
@@ -911,7 +945,7 @@ window.CONTENIDO = {
      "flags": [
       "S"
      ],
-     "expl": "funciona tan bien que dejamos de verlo como IA. Fuente: Narayanan y Kapoor, AI Snake Oil, cap. 1.",
+     "expl": "funciona tan bien que dejamos de verlo como IA. Fuente: Narayanan y Kapoor, 2024, cap. 1.",
      "tipo": "mc",
      "texto": "¿Cuál de estos es un ejemplo de \"IA invisible\"?",
      "opciones": [
@@ -933,7 +967,7 @@ window.CONTENIDO = {
      "flags": [
       "F"
      ],
-     "expl": "se lanzó en 2024 como compromiso del Quinto Plan de Acción Nacional de Gobierno Abierto. Fuente: Estrategia Nacional de IA de Uruguay, \"Principales hitos\".",
+     "expl": "se lanzó en 2024 como compromiso del Quinto Plan de Acción Nacional de Gobierno Abierto. Fuente: Agesic, 2024, \"Principales hitos\".",
      "tipo": "mc",
      "texto": "¿Qué incluyó en su etapa inicial el Observatorio de IA en el Estado?",
      "opciones": [
@@ -975,7 +1009,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "el reconocimiento facial puede ser muy preciso y aun así usarse para vigilar. Importa si funciona y también para qué se usa. Fuente: Narayanan y Kapoor, AI Snake Oil, cap. 1.",
+     "expl": "el reconocimiento facial puede ser muy preciso y aun así usarse para vigilar. Importa si funciona y también para qué se usa. Fuente: Narayanan y Kapoor, 2024, cap. 1.",
      "tipo": "vf",
      "texto": "Verdadero o falso: una IA que funciona muy bien nunca puede causar daño.",
      "ok": false
@@ -995,23 +1029,28 @@ window.CONTENIDO = {
     "texto": "dá un ejemplo de IA que usaste esta semana y qué tarea hizo.",
     "resp": null,
     "abierta": true
-   }
+   },
+   "fuentes": [
+    "ASO",
+    "ENIA",
+    "OBS"
+   ]
   },
   "M1.5a": {
    "id": "M1.5a",
    "titulo": "Patrones, no comprensión",
    "explicacion": [
     {
-     "t": "Los chats aprenden patrones estadísticos de sus datos de entrenamiento, que en su mayoría vienen de la web, y generan texto nuevo a partir de esos patrones. No necesariamente recuerdan lo que había en esos datos. (Narayanan y Kapoor, AI Snake Oil, cap. 1)"
+     "t": "Los chats aprenden patrones estadísticos de sus datos de entrenamiento, que en su mayoría vienen de la web, y generan texto nuevo a partir de esos patrones. No necesariamente recuerdan lo que había en esos datos. (Narayanan y Kapoor, 2024, cap. 1)"
     },
     {
-     "t": "Un modelo de texto puede parecer inteligente: le hacés una pregunta y completa la respuesta más probable. Pero solo conoce las estadísticas del lenguaje, no el significado de lo que responde. (Prince, Understanding Deep Learning, 1.2.1)"
+     "t": "Un modelo de texto puede parecer inteligente: le hacés una pregunta y completa la respuesta más probable. Pero solo conoce las estadísticas del lenguaje, no el significado de lo que responde. (Prince, 2023, 1.2.1)"
     },
     {
-     "t": "Un ejemplo famoso: en el video de presentación de su chat, Google mostró una respuesta que decía que el telescopio James Webb había sacado la primera foto de un planeta fuera del sistema solar. Era falso, un astrofísico lo señaló y el valor de mercado de la empresa cayó en cien mil millones de dólares. (Narayanan y Kapoor, AI Snake Oil, cap. 1)"
+     "t": "Un ejemplo famoso: en el video de presentación de su chat, Google mostró una respuesta que decía que el telescopio James Webb había sacado la primera foto de un planeta fuera del sistema solar. Era falso, un astrofísico lo señaló y el valor de mercado de la empresa cayó en cien mil millones de dólares. (Narayanan y Kapoor, 2024, cap. 1)"
     },
     {
-     "t": "Cuando un chat dice que tiene sentimientos o conciencia, no hay base científica para creerle. Así lo sostiene la mayoría de quienes investigan en IA. (Narayanan y Kapoor, AI Snake Oil, cap. 1)"
+     "t": "Cuando un chat dice que tiene sentimientos o conciencia, no hay base científica para creerle. Así lo sostiene la mayoría de quienes investigan en IA. (Narayanan y Kapoor, 2024, cap. 1)"
     },
     {
      "t": "Conclusión práctica: la fluidez no es prueba de verdad. Lo importante se verifica (M2)."
@@ -1026,7 +1065,7 @@ window.CONTENIDO = {
      "flags": [
       "S"
      ],
-     "expl": "no tiene intención de engañar. Produce lo que suena probable, que no siempre es lo verdadero. Fuentes: Narayanan y Kapoor, AI Snake Oil, cap. 1; Prince, Understanding Deep Learning, 1.2.1.",
+     "expl": "no tiene intención de engañar. Produce lo que suena probable, que no siempre es lo verdadero. Fuentes: Narayanan y Kapoor, 2024, cap. 1; Prince, 2023, 1.2.1.",
      "tipo": "mc",
      "texto": "¿Por qué un chat puede inventar un dato?",
      "opciones": [
@@ -1046,14 +1085,14 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "la mayoría de quienes investigan en IA no ve base científica para esas afirmaciones. Fuente: Narayanan y Kapoor, AI Snake Oil, cap. 1.",
+     "expl": "la mayoría de quienes investigan en IA no ve base científica para esas afirmaciones. Fuente: Narayanan y Kapoor, 2024, cap. 1.",
      "tipo": "vf",
      "texto": "Verdadero o falso: si un chat afirma que tiene sentimientos, eso prueba que es consciente.",
      "ok": false
     },
     {
      "flags": [],
-     "expl": "hasta un ejemplo elegido para la publicidad tenía un error de hechos. Fuente: Narayanan y Kapoor, AI Snake Oil, cap. 1.",
+     "expl": "hasta un ejemplo elegido para la publicidad tenía un error de hechos. Fuente: Narayanan y Kapoor, 2024, cap. 1.",
      "tipo": "mc",
      "texto": "¿Qué error cometió el chat de Google en su video de presentación?",
      "opciones": [
@@ -1107,26 +1146,30 @@ window.CONTENIDO = {
     "texto": "completá: \"La fluidez no es prueba de ______.\"",
     "resp": "verdad",
     "nota": ""
-   }
+   },
+   "fuentes": [
+    "ASO",
+    "PRI"
+   ]
   },
   "M1.5b": {
    "id": "M1.5b",
    "titulo": "Probabilidad, no certeza",
    "explicacion": [
     {
-     "t": "Muchos modelos devuelven **probabilidades**: un clasificador, por ejemplo, da la probabilidad de cada categoría. Una probabilidad alta no es una certeza. (Prince, Understanding Deep Learning, 1.1.1)"
+     "t": "Muchos modelos devuelven **probabilidades**: un clasificador, por ejemplo, da la probabilidad de cada categoría. Una probabilidad alta no es una certeza. (Prince, 2023, 1.1.1)"
     },
     {
-     "t": "La IA encuentra **correlaciones**, cosas que suelen aparecer juntas. Eso no prueba que una cause la otra. Hay estudios que dijeron detectar COVID-19 en radiografías, pero en varios todas las imágenes con COVID eran de personas adultas y todas las sin COVID eran de niñas y niños. El sistema aprendió a distinguir edades, no la enfermedad. (Narayanan y Kapoor, AI Snake Oil, cap. 1)"
+     "t": "La IA encuentra **correlaciones**, cosas que suelen aparecer juntas. Eso no prueba que una cause la otra. Hay estudios que dijeron detectar COVID-19 en radiografías, pero en varios todas las imágenes con COVID eran de personas adultas y todas las sin COVID eran de niñas y niños. El sistema aprendió a distinguir edades, no la enfermedad. (Narayanan y Kapoor, 2024, cap. 1)"
     },
     {
-     "t": "Las cosas cambian. Google Flu Trends buscaba anticipar brotes de gripe a partir de las búsquedas en Google. Funcionó un tiempo y después falló: no distinguía el pánico causado por las noticias de los casos reales, y los cambios en el propio buscador alteraron cómo buscaba la gente. (Narayanan y Kapoor, AI Snake Oil, cap. 1)"
+     "t": "Las cosas cambian. Google Flu Trends buscaba anticipar brotes de gripe a partir de las búsquedas en Google. Funcionó un tiempo y después falló: no distinguía el pánico causado por las noticias de los casos reales, y los cambios en el propio buscador alteraron cómo buscaba la gente. (Narayanan y Kapoor, 2024, cap. 1)"
     },
     {
-     "t": "Un error común es **evaluar el sistema con los mismos datos con los que aprendió**, que es como darle las respuestas antes del examen. Un estudio aseguró predecir canciones exitosas con 97 % de acierto. Al corregir ese error, el sistema no funcionaba mejor que tirar una moneda. (Narayanan y Kapoor, AI Snake Oil, cap. 1)"
+     "t": "Un error común es **evaluar el sistema con los mismos datos con los que aprendió**, que es como darle las respuestas antes del examen. Un estudio aseguró predecir canciones exitosas con 97 % de acierto. Al corregir ese error, el sistema no funcionaba mejor que tirar una moneda. (Narayanan y Kapoor, 2024, cap. 1)"
     },
     {
-     "t": "Predecir el comportamiento de las personas es especialmente difícil. Algunas herramientas usadas en el mundo para estimar el \"riesgo\" de personas acusadas de delitos acertaron apenas un poco más que el azar. (Narayanan y Kapoor, AI Snake Oil, cap. 1)"
+     "t": "Predecir el comportamiento de las personas es especialmente difícil. Algunas herramientas usadas en el mundo para estimar el \"riesgo\" de personas acusadas de delitos acertaron apenas un poco más que el azar. (Narayanan y Kapoor, 2024, cap. 1)"
     }
    ],
    "ejemplo": {
@@ -1138,7 +1181,7 @@ window.CONTENIDO = {
      "flags": [
       "S"
      ],
-     "expl": "una probabilidad es una señal, no un veredicto. En decisiones sobre derechos, siempre revisa una persona (M3.6). Fuente: Prince, Understanding Deep Learning, 1.1.1.",
+     "expl": "una probabilidad es una señal, no un veredicto. En decisiones sobre derechos, siempre revisa una persona (M3.6). Fuente: Prince, 2023, 1.1.1.",
      "tipo": "mc",
      "texto": "Un modelo asigna 80 % de probabilidad de fraude a una solicitud. ¿Qué significa?",
      "opciones": [
@@ -1158,7 +1201,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "los datos tenían un atajo (la edad) y el sistema lo aprendió. Por eso importa cómo se arma el conjunto de datos. Fuente: Narayanan y Kapoor, AI Snake Oil, cap. 1.",
+     "expl": "los datos tenían un atajo (la edad) y el sistema lo aprendió. Por eso importa cómo se arma el conjunto de datos. Fuente: Narayanan y Kapoor, 2024, cap. 1.",
      "tipo": "mc",
      "texto": "En los estudios de radiografías, ¿qué aprendió en realidad el sistema?",
      "opciones": [
@@ -1178,7 +1221,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "el patrón que había aprendido dejó de valer. Fuente: Narayanan y Kapoor, AI Snake Oil, cap. 1.",
+     "expl": "el patrón que había aprendido dejó de valer. Fuente: Narayanan y Kapoor, 2024, cap. 1.",
      "tipo": "mc",
      "texto": "¿Por qué falló Google Flu Trends?",
      "opciones": [
@@ -1198,7 +1241,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "hay que saber cómo se midió. El estudio de las canciones exitosas evaluó el modelo con datos que ya había visto y, al corregirlo, el acierto cayó al nivel del azar. Fuente: Narayanan y Kapoor, AI Snake Oil, cap. 1.",
+     "expl": "hay que saber cómo se midió. El estudio de las canciones exitosas evaluó el modelo con datos que ya había visto y, al corregirlo, el acierto cayó al nivel del azar. Fuente: Narayanan y Kapoor, 2024, cap. 1.",
      "tipo": "vf",
      "texto": "Verdadero o falso: si un estudio dice que su modelo acierta el 97 %, eso alcanza para confiar en él.",
      "ok": false
@@ -1215,7 +1258,11 @@ window.CONTENIDO = {
     "texto": "completá: \"Correlación no es ______.\"",
     "resp": "causalidad",
     "nota": ""
-   }
+   },
+   "fuentes": [
+    "PRI",
+    "ASO"
+   ]
   },
   "M1.5c": {
    "id": "M1.5c",
@@ -1225,16 +1272,16 @@ window.CONTENIDO = {
      "t": "Un trabajo está hecho de muchas tareas. La IA suele automatizar o acelerar algunas, como resumir, clasificar o redactar borradores, pero rara vez todas."
     },
     {
-     "t": "Que una tarea se pueda automatizar no decide qué pasa con el trabajo. Usar la IA para reemplazar personas o para potenciar lo que hacen son, en buena medida, **decisiones sociales y políticas**, no consecuencias inevitables de la tecnología. (Narayanan y Kapoor, AI Snake Oil, cap. 1)"
+     "t": "Que una tarea se pueda automatizar no decide qué pasa con el trabajo. Usar la IA para reemplazar personas o para potenciar lo que hacen son, en buena medida, **decisiones sociales y políticas**, no consecuencias inevitables de la tecnología. (Narayanan y Kapoor, 2024, cap. 1)"
     },
     {
-     "t": "Ya hay conflictos. En las huelgas de Hollywood de 2023, actrices y actores reclamaron que los estudios no usaran su imagen para generar videos nuevos sin pagarles. (Narayanan y Kapoor, AI Snake Oil, cap. 1)"
+     "t": "Ya hay conflictos. En las huelgas de Hollywood de 2023, actrices y actores reclamaron que los estudios no usaran su imagen para generar videos nuevos sin pagarles. (Narayanan y Kapoor, 2024, cap. 1)"
     },
     {
-     "t": "La OCDE recomienda a los gobiernos preparar la transformación del trabajo con diálogo social, formación a lo largo de la vida y apoyo a quienes pierdan su empleo, para que los beneficios se repartan de forma amplia y justa. (Recomendación de la OCDE sobre IA, 2.4)"
+     "t": "La OCDE recomienda a los gobiernos preparar la transformación del trabajo con diálogo social, formación a lo largo de la vida y apoyo a quienes pierdan su empleo, para que los beneficios se repartan de forma amplia y justa. (OCDE, 2024, 2.4)"
     },
     {
-     "t": "La Estrategia Nacional de IA prevé un plan de formación integral para todas las personas del Estado involucradas, en todos los niveles. (Estrategia Nacional de IA de Uruguay, línea 2.4)"
+     "t": "La Estrategia Nacional de IA prevé un plan de formación integral para todas las personas del Estado involucradas, en todos los niveles. (Agesic, 2024, línea 2.4)"
     }
    ],
    "ejemplo": {
@@ -1266,7 +1313,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "la recomendación habla de una transición justa con diálogo social y protección. Fuente: Recomendación de la OCDE sobre IA, 2.4.",
+     "expl": "la recomendación habla de una transición justa con diálogo social y protección. Fuente: OCDE, 2024, 2.4.",
      "tipo": "mc",
      "texto": "Según la recomendación de la OCDE, ¿qué deberían hacer los gobiernos ante los cambios en el trabajo?",
      "opciones": [
@@ -1286,14 +1333,14 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "la tecnología abre posibilidades, y las personas y las instituciones deciden cómo usarlas. Fuente: Narayanan y Kapoor, AI Snake Oil, cap. 1.",
+     "expl": "la tecnología abre posibilidades, y las personas y las instituciones deciden cómo usarlas. Fuente: Narayanan y Kapoor, 2024, cap. 1.",
      "tipo": "vf",
      "texto": "Verdadero o falso: usar la IA para reemplazar o para potenciar a las personas es, en buena medida, una decisión social y política.",
      "ok": true
     },
     {
      "flags": [],
-     "expl": "temían que los estudios entrenaran IA con su imagen y su trabajo anterior y los usaran sin compensación. Fuente: Narayanan y Kapoor, AI Snake Oil, cap. 1.",
+     "expl": "temían que los estudios entrenaran IA con su imagen y su trabajo anterior y los usaran sin compensación. Fuente: Narayanan y Kapoor, 2024, cap. 1.",
      "tipo": "mc",
      "texto": "¿Qué reclamaban actrices y actores en las huelgas de Hollywood de 2023?",
      "opciones": [
@@ -1328,26 +1375,31 @@ window.CONTENIDO = {
     "texto": "nombrá una tarea de tu día que la IA podría acelerar y una que no.",
     "resp": null,
     "abierta": true
-   }
+   },
+   "fuentes": [
+    "ASO",
+    "OCDE",
+    "ENIA"
+   ]
   },
   "M2.1a": {
    "id": "M2.1a",
    "titulo": "Qué pasa cuando le escribís a un chat",
    "explicacion": [
     {
-     "t": "Los asistentes de texto funcionan con **modelos de lenguaje grandes**. Lo que hacen es predecir la siguiente pieza de texto, llamada **token** (una palabra o parte de una palabra), y repetir eso una y otra vez. En el fondo, son un autocompletado muy elaborado, como el del teclado del celular. (Mollick, Co-Intelligence, cap. 1)"
+     "t": "Los asistentes de texto funcionan con **modelos de lenguaje grandes**. Lo que hacen es predecir la siguiente pieza de texto, llamada **token** (una palabra o parte de una palabra), y repetir eso una y otra vez. En el fondo, son un autocompletado muy elaborado, como el del teclado del celular. (Mollick, 2024, cap. 1)"
     },
     {
-     "t": "Si escribís \"Pienso, luego…\", casi siempre va a completar \"existo\", porque es lo más probable. Si la frase es rara, hay muchas continuaciones posibles, y la mayoría de los modelos agrega un poco de azar: por eso la misma pregunta puede dar respuestas distintas. (Mollick, Co-Intelligence, cap. 1)"
+     "t": "Si escribís \"Pienso, luego…\", casi siempre va a completar \"existo\", porque es lo más probable. Si la frase es rara, hay muchas continuaciones posibles, y la mayoría de los modelos agrega un poco de azar: por eso la misma pregunta puede dar respuestas distintas. (Mollick, 2024, cap. 1)"
     },
     {
-     "t": "Para aprender, el modelo lee enormes cantidades de texto (sitios web, libros, artículos) y ajusta miles de millones de valores internos llamados **pesos**. El primer ChatGPT tenía 175.000 millones. Nadie los programó a mano: el modelo los aprende solo. (Mollick, Co-Intelligence, cap. 1)"
+     "t": "Para aprender, el modelo lee enormes cantidades de texto (sitios web, libros, artículos) y ajusta miles de millones de valores internos llamados **pesos**. El primer ChatGPT tenía 175.000 millones. Nadie los programó a mano: el modelo los aprende solo. (Mollick, 2024, cap. 1)"
     },
     {
-     "t": "Después viene un ajuste con personas: evaluadores califican respuestas y el modelo se entrena para dar más de las buenas y menos de las malas. Se llama aprendizaje por refuerzo con retroalimentación humana. (Mollick, Co-Intelligence, cap. 1)"
+     "t": "Después viene un ajuste con personas: evaluadores califican respuestas y el modelo se entrena para dar más de las buenas y menos de las malas. Se llama aprendizaje por refuerzo con retroalimentación humana. (Mollick, 2024, cap. 1)"
     },
     {
-     "t": "El modelo también aprende sesgos, errores y falsedades de los textos que leyó. (Mollick, Co-Intelligence, cap. 1)"
+     "t": "El modelo también aprende sesgos, errores y falsedades de los textos que leyó. (Mollick, 2024, cap. 1)"
     }
    ],
    "ejemplo": {
@@ -1359,7 +1411,7 @@ window.CONTENIDO = {
      "flags": [
       "S"
      ],
-     "expl": "predice el siguiente token, lo agrega y repite el proceso. Por eso Mollick lo compara con un autocompletado muy elaborado. Fuente: Mollick, Co-Intelligence, cap. 1.",
+     "expl": "predice el siguiente token, lo agrega y repite el proceso. Por eso Mollick lo compara con un autocompletado muy elaborado. Fuente: Mollick, 2024, cap. 1.",
      "tipo": "mc",
      "texto": "¿Qué hace, en esencia, un modelo de lenguaje cuando responde?",
      "opciones": [
@@ -1379,7 +1431,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "cuando hay muchas continuaciones posibles, el azar hace que cada respuesta sea algo diferente. Fuente: Mollick, Co-Intelligence, cap. 1.",
+     "expl": "cuando hay muchas continuaciones posibles, el azar hace que cada respuesta sea algo diferente. Fuente: Mollick, 2024, cap. 1.",
      "tipo": "mc",
      "texto": "¿Por qué la misma pregunta puede dar respuestas distintas?",
      "opciones": [
@@ -1399,14 +1451,14 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "los pesos los aprende el propio modelo durante el entrenamiento, leyendo grandes cantidades de texto. Fuente: Mollick, Co-Intelligence, cap. 1.",
+     "expl": "los pesos los aprende el propio modelo durante el entrenamiento, leyendo grandes cantidades de texto. Fuente: Mollick, 2024, cap. 1.",
      "tipo": "vf",
      "texto": "Verdadero o falso: los miles de millones de pesos de un modelo los programaron personas, uno por uno.",
      "ok": false
     },
     {
      "flags": [],
-     "expl": "aprende de todo lo que lee, incluidos sesgos, errores y falsedades. Fuente: Mollick, Co-Intelligence, cap. 1.",
+     "expl": "aprende de todo lo que lee, incluidos sesgos, errores y falsedades. Fuente: Mollick, 2024, cap. 1.",
      "tipo": "vf",
      "texto": "Verdadero o falso: un modelo puede aprender sesgos y errores de los textos con los que se entrenó.",
      "ok": true
@@ -1423,34 +1475,37 @@ window.CONTENIDO = {
     ]
    },
    "esquema": "tu mensaje → el modelo predice un token → lo agrega → predice el siguiente → … → respuesta.",
-   "mito": "\"Adentro tiene una base de datos con todas las respuestas.\" No guarda textos: guarda patrones sobre qué tokens suelen ir juntos. (Mollick, Co-Intelligence, cap. 5)",
+   "mito": "\"Adentro tiene una base de datos con todas las respuestas.\" No guarda textos: guarda patrones sobre qué tokens suelen ir juntos. (Mollick, 2024, cap. 5)",
    "cierre": {
     "texto": "completá: \"Un modelo de lenguaje predice el siguiente ______.\"",
     "resp": "token",
     "nota": ""
-   }
+   },
+   "fuentes": [
+    "MOL"
+   ]
   },
   "M2.1b": {
    "id": "M2.1b",
    "titulo": "Contexto, memoria y conexiones",
    "explicacion": [
     {
-     "t": "La **ventana de contexto** es todo el texto que el modelo puede tener en cuenta al responder: tus mensajes, sus respuestas y lo que adjuntaste. Es distinta de lo que aprendió en el entrenamiento: funciona como una memoria de trabajo. (Anthropic, ventana de contexto)"
+     "t": "La **ventana de contexto** es todo el texto que el modelo puede tener en cuenta al responder: tus mensajes, sus respuestas y lo que adjuntaste. Es distinta de lo que aprendió en el entrenamiento: funciona como una memoria de trabajo. (Anthropic, s. f.-a)"
     },
     {
-     "t": "En una conversación, cada mensaje y cada respuesta se van acumulando. Cuando la conversación es muy larga, algunas herramientas descartan lo más viejo. (Anthropic, ventana de contexto)"
+     "t": "En una conversación, cada mensaje y cada respuesta se van acumulando. Cuando la conversación es muy larga, algunas herramientas descartan lo más viejo. (Anthropic, s. f.-a)"
     },
     {
-     "t": "Más contexto no siempre es mejor: cuando el texto es muy largo, la precisión baja. Conviene darle lo relevante, no todo lo que tenés. (Anthropic, ventana de contexto)"
+     "t": "Más contexto no siempre es mejor: cuando el texto es muy largo, la precisión baja. Conviene darle lo relevante, no todo lo que tenés. (Anthropic, s. f.-a)"
     },
     {
-     "t": "Los asistentes se conectan cada vez más con el mundo: leen y escriben documentos, ven imágenes, escuchan, navegan la web y se integran al correo y al navegador. (Mollick, Co-Intelligence, cap. 3)"
+     "t": "Los asistentes se conectan cada vez más con el mundo: leen y escriben documentos, ven imágenes, escuchan, navegan la web y se integran al correo y al navegador. (Mollick, 2024, cap. 3)"
     },
     {
-     "t": "Lo que cargás no suele cambiar al modelo en el momento, pero podría usarse en entrenamientos futuros. Algunas empresas ofrecen modos privados; igual, vos decidís cuánto confiar en esas promesas. (Mollick, Co-Intelligence, cap. 3) Lo vemos a fondo en M2.4."
+     "t": "Lo que cargás no suele cambiar al modelo en el momento, pero podría usarse en entrenamientos futuros. Algunas empresas ofrecen modos privados; igual, vos decidís cuánto confiar en esas promesas. (Mollick, 2024, cap. 3) Lo vemos a fondo en M2.4."
     },
     {
-     "t": "Hay asistentes de uso general (por ejemplo ChatGPT, Claude o Gemini) y asistentes integrados en programas de oficina (por ejemplo Copilot en Microsoft 365). (Guía de IA generativa para empleados públicos; Guía de IA del gobierno británico)"
+     "t": "Hay asistentes de uso general (por ejemplo ChatGPT, Claude o Gemini) y asistentes integrados en programas de oficina (por ejemplo Copilot en Microsoft 365). (Asociación Española… Contratación Pública, 2024; Government Digital Service, 2025)"
     }
    ],
    "ejemplo": {
@@ -1462,7 +1517,7 @@ window.CONTENIDO = {
      "flags": [
       "S"
      ],
-     "expl": "es una memoria de trabajo, distinta de lo aprendido en el entrenamiento. Fuente: Anthropic, ventana de contexto.",
+     "expl": "es una memoria de trabajo, distinta de lo aprendido en el entrenamiento. Fuente: Anthropic, s. f.-a.",
      "tipo": "mc",
      "texto": "¿Qué es la ventana de contexto de un asistente?",
      "opciones": [
@@ -1482,14 +1537,14 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "con textos muy largos la precisión baja. Importa elegir bien qué le das. Fuente: Anthropic, ventana de contexto.",
+     "expl": "con textos muy largos la precisión baja. Importa elegir bien qué le das. Fuente: Anthropic, s. f.-a.",
      "tipo": "vf",
      "texto": "Verdadero o falso: cuanto más texto le des, siempre mejor responde.",
      "ok": false
     },
     {
      "flags": [],
-     "expl": "no suele cambiar al modelo en el momento, pero puede usarse en entrenamientos futuros. Hay que revisar las condiciones de cada herramienta. Fuente: Mollick, Co-Intelligence, cap. 3.",
+     "expl": "no suele cambiar al modelo en el momento, pero puede usarse en entrenamientos futuros. Hay que revisar las condiciones de cada herramienta. Fuente: Mollick, 2024, cap. 3.",
      "tipo": "mc",
      "texto": "¿Qué puede pasar con la información que cargás en un asistente?",
      "opciones": [
@@ -1509,7 +1564,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "los asistentes integrados viven dentro de las herramientas que ya usás y tienen sus propios riesgos y reglas. Fuente: Guía de IA del gobierno británico.",
+     "expl": "los asistentes integrados viven dentro de las herramientas que ya usás y tienen sus propios riesgos y reglas. Fuente: Government Digital Service, 2025.",
      "tipo": "mc",
      "texto": "¿Cuál de estos es un asistente integrado en programas de oficina?",
      "opciones": [
@@ -1542,32 +1597,38 @@ window.CONTENIDO = {
     "texto": "completá: \"La ventana de contexto funciona como la memoria de ______ del modelo.\"",
     "resp": "trabajo",
     "nota": ""
-   }
+   },
+   "fuentes": [
+    "ANTH-CTX",
+    "MOL",
+    "GUIA-CP",
+    "UKPB"
+   ]
   },
   "M2.2a": {
    "id": "M2.2a",
    "titulo": "Las partes de una buena instrucción",
    "explicacion": [
     {
-     "t": "Sin contexto, la respuesta suena genérica, porque el modelo sigue los patrones más comunes de lo que leyó. Para romper el patrón, dale **contexto y restricciones**. (Mollick, Co-Intelligence, cap. 3)"
+     "t": "Sin contexto, la respuesta suena genérica, porque el modelo sigue los patrones más comunes de lo que leyó. Para romper el patrón, dale **contexto y restricciones**. (Mollick, 2024, cap. 3)"
     },
     {
-     "t": "Decirle **qué papel cumplir** le da una perspectiva: \"actuá como docente de adultos\" da otro resultado que \"actuá como payaso de circo\". No es magia, pero orienta el tono y el enfoque. (Mollick, Co-Intelligence, cap. 3; Anthropic, guía de instrucciones)"
+     "t": "Decirle **qué papel cumplir** le da una perspectiva: \"actuá como docente de adultos\" da otro resultado que \"actuá como payaso de circo\". No es magia, pero orienta el tono y el enfoque. (Mollick, 2024, cap. 3; Anthropic, s. f.-b)"
     },
     {
-     "t": "Sé **claro y explícito**. Una prueba útil: mostrale tu instrucción a un colega que no sabe nada de la tarea. Si él no podría seguirla, el asistente tampoco. (Anthropic, guía de instrucciones)"
+     "t": "Sé **claro y explícito**. Una prueba útil: mostrale tu instrucción a un colega que no sabe nada de la tarea. Si él no podría seguirla, el asistente tampoco. (Anthropic, s. f.-b)"
     },
     {
-     "t": "Contale **para qué** lo necesitás: explicar el motivo ayuda a que entienda el objetivo. (Anthropic, guía de instrucciones)"
+     "t": "Contale **para qué** lo necesitás: explicar el motivo ayuda a que entienda el objetivo. (Anthropic, s. f.-b)"
     },
     {
-     "t": "Dale **ejemplos** de lo que querés. La guía de Anthropic recomienda de 3 a 5, relevantes y variados. (Anthropic, guía de instrucciones)"
+     "t": "Dale **ejemplos** de lo que querés. La guía de Anthropic recomienda de 3 a 5, relevantes y variados. (Anthropic, s. f.-b)"
     },
     {
-     "t": "Decí qué hacer, en lugar de qué no hacer. Y si el orden importa, poné los pasos numerados. (Anthropic, guía de instrucciones)"
+     "t": "Decí qué hacer, en lugar de qué no hacer. Y si el orden importa, poné los pasos numerados. (Anthropic, s. f.-b)"
     },
     {
-     "t": "Una guía para empleados públicos propone esta estructura: contexto general, objetivo específico, elementos necesarios y formato requerido. (Guía de IA generativa para empleados públicos)"
+     "t": "Una guía para empleados públicos propone esta estructura: contexto general, objetivo específico, elementos necesarios y formato requerido. (Asociación Española… Contratación Pública, 2024)"
     }
    ],
    "ejemplo": {
@@ -1579,7 +1640,7 @@ window.CONTENIDO = {
      "flags": [
       "S"
      ],
-     "expl": "sin contexto ni restricciones, el modelo va a lo más típico. Romper ese patrón da respuestas más útiles. Fuente: Mollick, Co-Intelligence, cap. 3.",
+     "expl": "sin contexto ni restricciones, el modelo va a lo más típico. Romper ese patrón da respuestas más útiles. Fuente: Mollick, 2024, cap. 3.",
      "tipo": "mc",
      "texto": "¿Por qué una instrucción sin contexto suele dar una respuesta genérica?",
      "opciones": [
@@ -1599,7 +1660,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "si una persona sin contexto no la entiende, el asistente tampoco. Fuente: Anthropic, guía de instrucciones.",
+     "expl": "si una persona sin contexto no la entiende, el asistente tampoco. Fuente: Anthropic, s. f.-b.",
      "tipo": "mc",
      "texto": "¿Qué prueba propone la guía de Anthropic para saber si una instrucción es clara?",
      "opciones": [
@@ -1619,7 +1680,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "cada parte orienta algo distinto: quién habla, cómo se entrega, qué límites tiene y para qué sirve. Fuentes: Anthropic, guía de instrucciones; Guía de IA generativa para empleados públicos.",
+     "expl": "cada parte orienta algo distinto: quién habla, cómo se entrega, qué límites tiene y para qué sirve. Fuentes: Anthropic, s. f.-b; Asociación Española… Contratación Pública, 2024.",
      "tipo": "unir",
      "texto": "Uní cada parte de la instrucción con un ejemplo.",
      "pares": [
@@ -1643,7 +1704,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "funciona mejor indicar lo que querés que lo que no querés. Fuente: Anthropic, guía de instrucciones.",
+     "expl": "funciona mejor indicar lo que querés que lo que no querés. Fuente: Anthropic, s. f.-b.",
      "tipo": "mc",
      "texto": "¿Cuál de estas instrucciones sigue mejor la recomendación de decir qué hacer?",
      "opciones": [
@@ -1674,33 +1735,38 @@ window.CONTENIDO = {
     "texto": "completá: \"Para que la respuesta no sea genérica, dale contexto y ______.\"",
     "resp": "restricciones",
     "nota": ""
-   }
+   },
+   "fuentes": [
+    "MOL",
+    "ANTH",
+    "GUIA-CP"
+   ]
   },
   "M2.2b": {
    "id": "M2.2b",
    "titulo": "Iterar y trabajar con documentos",
    "explicacion": [
     {
-     "t": "Trabajá con el asistente como con un **coeditor**: con idas y vueltas. Mollick cuenta que sus estudiantes, al principio, daban instrucciones vagas y obtenían ensayos mediocres; cuando empezaron a refinar y redirigir, la calidad mejoró mucho. (Mollick, Co-Intelligence, cap. 3)"
+     "t": "Trabajá con el asistente como con un **coeditor**: con idas y vueltas. Mollick cuenta que sus estudiantes, al principio, daban instrucciones vagas y obtenían ensayos mediocres; cuando empezaron a refinar y redirigir, la calidad mejoró mucho. (Mollick, 2024, cap. 3)"
     },
     {
-     "t": "**Pedí por partes:** primero la estructura general, después cada apartado, al final adaptá el contenido técnico. (Guía de IA generativa para empleados públicos)"
+     "t": "**Pedí por partes:** primero la estructura general, después cada apartado, al final adaptá el contenido técnico. (Asociación Española… Contratación Pública, 2024)"
     },
     {
-     "t": "Si estás trabado, **pedí opciones**: por ejemplo, diez versiones de un párrafo en estilos distintos. Aunque no uses ninguna tal cual, te muestran caminos. (Mollick, Co-Intelligence, cap. 6)"
+     "t": "Si estás trabado, **pedí opciones**: por ejemplo, diez versiones de un párrafo en estilos distintos. Aunque no uses ninguna tal cual, te muestran caminos. (Mollick, 2024, cap. 6)"
     },
     {
-     "t": "Usalo como **revisor**: pedile que lea tu texto como lo leería una persona común y te diga qué no se entiende. Mollick creó un \"lector promedio\" que le marcaba dónde faltaban definiciones y transiciones. (Mollick, Co-Intelligence, cap. 6)"
+     "t": "Usalo como **revisor**: pedile que lea tu texto como lo leería una persona común y te diga qué no se entiende. Mollick creó un \"lector promedio\" que le marcaba dónde faltaban definiciones y transiciones. (Mollick, 2024, cap. 6)"
     },
     {
-     "t": "Podés **adjuntar un documento** para resumirlo o compararlo. Después, revisá el resultado contra el original: Mollick hizo resumir con IA un artículo de un colega, lo corrigió y se lo mandó al autor para que lo validara. (Mollick, Co-Intelligence, cap. 6) Y recordá qué no se carga (M2.4)."
+     "t": "Podés **adjuntar un documento** para resumirlo o compararlo. Después, revisá el resultado contra el original: Mollick hizo resumir con IA un artículo de un colega, lo corrigió y se lo mandó al autor para que lo validara. (Mollick, 2024, cap. 6) Y recordá qué no se carga (M2.4)."
     },
     {
      "t": "Cuando una instrucción te funcione, **guardala** para reutilizarla y compartila con tu equipo."
     }
    ],
    "ejemplo": {
-    "F": "pedís la estructura de un informe técnico sobre el estado de los espacios públicos; después, el apartado de diagnóstico; después, ajustás los términos técnicos y verificás la normativa citada. (Guía de IA generativa para empleados públicos, adaptado)",
+    "F": "pedís la estructura de un informe técnico sobre el estado de los espacios públicos; después, el apartado de diagnóstico; después, ajustás los términos técnicos y verificás la normativa citada. (Asociación Española… Contratación Pública, 2024, adaptado)",
     "C": "escribiste una carta de reclamo a tu proveedor de internet. Le pedís al asistente que la lea como un empleado de atención al cliente y te diga qué parte no queda clara."
    },
    "preguntas": [
@@ -1708,7 +1774,7 @@ window.CONTENIDO = {
      "flags": [
       "S"
      ],
-     "expl": "tratar al asistente como coeditor, con idas y vueltas, mejoró mucho la calidad. Fuente: Mollick, Co-Intelligence, cap. 3.",
+     "expl": "tratar al asistente como coeditor, con idas y vueltas, mejoró mucho la calidad. Fuente: Mollick, 2024, cap. 3.",
      "tipo": "mc",
      "texto": "¿Qué hicieron los estudiantes de Mollick para mejorar mucho sus resultados?",
      "opciones": [
@@ -1728,7 +1794,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "es la \"consulta escalonada\" que propone la guía para empleados públicos. Fuente: Guía de IA generativa para empleados públicos.",
+     "expl": "es la \"consulta escalonada\" que propone la guía para empleados públicos. Fuente: Asociación Española… Contratación Pública, 2024.",
      "tipo": "orden",
      "texto": "Ordená la consulta por partes.",
      "items": [
@@ -1739,14 +1805,14 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "el resumen puede omitir o deformar ideas. Mollick revisó y corrigió el resumen y lo validó con el autor. Fuente: Mollick, Co-Intelligence, cap. 6.",
+     "expl": "el resumen puede omitir o deformar ideas. Mollick revisó y corrigió el resumen y lo validó con el autor. Fuente: Mollick, 2024, cap. 6.",
      "tipo": "vf",
      "texto": "Verdadero o falso: después de pedirle a un asistente que resuma un documento, conviene revisar el resumen contra el original.",
      "ok": true
     },
     {
      "flags": [],
-     "expl": "un revisor simulado te da una primera devolución rápida antes de pasárselo a una persona. Fuente: Mollick, Co-Intelligence, cap. 6.",
+     "expl": "un revisor simulado te da una primera devolución rápida antes de pasárselo a una persona. Fuente: Mollick, 2024, cap. 6.",
      "tipo": "mc",
      "texto": "¿Para qué sirve pedirle al asistente que lea tu texto \"como una persona común\"?",
      "opciones": [
@@ -1780,17 +1846,21 @@ window.CONTENIDO = {
     "texto": "completá: \"Trabajá con el asistente como con un ______, con idas y vueltas.\"",
     "resp": "coeditor",
     "nota": ""
-   }
+   },
+   "fuentes": [
+    "MOL",
+    "GUIA-CP"
+   ]
   },
   "M2.3a": {
    "id": "M2.3a",
    "titulo": "Por qué inventa",
    "explicacion": [
     {
-     "t": "Cuando un asistente da un dato falso con tono convincente se dice que **alucina**. No miente a propósito: produce lo que suena probable. (Narayanan y Kapoor, AI Snake Oil, cap. 1; Prince, Understanding Deep Learning, 1.2.1)"
+     "t": "Cuando un asistente da un dato falso con tono convincente se dice que **alucina**. No miente a propósito: produce lo que suena probable. (Narayanan y Kapoor, 2024, cap. 1; Prince, 2023, 1.2.1)"
     },
     {
-     "t": "Una investigación de 2025 explica una causa de fondo: el entrenamiento y la forma de evaluar a estos modelos premian adivinar en lugar de reconocer que no se sabe. (Kalai y otros (2025))"
+     "t": "Una investigación de 2025 explica una causa de fondo: el entrenamiento y la forma de evaluar a estos modelos premian adivinar en lugar de reconocer que no se sabe. (Kalai et al., 2025)"
     },
     {
      "t": "Pasa algo parecido a un examen en el que adivinar suma puntos y dejar en blanco no: a la larga conviene arriesgar. Por eso un asistente rara vez dice \"no sé\"."
@@ -1799,13 +1869,13 @@ window.CONTENIDO = {
      "t": "Los errores aparecen sobre todo en datos precisos: números de ley, fechas, cifras, citas textuales, nombres y referencias bibliográficas."
     },
     {
-     "t": "Una guía para empleados públicos lo dice en dos líneas: la IA generativa \"no garantiza la precisión al 100 %\" y, si cita normativa incorrecta, el resultado no se usa. (Guía de IA generativa para empleados públicos)"
+     "t": "Una guía para empleados públicos lo dice en dos líneas: la IA generativa \"no garantiza la precisión al 100 %\" y, si cita normativa incorrecta, el resultado no se usa. (Asociación Española… Contratación Pública, 2024)"
     },
     {
-     "t": "Un caso real: en 2023, un abogado de Estados Unidos presentó ante un tribunal un escrito con seis casos judiciales que había buscado con ChatGPT. Ninguno existía. El juez lo multó junto con su colega. (Mollick, Co-Intelligence, cap. 5)"
+     "t": "Un caso real: en 2023, un abogado de Estados Unidos presentó ante un tribunal un escrito con seis casos judiciales que había buscado con ChatGPT. Ninguno existía. El juez lo multó junto con su colega. (Mollick, 2024, cap. 5)"
     },
     {
-     "t": "Tampoco sirve preguntarle por qué se equivocó: no conoce sus propios procesos y va a generar una explicación que suene bien. (Mollick, Co-Intelligence, cap. 5)"
+     "t": "Tampoco sirve preguntarle por qué se equivocó: no conoce sus propios procesos y va a generar una explicación que suene bien. (Mollick, 2024, cap. 5)"
     }
    ],
    "ejemplo": {
@@ -1817,7 +1887,7 @@ window.CONTENIDO = {
      "flags": [
       "S"
      ],
-     "expl": "los autores muestran que la forma de evaluar a los modelos favorece arriesgar una respuesta antes que decir \"no sé\". Fuente: Kalai y otros (2025).",
+     "expl": "los autores muestran que la forma de evaluar a los modelos favorece arriesgar una respuesta antes que decir \"no sé\". Fuente: Kalai et al., 2025.",
      "tipo": "mc",
      "texto": "Según la investigación de 2025, ¿por qué alucinan los modelos de lenguaje?",
      "opciones": [
@@ -1837,7 +1907,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "los datos precisos son donde un error pasa más desapercibido y hace más daño. Las ideas o el tono se revisan leyendo; los datos, contrastando con la fuente. Fuente: Guía de IA generativa para empleados públicos.",
+     "expl": "los datos precisos son donde un error pasa más desapercibido y hace más daño. Las ideas o el tono se revisan leyendo; los datos, contrastando con la fuente. Fuente: Asociación Española… Contratación Pública, 2024.",
      "tipo": "mc",
      "texto": "¿En qué tipo de contenido es más importante verificar lo que dice un asistente?",
      "opciones": [
@@ -1857,7 +1927,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "el asistente no tiene intención. Genera el texto que suena más probable, que no siempre es el verdadero. Fuentes: Narayanan y Kapoor, AI Snake Oil, cap. 1; Prince, Understanding Deep Learning, 1.2.1.",
+     "expl": "el asistente no tiene intención. Genera el texto que suena más probable, que no siempre es el verdadero. Fuentes: Narayanan y Kapoor, 2024, cap. 1; Prince, 2023, 1.2.1.",
      "tipo": "vf",
      "texto": "Verdadero o falso: una alucinación es una mentira intencional del asistente.",
      "ok": false
@@ -1866,7 +1936,7 @@ window.CONTENIDO = {
      "flags": [
       "F"
      ],
-     "expl": "ante normativa citada incorrectamente, la guía para empleados públicos indica no usar el resultado y verificar más. Fuente: Guía de IA generativa para empleados públicos.",
+     "expl": "ante normativa citada incorrectamente, la guía para empleados públicos indica no usar el resultado y verificar más. Fuente: Asociación Española… Contratación Pública, 2024.",
      "tipo": "mc",
      "texto": "Un asistente te cita una norma para fundamentar una resolución y, al buscarla, ves que dice otra cosa. ¿Qué hacés?",
      "opciones": [
@@ -1900,23 +1970,30 @@ window.CONTENIDO = {
     "texto": "completá: \"Los modelos alucinan porque se los premia por ______ en lugar de reconocer que no saben.\"",
     "resp": "adivinar",
     "nota": ""
-   }
+   },
+   "fuentes": [
+    "ASO",
+    "PRI",
+    "KAL",
+    "GUIA-CP",
+    "MOL"
+   ]
   },
   "M2.3b": {
    "id": "M2.3b",
    "titulo": "Verificar: pedir fuentes y leer en paralelo",
    "explicacion": [
     {
-     "t": "Pedile fuentes al asistente, pero no te quedes con eso: las fuentes también pueden estar inventadas. Lo que vale es abrir la fuente y comprobar que dice lo mismo. (Guía de IA generativa para empleados públicos)"
+     "t": "Pedile fuentes al asistente, pero no te quedes con eso: las fuentes también pueden estar inventadas. Lo que vale es abrir la fuente y comprobar que dice lo mismo. (Asociación Española… Contratación Pública, 2024)"
     },
     {
-     "t": "Un estudio de Stanford comparó a 10 historiadores con doctorado, 10 verificadores profesionales y 25 estudiantes evaluando sitios web reales. (Wineburg y McGrew (Stanford))"
+     "t": "Un estudio de Stanford comparó a 10 historiadores con doctorado, 10 verificadores profesionales y 25 estudiantes evaluando sitios web reales. (Wineburg y McGrew, 2017)"
     },
     {
-     "t": "Historiadores y estudiantes se dejaron engañar por logos y nombres de dominio que parecían oficiales. Leían **en vertical**: se quedaban dentro del sitio para juzgarlo. (Wineburg y McGrew (Stanford))"
+     "t": "Historiadores y estudiantes se dejaron engañar por logos y nombres de dominio que parecían oficiales. Leían **en vertical**: se quedaban dentro del sitio para juzgarlo. (Wineburg y McGrew, 2017)"
     },
     {
-     "t": "Los verificadores leían **en lateral**: miraban el sitio un momento, abrían otras pestañas para averiguar quién estaba detrás y llegaban a conclusiones mejor fundadas en una fracción del tiempo. (Wineburg y McGrew (Stanford))"
+     "t": "Los verificadores leían **en lateral**: miraban el sitio un momento, abrían otras pestañas para averiguar quién estaba detrás y llegaban a conclusiones mejor fundadas en una fracción del tiempo. (Wineburg y McGrew, 2017)"
     },
     {
      "t": "Aplicado a la IA: si el asistente te da un dato, no le preguntes al mismo asistente si está seguro. Salí a buscarlo en la fuente oficial: IMPO para normas, el sitio del organismo para trámites, la publicación original para cifras."
@@ -1931,7 +2008,7 @@ window.CONTENIDO = {
      "flags": [
       "S"
      ],
-     "expl": "leían en lateral y llegaban a conclusiones mejor fundadas en una fracción del tiempo. Fuente: Wineburg y McGrew (Stanford).",
+     "expl": "leían en lateral y llegaban a conclusiones mejor fundadas en una fracción del tiempo. Fuente: Wineburg y McGrew, 2017.",
      "tipo": "mc",
      "texto": "En el estudio de Stanford, ¿qué hacían distinto los verificadores profesionales?",
      "opciones": [
@@ -1951,7 +2028,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "son rasgos fáciles de imitar, y por eso no sirven para juzgar la confiabilidad de un sitio. Fuente: Wineburg y McGrew (Stanford).",
+     "expl": "son rasgos fáciles de imitar, y por eso no sirven para juzgar la confiabilidad de un sitio. Fuente: Wineburg y McGrew, 2017.",
      "tipo": "mc",
      "texto": "¿Qué engañó con más frecuencia a historiadores y estudiantes?",
      "opciones": [
@@ -1971,14 +2048,14 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "hay que abrir la fuente y comprobar que dice lo mismo. A veces el enlace no existe o dice otra cosa. Fuente: Guía de IA generativa para empleados públicos.",
+     "expl": "hay que abrir la fuente y comprobar que dice lo mismo. A veces el enlace no existe o dice otra cosa. Fuente: Asociación Española… Contratación Pública, 2024.",
      "tipo": "vf",
      "texto": "Verdadero o falso: si un asistente de IA te da el enlace de una fuente, el dato ya está verificado.",
      "ok": false
     },
     {
      "flags": [],
-     "expl": "la verificación se hace afuera del asistente, en la fuente original. Fuentes: Wineburg y McGrew (Stanford); Guía de IA generativa para empleados públicos.",
+     "expl": "la verificación se hace afuera del asistente, en la fuente original. Fuentes: Wineburg y McGrew, 2017; Asociación Española… Contratación Pública, 2024.",
      "tipo": "orden",
      "texto": "Ordená los pasos para verificar un dato de IA.",
      "items": [
@@ -2005,26 +2082,30 @@ window.CONTENIDO = {
     "texto": "¿cómo se llama la técnica de salir del sitio y abrir otras pestañas para contrastar?",
     "resp": "lectura lateral",
     "nota": ""
-   }
+   },
+   "fuentes": [
+    "GUIA-CP",
+    "WIN"
+   ]
   },
   "M2.3c": {
    "id": "M2.3c",
    "titulo": "Confiar de más: quien firma responde",
    "explicacion": [
     {
-     "t": "Cuando una herramienta funciona bien muchas veces, tendemos a dejar de revisarla. Ese exceso de confianza lleva a usar la IA como reemplazo del criterio experto, en lugar de usarla para potenciarlo. (Narayanan y Kapoor, AI Snake Oil, cap. 1)"
+     "t": "Cuando una herramienta funciona bien muchas veces, tendemos a dejar de revisarla. Ese exceso de confianza lleva a usar la IA como reemplazo del criterio experto, en lugar de usarla para potenciarlo. (Narayanan y Kapoor, 2024, cap. 1)"
     },
     {
-     "t": "La guía del gobierno británico es clara: la responsabilidad por cualquier resultado o decisión apoyada en IA es siempre de la organización pública, y cada persona que usa la herramienta se hace cargo de lo que produce. (Guía de IA del gobierno británico)"
+     "t": "La guía del gobierno británico es clara: la responsabilidad por cualquier resultado o decisión apoyada en IA es siempre de la organización pública, y cada persona que usa la herramienta se hace cargo de lo que produce. (Government Digital Service, 2025)"
     },
     {
-     "t": "Un estudio con 181 reclutadores encontró que quienes usaban una IA de alta calidad trabajaban con menos cuidado y seguían sus recomendaciones a ciegas, y decidían peor que quienes usaban una IA más floja. El autor lo llamó \"dormirse al volante\". (Mollick, Co-Intelligence, cap. 6)"
+     "t": "Un estudio con 181 reclutadores encontró que quienes usaban una IA de alta calidad trabajaban con menos cuidado y seguían sus recomendaciones a ciegas, y decidían peor que quienes usaban una IA más floja. El autor lo llamó \"dormirse al volante\". (Mollick, 2024, cap. 6)"
     },
     {
-     "t": "Las decisiones de alto riesgo influidas por IA tienen que validarlas personas. (Guía de IA del gobierno británico) La IA generativa no toma decisiones administrativas ni sustituye el criterio de quien trabaja en el Estado. (Guía de IA generativa para empleados públicos)"
+     "t": "Las decisiones de alto riesgo influidas por IA tienen que validarlas personas. (Government Digital Service, 2025) La IA generativa no toma decisiones administrativas ni sustituye el criterio de quien trabaja en el Estado. (Asociación Española… Contratación Pública, 2024)"
     },
     {
-     "t": "Antes de usarla, preguntate: ¿hace falta la IA para esta tarea? ¿Qué pasa si se equivoca? (Guía de IA generativa para empleados públicos)"
+     "t": "Antes de usarla, preguntate: ¿hace falta la IA para esta tarea? ¿Qué pasa si se equivoca? (Asociación Española… Contratación Pública, 2024)"
     },
     {
      "t": "Una regla simple: **quien firma responde**. La IA puede proponer; vos revisás, corregís y decidís."
@@ -2039,7 +2120,7 @@ window.CONTENIDO = {
      "flags": [
       "S"
      ],
-     "expl": "la responsabilidad por cualquier resultado o decisión apoyada en IA es siempre de la organización pública, y quien usa la herramienta se hace cargo de lo que produce. Fuente: Guía de IA del gobierno británico.",
+     "expl": "la responsabilidad por cualquier resultado o decisión apoyada en IA es siempre de la organización pública, y quien usa la herramienta se hace cargo de lo que produce. Fuente: Government Digital Service, 2025.",
      "tipo": "mc",
      "texto": "Según la guía del gobierno británico, ¿de quién es la responsabilidad por un resultado producido con IA en el Estado?",
      "opciones": [
@@ -2059,7 +2140,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "el principio de control humano significativo pide que las decisiones de alto riesgo las validen personas. Fuente: Guía de IA del gobierno británico.",
+     "expl": "el principio de control humano significativo pide que las decisiones de alto riesgo las validen personas. Fuente: Government Digital Service, 2025.",
      "tipo": "mc",
      "texto": "¿Qué tipo de decisiones influidas por IA tienen que validar personas?",
      "opciones": [
@@ -2079,14 +2160,14 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "la IA generativa no puede tomar decisiones administrativas ni sustituye el criterio de quien trabaja en el Estado. Fuente: Guía de IA generativa para empleados públicos.",
+     "expl": "la IA generativa no puede tomar decisiones administrativas ni sustituye el criterio de quien trabaja en el Estado. Fuente: Asociación Española… Contratación Pública, 2024.",
      "tipo": "vf",
      "texto": "Verdadero o falso: un asistente de IA puede tomar una decisión administrativa si está bien configurado.",
      "ok": false
     },
     {
      "flags": [],
-     "expl": "la evaluación previa mira la necesidad y el riesgo de la tarea. Fuente: Guía de IA generativa para empleados públicos.",
+     "expl": "la evaluación previa mira la necesidad y el riesgo de la tarea. Fuente: Asociación Española… Contratación Pública, 2024.",
      "tipo": "mc",
      "texto": "¿Qué dos preguntas conviene hacerse antes de usar IA para una tarea?",
      "opciones": [
@@ -2120,33 +2201,39 @@ window.CONTENIDO = {
     "texto": "completá la regla: \"Quien ______ responde.\"",
     "resp": "firma",
     "nota": ""
-   }
+   },
+   "fuentes": [
+    "ASO",
+    "UKPB",
+    "MOL",
+    "GUIA-CP"
+   ]
   },
   "M2.4a": {
    "id": "M2.4a",
    "titulo": "Datos que no van",
    "explicacion": [
     {
-     "t": "En Uruguay, la Ley 18.331 llama **dato personal** a cualquier información referida a personas físicas o jurídicas determinadas o determinables. (Ley 18.331, art. 4)"
+     "t": "En Uruguay, la Ley 18.331 llama **dato personal** a cualquier información referida a personas físicas o jurídicas determinadas o determinables. (Ley N.º 18.331, 2008, art. 4)"
     },
     {
-     "t": "Algunos son **datos sensibles**: los que revelan origen racial o étnico, preferencias políticas, convicciones religiosas o morales, afiliación sindical, salud o vida sexual. Solo se tratan con consentimiento expreso y escrito, salvo excepciones que fija la ley. (Ley 18.331, arts. 4 y 18)"
+     "t": "Algunos son **datos sensibles**: los que revelan origen racial o étnico, preferencias políticas, convicciones religiosas o morales, afiliación sindical, salud o vida sexual. Solo se tratan con consentimiento expreso y escrito, salvo excepciones que fija la ley. (Ley N.º 18.331, 2008, arts. 4 y 18)"
     },
     {
-     "t": "Quien accede a datos por su trabajo debe guardar **estricto secreto profesional** sobre ellos, incluso después de dejar ese trabajo. (Ley 18.331, art. 11) Pegarlos en una herramienta externa puede romper ese deber."
+     "t": "Quien accede a datos por su trabajo debe guardar **estricto secreto profesional** sobre ellos, incluso después de dejar ese trabajo. (Ley N.º 18.331, 2008, art. 11) Pegarlos en una herramienta externa puede romper ese deber."
     },
     {
-     "t": "La ley también prohíbe transferir datos personales a países u organismos sin un nivel de protección adecuado, salvo excepciones. (Ley 18.331, art. 23) Por eso, antes de cargar datos personales en una herramienta, hay que saber quién los procesa y dónde."
+     "t": "La ley también prohíbe transferir datos personales a países u organismos sin un nivel de protección adecuado, salvo excepciones. (Ley N.º 18.331, 2008, art. 23) Por eso, antes de cargar datos personales en una herramienta, hay que saber quién los procesa y dónde."
     },
     {
-     "t": "Si necesitás ayuda con un caso concreto, **anonimizá** la consulta: identificá los datos sensibles, cambialos por términos genéricos, revisá el contexto y confirmá que no se pueda rastrear a la persona. (Guía de IA generativa para empleados públicos)"
+     "t": "Si necesitás ayuda con un caso concreto, **anonimizá** la consulta: identificá los datos sensibles, cambialos por términos genéricos, revisá el contexto y confirmá que no se pueda rastrear a la persona. (Asociación Española… Contratación Pública, 2024)"
     },
     {
-     "t": "A veces alcanza con preguntar por la estructura en lugar del caso. En vez de \"respondé el recurso de tal persona contra su multa\", pedí \"¿cuál es la estructura recomendada para responder un recurso contra una sanción de tránsito?\". (Guía de IA generativa para empleados públicos)"
+     "t": "A veces alcanza con preguntar por la estructura en lugar del caso. En vez de \"respondé el recurso de tal persona contra su multa\", pedí \"¿cuál es la estructura recomendada para responder un recurso contra una sanción de tránsito?\". (Asociación Española… Contratación Pública, 2024)"
     }
    ],
    "ejemplo": {
-    "F": "querés ayuda para responder la queja de una vecina por ruidos. En lugar de pegar su correo con nombre y dirección, preguntás: \"¿cuál es el procedimiento general para gestionar quejas vecinales por ruidos de un comercio?\". (Guía de IA generativa para empleados públicos, adaptado)",
+    "F": "querés ayuda para responder la queja de una vecina por ruidos. En lugar de pegar su correo con nombre y dirección, preguntás: \"¿cuál es el procedimiento general para gestionar quejas vecinales por ruidos de un comercio?\". (Asociación Española… Contratación Pública, 2024, adaptado)",
     "C": "querés entender un informe médico de tu madre. Es un dato de salud de otra persona: no lo pegues completo. Preguntá por los términos que no entendés, sin datos que la identifiquen."
    },
    "preguntas": [
@@ -2154,7 +2241,7 @@ window.CONTENIDO = {
      "flags": [
       "S"
      ],
-     "expl": "la ley define como sensibles los datos que revelan, entre otros, la salud de una persona. Fuente: Ley 18.331, art. 4.",
+     "expl": "la ley define como sensibles los datos que revelan, entre otros, la salud de una persona. Fuente: Ley N.º 18.331, 2008, art. 4.",
      "tipo": "mc",
      "texto": "¿Cuál de estos es un dato sensible según la Ley 18.331?",
      "opciones": [
@@ -2174,7 +2261,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "el deber de secreto profesional subsiste aun después de finalizada la relación. Fuente: Ley 18.331, art. 11.",
+     "expl": "el deber de secreto profesional subsiste aun después de finalizada la relación. Fuente: Ley N.º 18.331, 2008, art. 11.",
      "tipo": "mc",
      "texto": "¿Qué dice la Ley 18.331 sobre quien accede a datos personales por su trabajo?",
      "opciones": [
@@ -2194,7 +2281,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "es el proceso que propone la guía para empleados públicos. Fuente: Guía de IA generativa para empleados públicos.",
+     "expl": "es el proceso que propone la guía para empleados públicos. Fuente: Asociación Española… Contratación Pública, 2024.",
      "tipo": "orden",
      "texto": "Ordená los pasos para anonimizar una consulta.",
      "items": [
@@ -2208,7 +2295,7 @@ window.CONTENIDO = {
      "flags": [
       "F"
      ],
-     "expl": "pedir la estructura general en lugar del caso evita exponer datos personales. Fuente: Guía de IA generativa para empleados públicos.",
+     "expl": "pedir la estructura general en lugar del caso evita exponer datos personales. Fuente: Asociación Española… Contratación Pública, 2024.",
      "tipo": "mc",
      "texto": "¿Cuál es la forma más segura de pedir ayuda para responder un recurso de una persona concreta?",
      "opciones": [
@@ -2237,39 +2324,43 @@ window.CONTENIDO = {
      "No me acuerdo"
     ]
    },
-   "esquema": "antes y después de anonimizar. \"Expediente 123/2024 de [nombre] sobre licencia de obra en [calle y número]\" → \"Expediente de licencia de obra en zona residencial del centro\". (Guía de IA generativa para empleados públicos, adaptado)",
+   "esquema": "antes y después de anonimizar. \"Expediente 123/2024 de [nombre] sobre licencia de obra en [calle y número]\" → \"Expediente de licencia de obra en zona residencial del centro\". (Asociación Española… Contratación Pública, 2024, adaptado)",
    "mito": "\"Si borro el nombre, ya está anonimizado.\" La dirección, el número de expediente o un detalle muy particular también pueden identificar a alguien.",
    "cierre": {
     "texto": "¿cómo se llama cambiar los datos que identifican a una persona por términos genéricos?",
     "resp": "anonimizar",
     "nota": ""
-   }
+   },
+   "fuentes": [
+    "LEY",
+    "GUIA-CP"
+   ]
   },
   "M2.4b": {
    "id": "M2.4b",
    "titulo": "Herramientas públicas e institucionales",
    "explicacion": [
     {
-     "t": "En una **herramienta pública** (la versión web de un asistente que cualquiera puede usar) no controlás qué pasa con lo que escribís: quedás sujeto a su licencia comercial y su política de privacidad. (Guía de IA del gobierno británico)"
+     "t": "En una **herramienta pública** (la versión web de un asistente que cualquiera puede usar) no controlás qué pasa con lo que escribís: quedás sujeto a su licencia comercial y su política de privacidad. (Government Digital Service, 2025)"
     },
     {
-     "t": "Por ejemplo, la guía británica señala que OpenAI usa lo que se escribe en el sitio de ChatGPT para mejorar sus modelos, aunque cada persona puede desactivarlo. (Guía de IA del gobierno británico) Las condiciones cambian según el producto y el plan: hay que leerlas."
+     "t": "Por ejemplo, la guía británica señala que OpenAI usa lo que se escribe en el sitio de ChatGPT para mejorar sus modelos, aunque cada persona puede desactivarlo. (Government Digital Service, 2025) Las condiciones cambian según el producto y el plan: hay que leerlas."
     },
     {
-     "t": "Por eso esa guía fija una regla para funcionarios británicos: en aplicaciones públicas de IA no se carga información oficial que no esté publicada o autorizada para publicarse. (Guía de IA del gobierno británico) Es una buena referencia mientras no haya una regla local."
+     "t": "Por eso esa guía fija una regla para funcionarios británicos: en aplicaciones públicas de IA no se carga información oficial que no esté publicada o autorizada para publicarse. (Government Digital Service, 2025) Es una buena referencia mientras no haya una regla local."
     },
     {
-     "t": "Las **herramientas integradas** en programas de oficina (por ejemplo, Copilot en Microsoft 365) tienen sus propios riesgos. Antes de usarlas conviene hablar con el equipo de seguridad o de informática. (Guía de IA del gobierno británico)"
+     "t": "Las **herramientas integradas** en programas de oficina (por ejemplo, Copilot en Microsoft 365) tienen sus propios riesgos. Antes de usarlas conviene hablar con el equipo de seguridad o de informática. (Government Digital Service, 2025)"
     },
     {
-     "t": "Ojo con los **asistentes que transcriben reuniones**: suben la grabación a un servicio externo y pueden filtrar información. Quien organiza una reunión puede pedir que no se usen. (Guía de IA del gobierno británico)"
+     "t": "Ojo con los **asistentes que transcriben reuniones**: suben la grabación a un servicio externo y pueden filtrar información. Quien organiza una reunión puede pedir que no se usen. (Government Digital Service, 2025)"
     },
     {
-     "t": "Usar herramientas no autorizadas por tu organización para tareas de trabajo se suele llamar \"IA en la sombra\". Mollick cuenta que, cuando algunas empresas prohibieron ChatGPT, muchas personas empezaron a usarlo desde su celular personal y a ocultarlo. (Mollick, Co-Intelligence, cap. 6) El camino es preguntar qué está permitido y, si no hay reglas, proponer que se definan."
+     "t": "Usar herramientas no autorizadas por tu organización para tareas de trabajo se suele llamar \"IA en la sombra\". Mollick cuenta que, cuando algunas empresas prohibieron ChatGPT, muchas personas empezaron a usarlo desde su celular personal y a ocultarlo. (Mollick, 2024, cap. 6) El camino es preguntar qué está permitido y, si no hay reglas, proponer que se definan."
     }
    ],
    "ejemplo": {
-    "F": "en una reunión virtual aparece un participante llamado \"Asistente de notas\". Nadie sabe quién lo invitó. Quien organiza lo saca y aclara que no se permiten herramientas externas de transcripción. (Guía de IA del gobierno británico)",
+    "F": "en una reunión virtual aparece un participante llamado \"Asistente de notas\". Nadie sabe quién lo invitó. Quien organiza lo saca y aclara que no se permiten herramientas externas de transcripción. (Government Digital Service, 2025)",
     "C": "antes de usar un asistente nuevo, revisás en su configuración si usa tus conversaciones para entrenar el modelo y lo desactivás si podés."
    },
    "preguntas": [
@@ -2277,7 +2368,7 @@ window.CONTENIDO = {
      "flags": [
       "S"
      ],
-     "expl": "como no se controla lo que pasa con los datos en esas herramientas, solo se carga lo que ya es público o está autorizado. Fuente: Guía de IA del gobierno británico.",
+     "expl": "como no se controla lo que pasa con los datos en esas herramientas, solo se carga lo que ya es público o está autorizado. Fuente: Government Digital Service, 2025.",
      "tipo": "mc",
      "texto": "¿Qué regla fija la guía británica para usar aplicaciones públicas de IA en el gobierno?",
      "opciones": [
@@ -2297,7 +2388,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "la guía británica los señala como un riesgo serio de fuga de datos. Fuente: Guía de IA del gobierno británico.",
+     "expl": "la guía británica los señala como un riesgo serio de fuga de datos. Fuente: Government Digital Service, 2025.",
      "tipo": "mc",
      "texto": "¿Por qué los asistentes de transcripción de reuniones son un riesgo?",
      "opciones": [
@@ -2317,7 +2408,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "cada herramienta integrada tiene su propia arquitectura y sus propios riesgos. Fuente: Guía de IA del gobierno británico.",
+     "expl": "cada herramienta integrada tiene su propia arquitectura y sus propios riesgos. Fuente: Government Digital Service, 2025.",
      "tipo": "vf",
      "texto": "Verdadero o falso: antes de usar una función de IA integrada en un programa de oficina, conviene consultar con el equipo de seguridad o de informática.",
      "ok": true
@@ -2326,7 +2417,7 @@ window.CONTENIDO = {
      "flags": [
       "F"
      ],
-     "expl": "sin reglas, conviene aplicar el criterio más prudente y promover una política clara. Fuentes: Guía de IA del gobierno británico; Guía de IA generativa para empleados públicos.",
+     "expl": "sin reglas, conviene aplicar el criterio más prudente y promover una política clara. Fuentes: Government Digital Service, 2025; Asociación Española… Contratación Pública, 2024.",
      "tipo": "mc",
      "texto": "En tu organización no hay reglas sobre IA. ¿Qué es lo más responsable?",
      "opciones": [
@@ -2360,29 +2451,34 @@ window.CONTENIDO = {
     "texto": "completá: \"En una herramienta pública, no controlás qué pasa con lo que ______.\"",
     "resp": "escribís",
     "nota": ""
-   }
+   },
+   "fuentes": [
+    "UKPB",
+    "MOL",
+    "GUIA-CP"
+   ]
   },
   "M2.5a": {
    "id": "M2.5a",
    "titulo": "La frontera irregular",
    "explicacion": [
     {
-     "t": "Mollick llama **frontera irregular** a la forma de lo que la IA hace bien. Imaginá una muralla invisible: lo que queda adentro, la IA lo hace bien; lo que queda afuera, no. Y tareas que parecen igual de difíciles caen de lados distintos. (Mollick, Co-Intelligence, cap. 3)"
+     "t": "Mollick llama **frontera irregular** a la forma de lo que la IA hace bien. Imaginá una muralla invisible: lo que queda adentro, la IA lo hace bien; lo que queda afuera, no. Y tareas que parecen igual de difíciles caen de lados distintos. (Mollick, 2024, cap. 3)"
     },
     {
-     "t": "Ejemplos: escribe muy bien un soneto, pero falla con un poema de exactamente 50 palabras, porque procesa tokens y no palabras. Generar ideas le resulta fácil; hacer cuentas básicas, no tanto. (Mollick, Co-Intelligence, cap. 3)"
+     "t": "Ejemplos: escribe muy bien un soneto, pero falla con un poema de exactamente 50 palabras, porque procesa tokens y no palabras. Generar ideas le resulta fácil; hacer cuentas básicas, no tanto. (Mollick, 2024, cap. 3)"
     },
     {
-     "t": "Un experimento con casi 800 consultores de Boston Consulting Group comparó a quienes trabajaban con IA y sin ella en 18 tareas típicas. Con IA fueron más rápidos y su trabajo fue mejor evaluado. (Mollick, Co-Intelligence, cap. 6)"
+     "t": "Un experimento con casi 800 consultores de Boston Consulting Group comparó a quienes trabajaban con IA y sin ella en 18 tareas típicas. Con IA fueron más rápidos y su trabajo fue mejor evaluado. (Mollick, 2024, cap. 6)"
     },
     {
-     "t": "Pero en una tarea diseñada para quedar **afuera** de la frontera, sin IA acertó el 84 %, y con IA solo entre el 60 % y el 70 %. Confiaron en la herramienta justo donde fallaba. (Mollick, Co-Intelligence, cap. 6)"
+     "t": "Pero en una tarea diseñada para quedar **afuera** de la frontera, sin IA acertó el 84 %, y con IA solo entre el 60 % y el 70 %. Confiaron en la herramienta justo donde fallaba. (Mollick, 2024, cap. 6)"
     },
     {
-     "t": "Por eso Mollick propone \"invitar a la IA a la mesa\" en todo lo que hacés, salvo que haya barreras legales o éticas: es la única forma de descubrir dónde está la frontera en tus propias tareas. (Mollick, Co-Intelligence, cap. 3)"
+     "t": "Por eso Mollick propone \"invitar a la IA a la mesa\" en todo lo que hacés, salvo que haya barreras legales o éticas: es la única forma de descubrir dónde está la frontera en tus propias tareas. (Mollick, 2024, cap. 3)"
     },
     {
-     "t": "La frontera se mueve: lo que hoy hace mal, quizá mañana lo haga bien. Mollick lo resume así: la IA que usás hoy es la peor que vas a usar. (Mollick, Co-Intelligence, cap. 3)"
+     "t": "La frontera se mueve: lo que hoy hace mal, quizá mañana lo haga bien. Mollick lo resume así: la IA que usás hoy es la peor que vas a usar. (Mollick, 2024, cap. 3)"
     }
    ],
    "ejemplo": {
@@ -2394,7 +2490,7 @@ window.CONTENIDO = {
      "flags": [
       "S"
      ],
-     "expl": "la frontera es invisible e irregular, por eso hay que experimentar para conocerla. Fuente: Mollick, Co-Intelligence, cap. 3.",
+     "expl": "la frontera es invisible e irregular, por eso hay que experimentar para conocerla. Fuente: Mollick, 2024, cap. 3.",
      "tipo": "mc",
      "texto": "¿Qué es la \"frontera irregular\" de la IA?",
      "opciones": [
@@ -2414,7 +2510,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "confiaron en la IA justo en una tarea donde fallaba. Fuente: Mollick, Co-Intelligence, cap. 6.",
+     "expl": "confiaron en la IA justo en una tarea donde fallaba. Fuente: Mollick, 2024, cap. 6.",
      "tipo": "mc",
      "texto": "En el experimento con consultores, ¿qué pasó en la tarea que quedaba afuera de la frontera?",
      "opciones": [
@@ -2434,14 +2530,14 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "el modelo procesa tokens, no palabras, y por eso le cuesta contar palabras con exactitud. Fuente: Mollick, Co-Intelligence, cap. 3.",
+     "expl": "el modelo procesa tokens, no palabras, y por eso le cuesta contar palabras con exactitud. Fuente: Mollick, 2024, cap. 3.",
      "tipo": "vf",
      "texto": "Verdadero o falso: si un asistente escribe bien un soneto, también va a escribir sin error un poema de exactamente 50 palabras.",
      "ok": false
     },
     {
      "flags": [],
-     "expl": "\"invitar a la IA a la mesa\" es la forma de aprender dónde ayuda y dónde no. Fuente: Mollick, Co-Intelligence, cap. 3.",
+     "expl": "\"invitar a la IA a la mesa\" es la forma de aprender dónde ayuda y dónde no. Fuente: Mollick, 2024, cap. 3.",
      "tipo": "mc",
      "texto": "¿Cuál es la forma que propone Mollick para descubrir la frontera en tu trabajo?",
      "opciones": [
@@ -2472,29 +2568,32 @@ window.CONTENIDO = {
     "texto": "completá: \"La IA que usás hoy es la ______ que vas a usar.\"",
     "resp": "peor",
     "nota": ""
-   }
+   },
+   "fuentes": [
+    "MOL"
+   ]
   },
   "M2.5b": {
    "id": "M2.5b",
    "titulo": "Repartir el trabajo con la IA",
    "explicacion": [
     {
-     "t": "Mollick propone tres tipos de tareas. **Solo mías:** las que la IA no hace bien o que querés que sigan siendo humanas, como tomar decisiones importantes o expresar tus valores. (Mollick, Co-Intelligence, cap. 6)"
+     "t": "Mollick propone tres tipos de tareas. **Solo mías:** las que la IA no hace bien o que querés que sigan siendo humanas, como tomar decisiones importantes o expresar tus valores. (Mollick, 2024, cap. 6)"
     },
     {
-     "t": "**Delegadas:** las que le das a la IA y revisás con cuidado. Lo ideal son tareas tediosas o repetitivas para una persona, pero fáciles para la IA. (Mollick, Co-Intelligence, cap. 6)"
+     "t": "**Delegadas:** las que le das a la IA y revisás con cuidado. Lo ideal son tareas tediosas o repetitivas para una persona, pero fáciles para la IA. (Mollick, 2024, cap. 6)"
     },
     {
-     "t": "**Automatizadas:** las que la IA hace sola, sin revisión, como el filtro de spam. Por ahora son pocas, porque la IA comete demasiados errores. (Mollick, Co-Intelligence, cap. 6)"
+     "t": "**Automatizadas:** las que la IA hace sola, sin revisión, como el filtro de spam. Por ahora son pocas, porque la IA comete demasiados errores. (Mollick, 2024, cap. 6)"
     },
     {
-     "t": "Hay dos formas de trabajar en equipo con la IA. **Centauro:** dividís claramente qué hacés vos y qué hace la IA. **Cyborg:** trabajás entrelazado con ella, pasándole partes chicas de la tarea todo el tiempo. (Mollick, Co-Intelligence, cap. 6)"
+     "t": "Hay dos formas de trabajar en equipo con la IA. **Centauro:** dividís claramente qué hacés vos y qué hace la IA. **Cyborg:** trabajás entrelazado con ella, pasándole partes chicas de la tarea todo el tiempo. (Mollick, 2024, cap. 6)"
     },
     {
-     "t": "Un buen punto de partida: dale a la IA tareas que no te gustan pero que podés revisar fácilmente, y fijate si te mejora el trabajo. (Mollick, Co-Intelligence, cap. 6)"
+     "t": "Un buen punto de partida: dale a la IA tareas que no te gustan pero que podés revisar fácilmente, y fijate si te mejora el trabajo. (Mollick, 2024, cap. 6)"
     },
     {
-     "t": "En gestión pública, algunos usos frecuentes son redactar y revisar notas, resumir actas o normativa, pasar textos a lenguaje claro, ordenar datos de una planilla, preparar reuniones y responder preguntas frecuentes. La guía para empleados públicos recomienda usarla para la estructura y el contenido general, no para decidir. (Guía de IA generativa para empleados públicos)"
+     "t": "En gestión pública, algunos usos frecuentes son redactar y revisar notas, resumir actas o normativa, pasar textos a lenguaje claro, ordenar datos de una planilla, preparar reuniones y responder preguntas frecuentes. La guía para empleados públicos recomienda usarla para la estructura y el contenido general, no para decidir. (Asociación Española… Contratación Pública, 2024)"
     }
    ],
    "ejemplo": {
@@ -2506,7 +2605,7 @@ window.CONTENIDO = {
      "flags": [
       "S"
      ],
-     "expl": "las tareas delegadas se revisan con cuidado, y conviene que sean fáciles de verificar. Fuente: Mollick, Co-Intelligence, cap. 6.",
+     "expl": "las tareas delegadas se revisan con cuidado, y conviene que sean fáciles de verificar. Fuente: Mollick, 2024, cap. 6.",
      "tipo": "mc",
      "texto": "Según Mollick, ¿qué tipo de tarea es ideal para delegar en la IA?",
      "opciones": [
@@ -2526,7 +2625,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "son dos formas de colaborar: división clara de tareas o integración continua. Fuente: Mollick, Co-Intelligence, cap. 6.",
+     "expl": "son dos formas de colaborar: división clara de tareas o integración continua. Fuente: Mollick, 2024, cap. 6.",
      "tipo": "mc",
      "texto": "¿Qué diferencia a un \"centauro\" de un \"cyborg\" al trabajar con IA?",
      "opciones": [
@@ -2546,7 +2645,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "las decisiones sobre personas quedan en manos humanas; lo tedioso y verificable se delega; solo lo muy confiable se automatiza. Fuentes: Mollick, Co-Intelligence, cap. 6; Guía de IA generativa para empleados públicos.",
+     "expl": "las decisiones sobre personas quedan en manos humanas; lo tedioso y verificable se delega; solo lo muy confiable se automatiza. Fuentes: Mollick, 2024, cap. 6; Asociación Española… Contratación Pública, 2024.",
      "tipo": "unir",
      "texto": "Uní cada tarea con su tipo.",
      "pares": [
@@ -2566,7 +2665,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "las tareas automatizadas son pocas, porque la IA todavía comete demasiados errores. Fuente: Mollick, Co-Intelligence, cap. 6.",
+     "expl": "las tareas automatizadas son pocas, porque la IA todavía comete demasiados errores. Fuente: Mollick, 2024, cap. 6.",
      "tipo": "vf",
      "texto": "Verdadero o falso: hoy la mayoría de las tareas de oficina se pueden automatizar por completo con IA, sin revisión.",
      "ok": false
@@ -2583,38 +2682,43 @@ window.CONTENIDO = {
     ]
    },
    "esquema": "tres columnas (solo mías, delegadas, automatizadas) y, debajo, las figuras del centauro y del cyborg.",
-   "tarea": "elegí una tarea real de tu semana, resolvela con un asistente aplicando lo de M2.2 y revisá el resultado con esta lista: ¿la información que cargué era pública o estaba anonimizada? ¿verifiqué los datos precisos en la fuente? ¿el texto final lo revisé y lo firmo yo? ¿corresponde avisar que usé IA? (Guía de IA generativa para empleados públicos; Guía de IA del gobierno británico)",
+   "tarea": "elegí una tarea real de tu semana, resolvela con un asistente aplicando lo de M2.2 y revisá el resultado con esta lista: ¿la información que cargué era pública o estaba anonimizada? ¿verifiqué los datos precisos en la fuente? ¿el texto final lo revisé y lo firmo yo? ¿corresponde avisar que usé IA? (Asociación Española… Contratación Pública, 2024; Government Digital Service, 2025)",
    "cierre": {
     "texto": "nombrá los tres tipos de tareas",
     "resp": "solo mías, delegadas y automatizadas",
     "nota": ""
-   }
+   },
+   "fuentes": [
+    "MOL",
+    "GUIA-CP",
+    "UKPB"
+   ]
   },
   "M2.6a": {
    "id": "M2.6a",
    "titulo": "Transparencia y derechos de autor",
    "explicacion": [
     {
-     "t": "La Estrategia Nacional de IA de Uruguay pide que las personas estén informadas cuando interactúan con un sistema de IA y que entiendan cuándo un contenido fue generado o manipulado por IA. (Estrategia Nacional de IA de Uruguay)"
+     "t": "La Estrategia Nacional de IA de Uruguay pide que las personas estén informadas cuando interactúan con un sistema de IA y que entiendan cuándo un contenido fue generado o manipulado por IA. (Agesic, 2024)"
     },
     {
-     "t": "La recomendación de la OCDE incluye que las personas sepan cuándo interactúan con sistemas de IA, también en el trabajo. (Recomendación de la OCDE sobre IA, 1.3)"
+     "t": "La recomendación de la OCDE incluye que las personas sepan cuándo interactúan con sistemas de IA, también en el trabajo. (OCDE, 2024, 1.3)"
     },
     {
-     "t": "La guía británica pide señalar con claridad cuándo se usó IA para crear contenido o cuando una IA conversa con la ciudadanía, e identificar cualquier respuesta automática. (Guía de IA del gobierno británico)"
+     "t": "La guía británica pide señalar con claridad cuándo se usó IA para crear contenido o cuando una IA conversa con la ciudadanía, e identificar cualquier respuesta automática. (Government Digital Service, 2025)"
     },
     {
-     "t": "Una práctica útil en la oficina es **registrar el uso**: qué tarea, qué herramienta y qué verificaste. Así queda trazabilidad. (Guía de IA generativa para empleados públicos)"
+     "t": "Una práctica útil en la oficina es **registrar el uso**: qué tarea, qué herramienta y qué verificaste. Así queda trazabilidad. (Asociación Española… Contratación Pública, 2024)"
     },
     {
-     "t": "**Derechos de autor:** cada país tiene sus reglas. Como referencia, la Oficina de Derechos de Autor de Estados Unidos concluyó en 2025 que el material generado solo por IA no se protege, que sí se protege la expresión original de una persona aunque la obra incluya partes generadas, y que cada caso se analiza por separado. (Oficina de Derechos de Autor de EE. UU.)"
+     "t": "**Derechos de autor:** cada país tiene sus reglas. Como referencia, la Oficina de Derechos de Autor de Estados Unidos concluyó en 2025 que el material generado solo por IA no se protege, que sí se protege la expresión original de una persona aunque la obra incluya partes generadas, y que cada caso se analiza por separado. (U.S. Copyright Office, 2025)"
     },
     {
-     "t": "Usar la IA como herramienta para asistir tu trabajo, y no para reemplazarlo, no impide que tu obra tenga protección. (Oficina de Derechos de Autor de EE. UU.)"
+     "t": "Usar la IA como herramienta para asistir tu trabajo, y no para reemplazarlo, no impide que tu obra tenga protección. (U.S. Copyright Office, 2025)"
     }
    ],
    "ejemplo": {
-    "F": "el chat de atención de tu organismo responde con IA. Al empezar, el chat avisa: \"Soy un asistente automático. Si querés hablar con una persona, escribí 'persona'\". (Guía de IA del gobierno británico, adaptado)",
+    "F": "el chat de atención de tu organismo responde con IA. Al empezar, el chat avisa: \"Soy un asistente automático. Si querés hablar con una persona, escribí 'persona'\". (Government Digital Service, 2025, adaptado)",
     "C": "usaste IA para ordenar las ideas de una carta. La revisaste y la reescribiste con tus palabras: el texto final es tuyo, y podés contar cómo lo hiciste si te preguntan."
    },
    "preguntas": [
@@ -2622,7 +2726,7 @@ window.CONTENIDO = {
      "flags": [
       "S"
      ],
-     "expl": "es parte del enfoque de la Estrategia frente a los contenidos generados por IA. Fuente: Estrategia Nacional de IA de Uruguay.",
+     "expl": "es parte del enfoque de la Estrategia frente a los contenidos generados por IA. Fuente: Agesic, 2024.",
      "tipo": "mc",
      "texto": "¿Qué pide la Estrategia Nacional de IA de Uruguay sobre los contenidos generados por IA?",
      "opciones": [
@@ -2642,7 +2746,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "el derecho de autor no se extiende al material puramente generado por IA, y cada caso con aporte humano se analiza por separado. Fuente: Oficina de Derechos de Autor de EE. UU..",
+     "expl": "el derecho de autor no se extiende al material puramente generado por IA, y cada caso con aporte humano se analiza por separado. Fuente: U.S. Copyright Office, 2025.",
      "tipo": "mc",
      "texto": "Según la Oficina de Derechos de Autor de Estados Unidos, ¿se protege el material generado solo por IA?",
      "opciones": [
@@ -2662,7 +2766,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "la guía británica pide identificar con claridad cualquier respuesta automática al público. Fuente: Guía de IA del gobierno británico.",
+     "expl": "la guía británica pide identificar con claridad cualquier respuesta automática al público. Fuente: Government Digital Service, 2025.",
      "tipo": "vf",
      "texto": "Verdadero o falso: si un organismo usa un chat con IA para responder a la ciudadanía, conviene avisar que es una respuesta automática.",
      "ok": true
@@ -2671,7 +2775,7 @@ window.CONTENIDO = {
      "flags": [
       "F"
      ],
-     "expl": "registrar el uso deja trazabilidad. Fuente: Guía de IA generativa para empleados públicos.",
+     "expl": "registrar el uso deja trazabilidad. Fuente: Asociación Española… Contratación Pública, 2024.",
      "tipo": "mc",
      "texto": "¿Qué conviene registrar cuando usás IA en una tarea de trabajo?",
      "opciones": [
@@ -2705,7 +2809,14 @@ window.CONTENIDO = {
     "texto": "¿qué conviene hacer cuando una IA conversa con la ciudadanía?",
     "resp": "avisar que es una respuesta automática",
     "nota": ""
-   }
+   },
+   "fuentes": [
+    "ENIA",
+    "OCDE",
+    "UKPB",
+    "GUIA-CP",
+    "USCO"
+   ]
   },
   "M3.1a": {
    "id": "M3.1a",
@@ -2715,16 +2826,16 @@ window.CONTENIDO = {
      "t": "El Estado toma decisiones que afectan derechos: prestaciones sociales, sanciones, permisos, inspecciones."
     },
     {
-     "t": "Si una empresa usa IA para elegir a quién contratar, se puede evitar postularse ahí. Cuando la usa un gobierno, las personas no tienen opción. (Narayanan y Kapoor, AI Snake Oil, cap. 1)"
+     "t": "Si una empresa usa IA para elegir a quién contratar, se puede evitar postularse ahí. Cuando la usa un gobierno, las personas no tienen opción. (Narayanan y Kapoor, 2024, cap. 1)"
     },
     {
-     "t": "Por eso la vara es más alta: el Estado tiene que poder explicar sus decisiones, corregirlas y responder por ellas. La Estrategia Nacional de IA pide que la información sobre los sistemas permita a las personas afectadas impugnar los resultados. (Estrategia Nacional de IA de Uruguay, principio 6)"
+     "t": "Por eso la vara es más alta: el Estado tiene que poder explicar sus decisiones, corregirlas y responder por ellas. La Estrategia Nacional de IA pide que la información sobre los sistemas permita a las personas afectadas impugnar los resultados. (Agesic, 2024, principio 6)"
     },
     {
-     "t": "La recomendación de la OCDE pide dar a quienes resultan perjudicados por un sistema de IA información que les permita cuestionar el resultado. (Recomendación de la OCDE sobre IA, 1.3)"
+     "t": "La recomendación de la OCDE pide dar a quienes resultan perjudicados por un sistema de IA información que les permita cuestionar el resultado. (OCDE, 2024, 1.3)"
     },
     {
-     "t": "La responsabilidad por lo que hace un sistema de IA en el Estado es del organismo que lo usa, no de la máquina. (Guía de IA del gobierno británico; Estrategia Nacional de IA de Uruguay, principio 7)"
+     "t": "La responsabilidad por lo que hace un sistema de IA en el Estado es del organismo que lo usa, no de la máquina. (Government Digital Service, 2025; Agesic, 2024, principio 7)"
     }
    ],
    "ejemplo": {
@@ -2736,7 +2847,7 @@ window.CONTENIDO = {
      "flags": [
       "S"
      ],
-     "expl": "si no te gusta cómo decide una empresa, podés irte; ante el Estado, no tenés esa opción. Fuente: Narayanan y Kapoor, AI Snake Oil, cap. 1.",
+     "expl": "si no te gusta cómo decide una empresa, podés irte; ante el Estado, no tenés esa opción. Fuente: Narayanan y Kapoor, 2024, cap. 1.",
      "tipo": "mc",
      "texto": "¿Qué diferencia clave hay entre que una empresa use IA para decidir y que la use el Estado?",
      "opciones": [
@@ -2756,7 +2867,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "la información debe hacer inteligibles los resultados y habilitar la impugnación. Fuente: Estrategia Nacional de IA de Uruguay, principio 6.",
+     "expl": "la información debe hacer inteligibles los resultados y habilitar la impugnación. Fuente: Agesic, 2024, principio 6.",
      "tipo": "mc",
      "texto": "¿Qué pide la Estrategia Nacional de IA sobre la información de los sistemas que usa el Estado?",
      "opciones": [
@@ -2776,7 +2887,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "la responsabilidad es del organismo y de quienes lo usan. Fuentes: Guía de IA del gobierno británico; Estrategia Nacional de IA de Uruguay, principio 7.",
+     "expl": "la responsabilidad es del organismo y de quienes lo usan. Fuentes: Government Digital Service, 2025; Agesic, 2024, principio 7.",
      "tipo": "vf",
      "texto": "Verdadero o falso: si un sistema de IA se equivoca en una decisión pública, la responsabilidad es del sistema.",
      "ok": false
@@ -2812,26 +2923,32 @@ window.CONTENIDO = {
     "texto": "completá: \"Ante el Estado, las personas no pueden elegir otro ______.\"",
     "resp": "proveedor",
     "nota": ""
-   }
+   },
+   "fuentes": [
+    "ASO",
+    "ENIA",
+    "OCDE",
+    "UKPB"
+   ]
   },
   "M3.1b": {
    "id": "M3.1b",
    "titulo": "Cuando el algoritmo falla: cuatro casos",
    "explicacion": [
     {
-     "t": "**Países Bajos, asignaciones para cuidado infantil.** Desde 2013, la administración tributaria usó un \"modelo de clasificación de riesgo\" con partes que aprendían solas para detectar fraude. Entre sus factores de riesgo estaba la nacionalidad. Decenas de miles de madres, padres y cuidadores fueron acusados falsamente de fraude, debieron devolver grandes sumas y muchas familias quedaron endeudadas o perdieron su vivienda. Las autoridades se negaban a explicar sus decisiones. El escándalo llevó a la caída del gobierno en 2021. (Amnistía Internacional)"
+     "t": "**Países Bajos, asignaciones para cuidado infantil.** Desde 2013, la administración tributaria usó un \"modelo de clasificación de riesgo\" con partes que aprendían solas para detectar fraude. Entre sus factores de riesgo estaba la nacionalidad. Decenas de miles de madres, padres y cuidadores fueron acusados falsamente de fraude, debieron devolver grandes sumas y muchas familias quedaron endeudadas o perdieron su vivienda. Las autoridades se negaban a explicar sus decisiones. El escándalo llevó a la caída del gobierno en 2021. (Amnistía Internacional, 2021)"
     },
     {
-     "t": "**Australia, Robodebt.** Un programa para recuperar pagos sociales supuestamente excesivos calculaba los ingresos con un \"promedio\" anual. La Comisión Real concluyó en 2023 que producía resultados inexactos y no cumplía la ley de seguridad social. Las deudas calculadas así se llevaron a cero y el primer ministro pidió disculpas en 2020. (Comisión Real sobre Robodebt)"
+     "t": "**Australia, Robodebt.** Un programa para recuperar pagos sociales supuestamente excesivos calculaba los ingresos con un \"promedio\" anual. La Comisión Real concluyó en 2023 que producía resultados inexactos y no cumplía la ley de seguridad social. Las deudas calculadas así se llevaron a cero y el primer ministro pidió disculpas en 2020. (Australian Prudential Regulation Authority, 2024)"
     },
     {
-     "t": "**Reino Unido, notas de 2020.** Sin exámenes por la pandemia, un modelo ajustó las notas propuestas por los docentes. Tras las quejas, el organismo regulador dio marcha atrás y decidió dar a los estudiantes las notas de sus docentes. (Ofqual (regulador británico))"
+     "t": "**Reino Unido, notas de 2020.** Sin exámenes por la pandemia, un modelo ajustó las notas propuestas por los docentes. Tras las quejas, el organismo regulador dio marcha atrás y decidió dar a los estudiantes las notas de sus docentes. (Tes, 2020)"
     },
     {
-     "t": "**Países Bajos, SyRI.** Un sistema cruzaba datos de distintos organismos para detectar posible fraude. En 2020 un tribunal resolvió que la ley que lo regulaba violaba el derecho a la vida privada del Convenio Europeo de Derechos Humanos, porque no era suficientemente transparente ni verificable. (Tribunal de La Haya, fallo SyRI)"
+     "t": "**Países Bajos, SyRI.** Un sistema cruzaba datos de distintos organismos para detectar posible fraude. En 2020 un tribunal resolvió que la ley que lo regulaba violaba el derecho a la vida privada del Convenio Europeo de Derechos Humanos, porque no era suficientemente transparente ni verificable. (Rechtbank Den Haag, 2020)"
     },
     {
-     "t": "Lo que se repite: decisiones sobre personas en situación vulnerable, poca o ninguna explicación, dificultad para reclamar y organismos de control que no frenaron el problema a tiempo. (Amnistía Internacional; Comisión Real sobre Robodebt)"
+     "t": "Lo que se repite: decisiones sobre personas en situación vulnerable, poca o ninguna explicación, dificultad para reclamar y organismos de control que no frenaron el problema a tiempo. (Amnistía Internacional, 2021; Australian Prudential Regulation Authority, 2024)"
     }
    ],
    "ejemplo": {
@@ -2843,7 +2960,7 @@ window.CONTENIDO = {
      "flags": [
       "S"
      ],
-     "expl": "la nacionalidad era uno de los factores de riesgo del modelo, lo que produjo perfilamiento discriminatorio. Fuente: Amnistía Internacional.",
+     "expl": "la nacionalidad era uno de los factores de riesgo del modelo, lo que produjo perfilamiento discriminatorio. Fuente: Amnistía Internacional, 2021.",
      "tipo": "mc",
      "texto": "En el caso neerlandés de las asignaciones para cuidado infantil, ¿qué variable usó el sistema como factor de riesgo y llevó a discriminación?",
      "opciones": [
@@ -2863,7 +2980,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "el promedio de ingresos producía deudas que no correspondían. Fuente: Comisión Real sobre Robodebt.",
+     "expl": "el promedio de ingresos producía deudas que no correspondían. Fuente: Australian Prudential Regulation Authority, 2024.",
      "tipo": "mc",
      "texto": "¿Qué concluyó la Comisión Real australiana sobre Robodebt?",
      "opciones": [
@@ -2883,14 +3000,14 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "el tribunal resolvió que la legislación de SyRI violaba el artículo 8 del Convenio Europeo de Derechos Humanos. Fuente: Tribunal de La Haya, fallo SyRI.",
+     "expl": "el tribunal resolvió que la legislación de SyRI violaba el artículo 8 del Convenio Europeo de Derechos Humanos. Fuente: Rechtbank Den Haag, 2020.",
      "tipo": "vf",
      "texto": "Verdadero o falso: en el caso SyRI, el tribunal objetó que la ley no era suficientemente transparente ni verificable.",
      "ok": true
     },
     {
      "flags": [],
-     "expl": "la falta de explicación y de vías de reclamo agravó el daño. Fuentes: Amnistía Internacional; Comisión Real sobre Robodebt.",
+     "expl": "la falta de explicación y de vías de reclamo agravó el daño. Fuentes: Amnistía Internacional, 2021; Australian Prudential Regulation Authority, 2024.",
      "tipo": "mc",
      "texto": "¿Qué tienen en común varios de estos casos?",
      "opciones": [
@@ -2924,26 +3041,32 @@ window.CONTENIDO = {
     "texto": "nombrá uno de los cuatro casos y qué falló",
     "resp": "Robodebt: calculaba deudas con un promedio que no cumplía la ley",
     "nota": "por ejemplo"
-   }
+   },
+   "fuentes": [
+    "AMN",
+    "ROBO",
+    "OFQ",
+    "SYRI"
+   ]
   },
   "M3.2a": {
    "id": "M3.2a",
    "titulo": "De dónde vienen los sesgos",
    "explicacion": [
     {
-     "t": "Un modelo aprende de los datos que le damos, y con ellos también los sesgos, errores y falsedades que contienen. (Mollick, Co-Intelligence, cap. 1)"
+     "t": "Un modelo aprende de los datos que le damos, y con ellos también los sesgos, errores y falsedades que contienen. (Mollick, 2024, cap. 1)"
     },
     {
-     "t": "**Datos del pasado:** muchas veces no se puede medir lo que importa y se usa algo parecido. Por ejemplo, no se sabe quién cometió un delito, entonces se usan los arrestos. Pero los arrestos también reflejan dónde y a quién se decidió vigilar. (Barocas, Hardt y Narayanan)"
+     "t": "**Datos del pasado:** muchas veces no se puede medir lo que importa y se usa algo parecido. Por ejemplo, no se sabe quién cometió un delito, entonces se usan los arrestos. Pero los arrestos también reflejan dónde y a quién se decidió vigilar. (Barocas et al., 2023)"
     },
     {
-     "t": "**Lo que se mide:** un sistema de salud quiso identificar a quién le serviría más un programa de cuidados y usó como objetivo el gasto en salud. Como históricamente se gastaba menos en pacientes negros con la misma necesidad, el sistema subestimó cuánto les serviría el programa. (Barocas, Hardt y Narayanan)"
+     "t": "**Lo que se mide:** un sistema de salud quiso identificar a quién le serviría más un programa de cuidados y usó como objetivo el gasto en salud. Como históricamente se gastaba menos en pacientes negros con la misma necesidad, el sistema subestimó cuánto les serviría el programa. (Barocas et al., 2023)"
     },
     {
-     "t": "**Cómo se usa:** el sesgo también aparece cuando las personas confían de más en el sistema, incluso cuando se equivoca. La Estrategia Nacional de IA lo llama sesgo de automatización. (Estrategia Nacional de IA de Uruguay, principio 4)"
+     "t": "**Cómo se usa:** el sesgo también aparece cuando las personas confían de más en el sistema, incluso cuando se equivoca. La Estrategia Nacional de IA lo llama sesgo de automatización. (Agesic, 2024, principio 4)"
     },
     {
-     "t": "La Estrategia pide equipos diversos e interdisciplinarios y datos de calidad para reducir sesgos, y atender a grupos en situación de vulnerabilidad: niñas, niños y adolescentes, personas mayores y personas con discapacidad, entre otros. (Estrategia Nacional de IA de Uruguay, principio 4)"
+     "t": "La Estrategia pide equipos diversos e interdisciplinarios y datos de calidad para reducir sesgos, y atender a grupos en situación de vulnerabilidad: niñas, niños y adolescentes, personas mayores y personas con discapacidad, entre otros. (Agesic, 2024, principio 4)"
     }
    ],
    "ejemplo": {
@@ -2955,7 +3078,7 @@ window.CONTENIDO = {
      "flags": [
       "S"
      ],
-     "expl": "cuando no se puede medir lo que importa, se usa algo parecido, y ese sustituto arrastra sus propias distorsiones. Fuente: Barocas, Hardt y Narayanan.",
+     "expl": "cuando no se puede medir lo que importa, se usa algo parecido, y ese sustituto arrastra sus propias distorsiones. Fuente: Barocas et al., 2023.",
      "tipo": "mc",
      "texto": "¿Por qué usar los arrestos para predecir delitos puede introducir sesgo?",
      "opciones": [
@@ -2975,7 +3098,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "el objetivo elegido no representaba bien la necesidad real. Fuente: Barocas, Hardt y Narayanan.",
+     "expl": "el objetivo elegido no representaba bien la necesidad real. Fuente: Barocas et al., 2023.",
      "tipo": "mc",
      "texto": "En el caso del programa de salud, ¿qué fue lo que falló?",
      "opciones": [
@@ -2995,14 +3118,14 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "la Estrategia Nacional de IA lo incluye dentro del principio de equidad y no discriminación. Fuente: Estrategia Nacional de IA de Uruguay, principio 4.",
+     "expl": "la Estrategia Nacional de IA lo incluye dentro del principio de equidad y no discriminación. Fuente: Agesic, 2024, principio 4.",
      "tipo": "vf",
      "texto": "Verdadero o falso: el sesgo de automatización es la tendencia a confiar de más en un sistema, incluso cuando se equivoca.",
      "ok": true
     },
     {
      "flags": [],
-     "expl": "el sesgo puede entrar en cualquier etapa: en los datos, en el objetivo o en el uso. Fuentes: Barocas, Hardt y Narayanan; Estrategia Nacional de IA de Uruguay.",
+     "expl": "el sesgo puede entrar en cualquier etapa: en los datos, en el objetivo o en el uso. Fuentes: Barocas et al., 2023; Agesic, 2024.",
      "tipo": "unir",
      "texto": "Uní cada fuente de sesgo con su ejemplo.",
      "pares": [
@@ -3033,23 +3156,28 @@ window.CONTENIDO = {
     "texto": "nombrá las tres puertas por donde entra el sesgo",
     "resp": "datos del pasado, lo que se mide y cómo se usa",
     "nota": ""
-   }
+   },
+   "fuentes": [
+    "MOL",
+    "FAIR",
+    "ENIA"
+   ]
   },
   "M3.2b": {
    "id": "M3.2b",
    "titulo": "Discriminar sin querer: variables sustitutas",
    "explicacion": [
     {
-     "t": "Una respuesta tentadora frente a la discriminación es borrar la variable sensible. No alcanza, por las **variables sustitutas**: otros datos que están relacionados con la variable borrada. (Barocas, Hardt y Narayanan)"
+     "t": "Una respuesta tentadora frente a la discriminación es borrar la variable sensible. No alcanza, por las **variables sustitutas**: otros datos que están relacionados con la variable borrada. (Barocas et al., 2023)"
     },
     {
-     "t": "Ejemplo: para un puesto de programación, la edad a la que alguien empezó a programar está relacionada con el género, por estereotipos sociales. Y a la vez es información relevante para el puesto. (Barocas, Hardt y Narayanan)"
+     "t": "Ejemplo: para un puesto de programación, la edad a la que alguien empezó a programar está relacionada con el género, por estereotipos sociales. Y a la vez es información relevante para el puesto. (Barocas et al., 2023)"
     },
     {
-     "t": "Cuando hay muchos datos, el modelo puede reconstruir la variable sensible combinando otras, aunque nadie se lo pida, si eso lo ayuda a acertar más. (Barocas, Hardt y Narayanan)"
+     "t": "Cuando hay muchos datos, el modelo puede reconstruir la variable sensible combinando otras, aunque nadie se lo pida, si eso lo ayuda a acertar más. (Barocas et al., 2023)"
     },
     {
-     "t": "Una aseguradora en Estados Unidos propuso un modelo de precios que subía mucho las tarifas a personas mayores de 62 años. Probablemente el modelo detectó que comparan menos precios. El regulador de Maryland lo rechazó por discriminatorio. (Narayanan y Kapoor, AI Snake Oil, cap. 1)"
+     "t": "Una aseguradora en Estados Unidos propuso un modelo de precios que subía mucho las tarifas a personas mayores de 62 años. Probablemente el modelo detectó que comparan menos precios. El regulador de Maryland lo rechazó por discriminatorio. (Narayanan y Kapoor, 2024, cap. 1)"
     },
     {
      "t": "Por eso se distingue la discriminación **directa** (usar la variable sensible) de la **indirecta** (llegar al mismo resultado a través de otras). Para detectarla hay que mirar los resultados por grupo, no solo las variables."
@@ -3064,7 +3192,7 @@ window.CONTENIDO = {
      "flags": [
       "S"
      ],
-     "expl": "las variables sustitutas permiten llegar al mismo resultado. Fuente: Barocas, Hardt y Narayanan.",
+     "expl": "las variables sustitutas permiten llegar al mismo resultado. Fuente: Barocas et al., 2023.",
      "tipo": "mc",
      "texto": "¿Por qué borrar la variable \"género\" no garantiza que un sistema no discrimine por género?",
      "opciones": [
@@ -3084,7 +3212,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "estaban sobrerrepresentadas entre quienes tuvieron grandes aumentos, y el regulador rechazó el modelo por discriminatorio. Fuente: Narayanan y Kapoor, AI Snake Oil, cap. 1.",
+     "expl": "estaban sobrerrepresentadas entre quienes tuvieron grandes aumentos, y el regulador rechazó el modelo por discriminatorio. Fuente: Narayanan y Kapoor, 2024, cap. 1.",
      "tipo": "mc",
      "texto": "En el caso de la aseguradora de Maryland, ¿qué grupo resultó perjudicado?",
      "opciones": [
@@ -3104,7 +3232,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "con muchos datos, la variable sensible suele poder deducirse de las demás. Fuente: Barocas, Hardt y Narayanan.",
+     "expl": "con muchos datos, la variable sensible suele poder deducirse de las demás. Fuente: Barocas et al., 2023.",
      "tipo": "vf",
      "texto": "Verdadero o falso: un modelo puede reconstruir una variable sensible combinando otras, aunque nadie se lo pida.",
      "ok": true
@@ -3145,26 +3273,30 @@ window.CONTENIDO = {
     "texto": "¿cómo se llaman los datos que reemplazan sin querer a una variable sensible?",
     "resp": "variables sustitutas",
     "nota": ""
-   }
+   },
+   "fuentes": [
+    "FAIR",
+    "ASO"
+   ]
   },
   "M3.2c": {
    "id": "M3.2c",
    "titulo": "No hay una sola forma de ser justo",
    "explicacion": [
     {
-     "t": "Hay muchas definiciones técnicas de equidad. Un libro de referencia las agrupa en tres criterios principales que, en general, **no pueden cumplirse a la vez**. (Barocas, Hardt y Narayanan)"
+     "t": "Hay muchas definiciones técnicas de equidad. Un libro de referencia las agrupa en tres criterios principales que, en general, **no pueden cumplirse a la vez**. (Barocas et al., 2023)"
     },
     {
-     "t": "Cada criterio responde a una intuición moral distinta, y ninguno alcanza por sí solo para afirmar que un sistema es justo. Incluso cumplir uno puede dejar soluciones claramente injustas. (Barocas, Hardt y Narayanan)"
+     "t": "Cada criterio responde a una intuición moral distinta, y ninguno alcanza por sí solo para afirmar que un sistema es justo. Incluso cumplir uno puede dejar soluciones claramente injustas. (Barocas et al., 2023)"
     },
     {
      "t": "Por eso, elegir qué significa \"justo\" en un sistema no es una decisión técnica: es una decisión política y ética que tienen que tomar las personas responsables, con participación de quienes se ven afectados."
     },
     {
-     "t": "Un sistema puede ser \"bueno\" por razones distintas de acertar mucho: considerar solo factores relevantes, permitir que las personas entiendan y cuestionen la regla. (Barocas, Hardt y Narayanan)"
+     "t": "Un sistema puede ser \"bueno\" por razones distintas de acertar mucho: considerar solo factores relevantes, permitir que las personas entiendan y cuestionen la regla. (Barocas et al., 2023)"
     },
     {
-     "t": "La UNESCO pide promover la justicia social y la no discriminación, y que los beneficios de la IA lleguen a todas las personas, con atención a distintos grupos de edad, idiomas, personas con discapacidad, mujeres y niñas, y zonas rurales y urbanas. (Recomendación de la UNESCO, párr. 28)"
+     "t": "La UNESCO pide promover la justicia social y la no discriminación, y que los beneficios de la IA lleguen a todas las personas, con atención a distintos grupos de edad, idiomas, personas con discapacidad, mujeres y niñas, y zonas rurales y urbanas. (UNESCO, 2022, párr. 28)"
     }
    ],
    "ejemplo": {
@@ -3176,7 +3308,7 @@ window.CONTENIDO = {
      "flags": [
       "S"
      ],
-     "expl": "los tres criterios principales responden a intuiciones distintas y, en general, no se pueden cumplir juntos. Fuente: Barocas, Hardt y Narayanan.",
+     "expl": "los tres criterios principales responden a intuiciones distintas y, en general, no se pueden cumplir juntos. Fuente: Barocas et al., 2023.",
      "tipo": "mc",
      "texto": "Según el libro de referencia, ¿pueden cumplirse a la vez los principales criterios técnicos de equidad?",
      "opciones": [
@@ -3216,14 +3348,14 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "una decisión puede ser buena o mala por razones distintas de la precisión, como considerar factores relevantes o permitir cuestionarla. Fuente: Barocas, Hardt y Narayanan.",
+     "expl": "una decisión puede ser buena o mala por razones distintas de la precisión, como considerar factores relevantes o permitir cuestionarla. Fuente: Barocas et al., 2023.",
      "tipo": "vf",
      "texto": "Verdadero o falso: un sistema que acierta mucho es, por eso, justo.",
      "ok": false
     },
     {
      "flags": [],
-     "expl": "el principio de equidad y no discriminación pide un enfoque inclusivo. Fuente: Recomendación de la UNESCO, párr. 28.",
+     "expl": "el principio de equidad y no discriminación pide un enfoque inclusivo. Fuente: UNESCO, 2022, párr. 28.",
      "tipo": "mc",
      "texto": "¿Qué pide la UNESCO sobre los beneficios de la IA?",
      "opciones": [
@@ -3252,29 +3384,33 @@ window.CONTENIDO = {
     "texto": "completá: \"Elegir qué es justo en un sistema es una decisión ______, no solo técnica.\"",
     "resp": "política",
     "nota": "(o ética)"
-   }
+   },
+   "fuentes": [
+    "FAIR",
+    "UNESCO"
+   ]
   },
   "M3.3a": {
    "id": "M3.3a",
    "titulo": "Transparencia y explicabilidad",
    "explicacion": [
     {
-     "t": "**Transparencia:** saber que se usa un sistema, para qué, con qué datos y quién es responsable. **Explicabilidad:** poder entender por qué dio un resultado concreto. (Recomendación de la OCDE sobre IA, 1.3)"
+     "t": "**Transparencia:** saber que se usa un sistema, para qué, con qué datos y quién es responsable. **Explicabilidad:** poder entender por qué dio un resultado concreto. (OCDE, 2024, 1.3)"
     },
     {
-     "t": "La OCDE pide informar a las personas cuando interactúan con sistemas de IA, también en el trabajo, y dar información clara sobre los factores y la lógica que llevaron a un resultado, cuando sea posible. (Recomendación de la OCDE sobre IA, 1.3)"
+     "t": "La OCDE pide informar a las personas cuando interactúan con sistemas de IA, también en el trabajo, y dar información clara sobre los factores y la lógica que llevaron a un resultado, cuando sea posible. (OCDE, 2024, 1.3)"
     },
     {
-     "t": "En Uruguay, AGESIC y la Unidad de Acceso a la Información Pública publicaron en 2024 recomendaciones de transparencia algorítmica para los equipos técnicos de los organismos públicos. (AGESIC, transparencia algorítmica)"
+     "t": "En Uruguay, AGESIC y la Unidad de Acceso a la Información Pública publicaron en 2024 recomendaciones de transparencia algorítmica para los equipos técnicos de los organismos públicos. (Agesic y UAIP, 2024)"
     },
     {
-     "t": "Transparentar no implica necesariamente publicar el código: se trata de explicar las características del sistema y de sus datos. Las recomendaciones proponen documentar, entre otras cosas, los datos usados y su origen, el grado de automatización, si interviene una persona antes de decidir, la trazabilidad de las decisiones y la gestión de riesgos para los derechos humanos. (AGESIC, transparencia algorítmica)"
+     "t": "Transparentar no implica necesariamente publicar el código: se trata de explicar las características del sistema y de sus datos. Las recomendaciones proponen documentar, entre otras cosas, los datos usados y su origen, el grado de automatización, si interviene una persona antes de decidir, la trazabilidad de las decisiones y la gestión de riesgos para los derechos humanos. (Agesic y UAIP, 2024)"
     },
     {
-     "t": "La Estrategia Nacional de IA agrega que, en el sector público, la transparencia incluye garantizar el acceso a la información pública (Ley 18.381). (Estrategia Nacional de IA de Uruguay, principio 6)"
+     "t": "La Estrategia Nacional de IA agrega que, en el sector público, la transparencia incluye garantizar el acceso a la información pública (Ley 18.381). (Agesic, 2024, principio 6)"
     },
     {
-     "t": "En el caso SyRI, la falta de transparencia fue central: ni las personas ni el tribunal podían saber qué datos llevaban a marcar a alguien como de riesgo. (Tribunal de La Haya, fallo SyRI)"
+     "t": "En el caso SyRI, la falta de transparencia fue central: ni las personas ni el tribunal podían saber qué datos llevaban a marcar a alguien como de riesgo. (Rechtbank Den Haag, 2020)"
     }
    ],
    "ejemplo": {
@@ -3286,7 +3422,7 @@ window.CONTENIDO = {
      "flags": [
       "S"
      ],
-     "expl": "una mira el sistema en general; la otra, cada decisión. Fuente: Recomendación de la OCDE sobre IA, 1.3.",
+     "expl": "una mira el sistema en general; la otra, cada decisión. Fuente: OCDE, 2024, 1.3.",
      "tipo": "mc",
      "texto": "¿Cuál es la diferencia entre transparencia y explicabilidad?",
      "opciones": [
@@ -3306,7 +3442,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "la transparencia apunta a que se entienda el sistema, no necesariamente a liberar el código. Fuente: AGESIC, transparencia algorítmica.",
+     "expl": "la transparencia apunta a que se entienda el sistema, no necesariamente a liberar el código. Fuente: Agesic y UAIP, 2024.",
      "tipo": "mc",
      "texto": "Según las recomendaciones de AGESIC, ¿transparentar un algoritmo obliga a publicar su código?",
      "opciones": [
@@ -3326,7 +3462,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "los organismos que usan IA deben garantizar el acceso a la información respectiva según la Ley 18.381. Fuente: Estrategia Nacional de IA de Uruguay, principio 6.",
+     "expl": "los organismos que usan IA deben garantizar el acceso a la información respectiva según la Ley 18.381. Fuente: Agesic, 2024, principio 6.",
      "tipo": "vf",
      "texto": "Verdadero o falso: según la Estrategia Nacional de IA, en el sector público la transparencia incluye el acceso a la información pública.",
      "ok": true
@@ -3335,7 +3471,7 @@ window.CONTENIDO = {
      "flags": [
       "F"
      ],
-     "expl": "es parte de la documentación mínima que proponen las recomendaciones. Fuente: AGESIC, transparencia algorítmica.",
+     "expl": "es parte de la documentación mínima que proponen las recomendaciones. Fuente: Agesic y UAIP, 2024.",
      "tipo": "mc",
      "texto": "¿Qué conviene documentar sobre un sistema de IA de tu organismo?",
      "opciones": [
@@ -3369,26 +3505,32 @@ window.CONTENIDO = {
     "texto": "completá: \"La ______ responde por qué el sistema dio este resultado para mí.\"",
     "resp": "explicabilidad",
     "nota": ""
-   }
+   },
+   "fuentes": [
+    "OCDE",
+    "AGE-TA",
+    "ENIA",
+    "SYRI"
+   ]
   },
   "M3.3b": {
    "id": "M3.3b",
    "titulo": "Derecho a impugnar y a la revisión humana",
    "explicacion": [
     {
-     "t": "La Ley 18.331 reconoce el derecho a no verse sometido a una decisión con efectos jurídicos que te afecte de manera significativa, basada en un tratamiento automatizado de datos destinado a evaluar aspectos de tu personalidad, como tu rendimiento laboral, tu crédito, tu fiabilidad o tu conducta. (Ley 18.331, art. 16)"
+     "t": "La Ley 18.331 reconoce el derecho a no verse sometido a una decisión con efectos jurídicos que te afecte de manera significativa, basada en un tratamiento automatizado de datos destinado a evaluar aspectos de tu personalidad, como tu rendimiento laboral, tu crédito, tu fiabilidad o tu conducta. (Ley N.º 18.331, 2008, art. 16)"
     },
     {
-     "t": "La persona afectada puede **impugnar** los actos administrativos o decisiones privadas que impliquen una valoración de ese tipo. (Ley 18.331, art. 16)"
+     "t": "La persona afectada puede **impugnar** los actos administrativos o decisiones privadas que impliquen una valoración de ese tipo. (Ley N.º 18.331, 2008, art. 16)"
     },
     {
-     "t": "También tiene derecho a obtener información sobre los **criterios de valoración** y el programa utilizado. (Ley 18.331, art. 16)"
+     "t": "También tiene derecho a obtener información sobre los **criterios de valoración** y el programa utilizado. (Ley N.º 18.331, 2008, art. 16)"
     },
     {
-     "t": "La OCDE recomienda dar a quienes se ven perjudicados por un sistema de IA información que les permita cuestionar el resultado. (Recomendación de la OCDE sobre IA, 1.3) La guía británica pide que las decisiones de alto riesgo influidas por IA las validen personas. (Guía de IA del gobierno británico)"
+     "t": "La OCDE recomienda dar a quienes se ven perjudicados por un sistema de IA información que les permita cuestionar el resultado. (OCDE, 2024, 1.3) La guía británica pide que las decisiones de alto riesgo influidas por IA las validen personas. (Government Digital Service, 2025)"
     },
     {
-     "t": "En los casos de Países Bajos y Australia, uno de los problemas fue justamente que las personas no podían saber por qué se las acusaba ni reclamar de forma efectiva. (Amnistía Internacional; Comisión Real sobre Robodebt)"
+     "t": "En los casos de Países Bajos y Australia, uno de los problemas fue justamente que las personas no podían saber por qué se las acusaba ni reclamar de forma efectiva. (Amnistía Internacional, 2021; Australian Prudential Regulation Authority, 2024)"
     }
    ],
    "ejemplo": {
@@ -3400,7 +3542,7 @@ window.CONTENIDO = {
      "flags": [
       "S"
      ],
-     "expl": "el artículo 16 reconoce el derecho a impugnar y a conocer los criterios de valoración. Fuente: Ley 18.331, art. 16.",
+     "expl": "el artículo 16 reconoce el derecho a impugnar y a conocer los criterios de valoración. Fuente: Ley N.º 18.331, 2008, art. 16.",
      "tipo": "mc",
      "texto": "Según la Ley 18.331, ¿qué podés pedir sobre una decisión automatizada que evaluó tu conducta o tu crédito?",
      "opciones": [
@@ -3420,7 +3562,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "se refiere a valoraciones automáticas sobre rendimiento laboral, crédito, fiabilidad o conducta, entre otras. Fuente: Ley 18.331, art. 16.",
+     "expl": "se refiere a valoraciones automáticas sobre rendimiento laboral, crédito, fiabilidad o conducta, entre otras. Fuente: Ley N.º 18.331, 2008, art. 16.",
      "tipo": "mc",
      "texto": "¿A qué tipo de decisiones se refiere el artículo 16 de la Ley 18.331?",
      "opciones": [
@@ -3440,7 +3582,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "la falta de explicaciones y de vías de reclamo efectivas agravó el daño. Fuentes: Amnistía Internacional; Comisión Real sobre Robodebt.",
+     "expl": "la falta de explicaciones y de vías de reclamo efectivas agravó el daño. Fuentes: Amnistía Internacional, 2021; Australian Prudential Regulation Authority, 2024.",
      "tipo": "vf",
      "texto": "Verdadero o falso: en los casos de Países Bajos y Australia, las personas afectadas podían reclamar fácilmente.",
      "ok": false
@@ -3449,7 +3591,7 @@ window.CONTENIDO = {
      "flags": [
       "F"
      ],
-     "expl": "conocer los criterios e impugnar son derechos de la persona afectada. Fuente: Ley 18.331, art. 16.",
+     "expl": "conocer los criterios e impugnar son derechos de la persona afectada. Fuente: Ley N.º 18.331, 2008, art. 16.",
      "tipo": "mc",
      "texto": "Tu organismo implementa un puntaje automático para un beneficio. ¿Qué tiene que poder ofrecer?",
      "opciones": [
@@ -3482,29 +3624,36 @@ window.CONTENIDO = {
     "texto": "completá: \"Frente a una valoración automatizada, la persona puede ______ la decisión.\"",
     "resp": "impugnar",
     "nota": ""
-   }
+   },
+   "fuentes": [
+    "LEY",
+    "OCDE",
+    "UKPB",
+    "AMN",
+    "ROBO"
+   ]
   },
   "M3.4a": {
    "id": "M3.4a",
    "titulo": "Datos personales al diseñar un sistema de IA",
    "explicacion": [
     {
-     "t": "La Estrategia Nacional de IA incorpora los principios de la Ley 18.331 como propios: legalidad, veracidad, finalidad, previo consentimiento informado, seguridad, reserva y responsabilidad. (Estrategia Nacional de IA de Uruguay, principio 5; Ley 18.331, art. 5)"
+     "t": "La Estrategia Nacional de IA incorpora los principios de la Ley 18.331 como propios: legalidad, veracidad, finalidad, previo consentimiento informado, seguridad, reserva y responsabilidad. (Agesic, 2024, principio 5; Ley N.º 18.331, 2008, art. 5)"
     },
     {
-     "t": "**Finalidad:** los datos no pueden usarse para fines distintos o incompatibles con los que motivaron su recolección. Entrenar un sistema con datos recogidos para otra cosa exige revisar si es compatible. (Ley 18.331, art. 8)"
+     "t": "**Finalidad:** los datos no pueden usarse para fines distintos o incompatibles con los que motivaron su recolección. Entrenar un sistema con datos recogidos para otra cosa exige revisar si es compatible. (Ley N.º 18.331, 2008, art. 8)"
     },
     {
-     "t": "**Datos adecuados y no excesivos:** solo los necesarios para el fin. (Ley 18.331, art. 7) La UNESCO lo dice en términos de proporcionalidad: ningún proceso de un sistema de IA debe ir más allá de lo necesario para fines legítimos. (Recomendación de la UNESCO, párr. 25)"
+     "t": "**Datos adecuados y no excesivos:** solo los necesarios para el fin. (Ley N.º 18.331, 2008, art. 7) La UNESCO lo dice en términos de proporcionalidad: ningún proceso de un sistema de IA debe ir más allá de lo necesario para fines legítimos. (UNESCO, 2022, párr. 25)"
     },
     {
-     "t": "**Responsabilidad proactiva:** quien trata datos debe adoptar medidas como la privacidad desde el diseño, la privacidad por defecto y la **evaluación de impacto** en la protección de datos. (Ley 18.331, art. 12)"
+     "t": "**Responsabilidad proactiva:** quien trata datos debe adoptar medidas como la privacidad desde el diseño, la privacidad por defecto y la **evaluación de impacto** en la protección de datos. (Ley N.º 18.331, 2008, art. 12)"
     },
     {
-     "t": "En el caso SyRI, el tribunal se apoyó justamente en los principios de transparencia, limitación de la finalidad y minimización de datos. (Tribunal de La Haya, fallo SyRI)"
+     "t": "En el caso SyRI, el tribunal se apoyó justamente en los principios de transparencia, limitación de la finalidad y minimización de datos. (Rechtbank Den Haag, 2020)"
     },
     {
-     "t": "La Estrategia pide además cumplir las obligaciones formales (como inscribir las bases de datos y notificar vulneraciones de seguridad) y seguir los lineamientos de la URCDP. (Estrategia Nacional de IA de Uruguay, principio 5)"
+     "t": "La Estrategia pide además cumplir las obligaciones formales (como inscribir las bases de datos y notificar vulneraciones de seguridad) y seguir los lineamientos de la URCDP. (Agesic, 2024, principio 5)"
     }
    ],
    "ejemplo": {
@@ -3516,7 +3665,7 @@ window.CONTENIDO = {
      "flags": [
       "S"
      ],
-     "expl": "el uso tiene que ser compatible con el fin original. Fuente: Ley 18.331, art. 8.",
+     "expl": "el uso tiene que ser compatible con el fin original. Fuente: Ley N.º 18.331, 2008, art. 8.",
      "tipo": "mc",
      "texto": "¿Qué dice el principio de finalidad de la Ley 18.331?",
      "opciones": [
@@ -3536,7 +3685,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "son medidas técnicas y organizativas que se adoptan antes de que haya problemas. Fuente: Ley 18.331, art. 12.",
+     "expl": "son medidas técnicas y organizativas que se adoptan antes de que haya problemas. Fuente: Ley N.º 18.331, 2008, art. 12.",
      "tipo": "mc",
      "texto": "¿Qué medidas incluye la responsabilidad proactiva según la Ley 18.331?",
      "opciones": [
@@ -3556,14 +3705,14 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "el principio de proporcionalidad pide no ir más allá de lo necesario para fines legítimos. Fuente: Recomendación de la UNESCO, párr. 25.",
+     "expl": "el principio de proporcionalidad pide no ir más allá de lo necesario para fines legítimos. Fuente: UNESCO, 2022, párr. 25.",
      "tipo": "vf",
      "texto": "Verdadero o falso: según la UNESCO, un sistema de IA puede procesar todos los datos disponibles aunque no sean necesarios.",
      "ok": false
     },
     {
      "flags": [],
-     "expl": "el tribunal los consideró fundamentales para evaluar si la intromisión en la vida privada era proporcional. Fuente: Tribunal de La Haya, fallo SyRI.",
+     "expl": "el tribunal los consideró fundamentales para evaluar si la intromisión en la vida privada era proporcional. Fuente: Rechtbank Den Haag, 2020.",
      "tipo": "mc",
      "texto": "¿En qué principios de protección de datos se apoyó el tribunal en el caso SyRI?",
      "opciones": [
@@ -3592,29 +3741,35 @@ window.CONTENIDO = {
     "texto": "¿cómo se llama el análisis que se hace antes de tratar datos para prever riesgos para las personas?",
     "resp": "evaluación de impacto",
     "nota": ""
-   }
+   },
+   "fuentes": [
+    "ENIA",
+    "LEY",
+    "UNESCO",
+    "SYRI"
+   ]
   },
   "M3.5a": {
    "id": "M3.5a",
    "titulo": "Los marcos internacionales",
    "explicacion": [
     {
-     "t": "**OCDE (2019, revisada en 2024):** fue el primer estándar intergubernamental sobre IA. Tiene cinco principios: crecimiento inclusivo y bienestar; derechos humanos y valores democráticos; transparencia y explicabilidad; robustez y seguridad; y responsabilidad. (Recomendación de la OCDE sobre IA)"
+     "t": "**OCDE (2019, revisada en 2024):** fue el primer estándar intergubernamental sobre IA. Tiene cinco principios: crecimiento inclusivo y bienestar; derechos humanos y valores democráticos; transparencia y explicabilidad; robustez y seguridad; y responsabilidad. (OCDE, 2024)"
     },
     {
-     "t": "**UNESCO (2021):** la Recomendación sobre la ética de la IA, adoptada por los Estados miembros, propone valores como el respeto de los derechos humanos y la dignidad, y principios como proporcionalidad, equidad y no discriminación, privacidad, supervisión humana, transparencia y responsabilidad. (Recomendación de la UNESCO)"
+     "t": "**UNESCO (2021):** la Recomendación sobre la ética de la IA, adoptada por los Estados miembros, propone valores como el respeto de los derechos humanos y la dignidad, y principios como proporcionalidad, equidad y no discriminación, privacidad, supervisión humana, transparencia y responsabilidad. (UNESCO, 2022)"
     },
     {
-     "t": "La UNESCO es clara en un punto: ningún sistema de IA puede reemplazar la responsabilidad humana final, y como regla, las decisiones de vida o muerte no deben dejarse en manos de la IA. (Recomendación de la UNESCO, párr. 36)"
+     "t": "La UNESCO es clara en un punto: ningún sistema de IA puede reemplazar la responsabilidad humana final, y como regla, las decisiones de vida o muerte no deben dejarse en manos de la IA. (UNESCO, 2022, párr. 36)"
     },
     {
-     "t": "**Directrices de la Unión Europea (2019):** un grupo de expertos definió requisitos para una IA confiable, entre ellos la supervisión humana (M3.6a). (Directrices éticas de la UE)"
+     "t": "**Directrices de la Unión Europea (2019):** un grupo de expertos definió requisitos para una IA confiable, entre ellos la supervisión humana (M3.6a). (Grupo de Expertos de Alto Nivel sobre IA, 2019)"
     },
     {
-     "t": "**Declaración de Montevideo (2024):** en la Segunda Cumbre Ministerial sobre la Ética de la IA, realizada en Uruguay y organizada por AGESIC, UNESCO y CAF, los países participantes acordaron consolidar un enfoque regional de gobernanza de la IA, con cinco líneas: gobernanza y regulación; talento y futuro del trabajo; protección de grupos en situación de vulnerabilidad; ambiente y cambio climático; e infraestructura. (Declaración de Montevideo 2024)"
+     "t": "**Declaración de Montevideo (2024):** en la Segunda Cumbre Ministerial sobre la Ética de la IA, realizada en Uruguay y organizada por AGESIC, UNESCO y CAF, los países participantes acordaron consolidar un enfoque regional de gobernanza de la IA, con cinco líneas: gobernanza y regulación; talento y futuro del trabajo; protección de grupos en situación de vulnerabilidad; ambiente y cambio climático; e infraestructura. (Presidencia de la República, 2024)"
     },
     {
-     "t": "Antes, en 2023, especialistas reunidos en Montevideo habían firmado otra declaración sobre IA y derechos humanos en América Latina. (Estrategia Nacional de IA de Uruguay)"
+     "t": "Antes, en 2023, especialistas reunidos en Montevideo habían firmado otra declaración sobre IA y derechos humanos en América Latina. (Agesic, 2024)"
     }
    ],
    "ejemplo": {},
@@ -3623,7 +3778,7 @@ window.CONTENIDO = {
      "flags": [
       "S"
      ],
-     "expl": "la OCDE adoptó su Recomendación en mayo de 2019. Fuente: Recomendación de la OCDE sobre IA.",
+     "expl": "la OCDE adoptó su Recomendación en mayo de 2019. Fuente: OCDE, 2024.",
      "tipo": "mc",
      "texto": "¿Qué marco fue el primer estándar intergubernamental sobre IA?",
      "opciones": [
@@ -3643,7 +3798,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "un sistema de IA nunca puede reemplazar la responsabilidad humana final. Fuente: Recomendación de la UNESCO, párr. 36.",
+     "expl": "un sistema de IA nunca puede reemplazar la responsabilidad humana final. Fuente: UNESCO, 2022, párr. 36.",
      "tipo": "mc",
      "texto": "Según la UNESCO, ¿qué decisiones no deberían dejarse en manos de la IA?",
      "opciones": [
@@ -3663,7 +3818,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "definió cinco líneas de trabajo para la región. Fuente: Declaración de Montevideo 2024.",
+     "expl": "definió cinco líneas de trabajo para la región. Fuente: Presidencia de la República, 2024.",
      "tipo": "mc",
      "texto": "¿Qué buscó la Declaración de Montevideo de 2024?",
      "opciones": [
@@ -3683,7 +3838,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "2019, 2021 y 2024. Fuentes: Recomendación de la OCDE sobre IA; Recomendación de la UNESCO; Declaración de Montevideo 2024.",
+     "expl": "2019, 2021 y 2024. Fuentes: OCDE, 2024; UNESCO, 2022; Presidencia de la República, 2024.",
      "tipo": "orden",
      "texto": "Ordená de más antiguo a más reciente.",
      "items": [
@@ -3708,29 +3863,36 @@ window.CONTENIDO = {
     "texto": "nombrá dos marcos internacionales de ética de la IA",
     "resp": "OCDE y UNESCO",
     "nota": "por ejemplo"
-   }
+   },
+   "fuentes": [
+    "OCDE",
+    "UNESCO",
+    "HLEG",
+    "MVD24",
+    "ENIA"
+   ]
   },
   "M3.5b": {
    "id": "M3.5b",
    "titulo": "Los principios de Uruguay",
    "explicacion": [
     {
-     "t": "La Estrategia Nacional de IA 2024–2030 tiene diez principios rectores, basados en las recomendaciones de la UNESCO y la OCDE. (Estrategia Nacional de IA de Uruguay)"
+     "t": "La Estrategia Nacional de IA 2024–2030 tiene diez principios rectores, basados en las recomendaciones de la UNESCO y la OCDE. (Agesic, 2024)"
     },
     {
-     "t": "Son: IA para el bienestar de las personas y el desarrollo sostenible; fortalecimiento de la democracia; respeto de la dignidad y los derechos humanos; equidad y no discriminación; protección y privacidad de los datos personales; transparencia y explicabilidad; responsabilidad y rendición de cuentas; fiabilidad y seguridad; innovación responsable y segura; y múltiples partes interesadas. (Estrategia Nacional de IA de Uruguay)"
+     "t": "Son: IA para el bienestar de las personas y el desarrollo sostenible; fortalecimiento de la democracia; respeto de la dignidad y los derechos humanos; equidad y no discriminación; protección y privacidad de los datos personales; transparencia y explicabilidad; responsabilidad y rendición de cuentas; fiabilidad y seguridad; innovación responsable y segura; y múltiples partes interesadas. (Agesic, 2024)"
     },
     {
-     "t": "**Equidad:** atender los impactos diferenciados en grupos en situación de vulnerabilidad y evitar que se reproduzcan estereotipos y sesgos. (Estrategia Nacional de IA de Uruguay, principio 4)"
+     "t": "**Equidad:** atender los impactos diferenciados en grupos en situación de vulnerabilidad y evitar que se reproduzcan estereotipos y sesgos. (Agesic, 2024, principio 4)"
     },
     {
-     "t": "**Transparencia:** informar a las personas cuando se usa IA y permitir que entiendan e impugnen los resultados. (Estrategia Nacional de IA de Uruguay, principio 6)"
+     "t": "**Transparencia:** informar a las personas cuando se usa IA y permitir que entiendan e impugnen los resultados. (Agesic, 2024, principio 6)"
     },
     {
-     "t": "**Responsabilidad:** definir responsables, asegurar que los sistemas sean auditables y que los procesos de supervisión sean visibles para el público. (Estrategia Nacional de IA de Uruguay, principio 7)"
+     "t": "**Responsabilidad:** definir responsables, asegurar que los sistemas sean auditables y que los procesos de supervisión sean visibles para el público. (Agesic, 2024, principio 7)"
     },
     {
-     "t": "**Múltiples partes interesadas:** la gobernanza de la IA se construye con el Estado, la academia, el sector privado y la sociedad civil. (Estrategia Nacional de IA de Uruguay, principio 10)"
+     "t": "**Múltiples partes interesadas:** la gobernanza de la IA se construye con el Estado, la academia, el sector privado y la sociedad civil. (Agesic, 2024, principio 10)"
     }
    ],
    "ejemplo": {
@@ -3742,7 +3904,7 @@ window.CONTENIDO = {
      "flags": [
       "S"
      ],
-     "expl": "Uruguay adoptó ambas recomendaciones y basó en ellas sus principios. Fuente: Estrategia Nacional de IA de Uruguay.",
+     "expl": "Uruguay adoptó ambas recomendaciones y basó en ellas sus principios. Fuente: Agesic, 2024.",
      "tipo": "mc",
      "texto": "¿En qué se basan los principios de la Estrategia Nacional de IA de Uruguay?",
      "opciones": [
@@ -3762,7 +3924,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "pide definir responsables y asegurar que los sistemas sean auditables. Fuente: Estrategia Nacional de IA de Uruguay, principio 7.",
+     "expl": "pide definir responsables y asegurar que los sistemas sean auditables. Fuente: Agesic, 2024, principio 7.",
      "tipo": "mc",
      "texto": "¿Cuál de estos es uno de los diez principios rectores?",
      "opciones": [
@@ -3782,14 +3944,14 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "la información debe hacer inteligibles los resultados y habilitar la impugnación. Fuente: Estrategia Nacional de IA de Uruguay, principio 6.",
+     "expl": "la información debe hacer inteligibles los resultados y habilitar la impugnación. Fuente: Agesic, 2024, principio 6.",
      "tipo": "vf",
      "texto": "Verdadero o falso: el principio de transparencia de la Estrategia incluye permitir que las personas impugnen los resultados.",
      "ok": true
     },
     {
      "flags": [],
-     "expl": "cada principio orienta un aspecto distinto del diseño y el uso. Fuente: Estrategia Nacional de IA de Uruguay.",
+     "expl": "cada principio orienta un aspecto distinto del diseño y el uso. Fuente: Agesic, 2024.",
      "tipo": "unir",
      "texto": "Uní cada principio con su idea.",
      "pares": [
@@ -3818,26 +3980,29 @@ window.CONTENIDO = {
     "texto": "¿cuántos principios rectores tiene la Estrategia Nacional de IA?",
     "resp": "diez",
     "nota": ""
-   }
+   },
+   "fuentes": [
+    "ENIA"
+   ]
   },
   "M3.6a": {
    "id": "M3.6a",
    "titulo": "En el circuito, sobre el circuito, al mando",
    "explicacion": [
     {
-     "t": "Las directrices europeas para una IA confiable describen tres formas de supervisión humana. (Directrices éticas de la UE)"
+     "t": "Las directrices europeas para una IA confiable describen tres formas de supervisión humana. (Grupo de Expertos de Alto Nivel sobre IA, 2019)"
     },
     {
-     "t": "**Persona en el circuito:** una persona puede intervenir en cada decisión del sistema. Las directrices advierten que muchas veces no es posible ni deseable. (Directrices éticas de la UE)"
+     "t": "**Persona en el circuito:** una persona puede intervenir en cada decisión del sistema. Las directrices advierten que muchas veces no es posible ni deseable. (Grupo de Expertos de Alto Nivel sobre IA, 2019)"
     },
     {
-     "t": "**Persona sobre el circuito:** una persona interviene al diseñar el sistema y monitorea su funcionamiento. (Directrices éticas de la UE)"
+     "t": "**Persona sobre el circuito:** una persona interviene al diseñar el sistema y monitorea su funcionamiento. (Grupo de Expertos de Alto Nivel sobre IA, 2019)"
     },
     {
-     "t": "**Persona al mando:** alguien supervisa la actividad general del sistema, incluido su impacto económico, social, legal y ético, y decide cuándo y cómo usarlo. Incluye decidir no usarlo en una situación, fijar márgenes de criterio humano y poder anular una decisión del sistema. (Directrices éticas de la UE)"
+     "t": "**Persona al mando:** alguien supervisa la actividad general del sistema, incluido su impacto económico, social, legal y ético, y decide cuándo y cómo usarlo. Incluye decidir no usarlo en una situación, fijar márgenes de criterio humano y poder anular una decisión del sistema. (Grupo de Expertos de Alto Nivel sobre IA, 2019)"
     },
     {
-     "t": "La supervisión tiene que ser real. Mollick describe cómo, con una IA muy buena, las personas tienden a \"dormirse al volante\" y aceptar todo. (Mollick, Co-Intelligence, cap. 6) Y la Estrategia Nacional de IA advierte sobre el sesgo de automatización. (Estrategia Nacional de IA de Uruguay, principio 4)"
+     "t": "La supervisión tiene que ser real. Mollick describe cómo, con una IA muy buena, las personas tienden a \"dormirse al volante\" y aceptar todo. (Mollick, 2024, cap. 6) Y la Estrategia Nacional de IA advierte sobre el sesgo de automatización. (Agesic, 2024, principio 4)"
     }
    ],
    "ejemplo": {
@@ -3849,7 +4014,7 @@ window.CONTENIDO = {
      "flags": [
       "S"
      ],
-     "expl": "incluye decidir no usar el sistema, fijar márgenes de criterio humano y poder anular sus decisiones. Fuente: Directrices éticas de la UE.",
+     "expl": "incluye decidir no usar el sistema, fijar márgenes de criterio humano y poder anular sus decisiones. Fuente: Grupo de Expertos de Alto Nivel sobre IA, 2019.",
      "tipo": "mc",
      "texto": "¿Qué significa \"persona al mando\" según las directrices europeas?",
      "opciones": [
@@ -3869,7 +4034,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "por eso existen otras formas de supervisión, como monitorear y decidir el uso. Fuente: Directrices éticas de la UE.",
+     "expl": "por eso existen otras formas de supervisión, como monitorear y decidir el uso. Fuente: Grupo de Expertos de Alto Nivel sobre IA, 2019.",
      "tipo": "mc",
      "texto": "¿Qué advierten las directrices sobre la intervención humana en cada decisión?",
      "opciones": [
@@ -3889,7 +4054,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "son niveles distintos y complementarios. Fuente: Directrices éticas de la UE.",
+     "expl": "son niveles distintos y complementarios. Fuente: Grupo de Expertos de Alto Nivel sobre IA, 2019.",
      "tipo": "unir",
      "texto": "Uní cada forma de supervisión con su descripción.",
      "pares": [
@@ -3909,7 +4074,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "aceptar todo sin revisar es \"dormirse al volante\". Fuentes: Mollick, Co-Intelligence, cap. 6; Estrategia Nacional de IA de Uruguay, principio 4.",
+     "expl": "aceptar todo sin revisar es \"dormirse al volante\". Fuentes: Mollick, 2024, cap. 6; Agesic, 2024, principio 4.",
      "tipo": "vf",
      "texto": "Verdadero o falso: si una persona acepta todas las recomendaciones del sistema sin revisarlas, hay supervisión humana real.",
      "ok": false
@@ -3930,26 +4095,31 @@ window.CONTENIDO = {
     "texto": "nombrá las tres formas de supervisión humana",
     "resp": "en el circuito, sobre el circuito y al mando",
     "nota": ""
-   }
+   },
+   "fuentes": [
+    "HLEG",
+    "MOL",
+    "ENIA"
+   ]
   },
   "M3.6b": {
    "id": "M3.6b",
    "titulo": "Cuándo no usar IA",
    "explicacion": [
     {
-     "t": "La UNESCO pide que la elección de usar IA, y de qué tipo, se justifique: tiene que ser apropiada y proporcional a un fin legítimo, no violar derechos humanos y basarse en fundamentos científicos sólidos. (Recomendación de la UNESCO, párr. 26)"
+     "t": "La UNESCO pide que la elección de usar IA, y de qué tipo, se justifique: tiene que ser apropiada y proporcional a un fin legítimo, no violar derechos humanos y basarse en fundamentos científicos sólidos. (UNESCO, 2022, párr. 26)"
     },
     {
-     "t": "Cuando una decisión tiene un impacto irreversible o difícil de revertir, la decisión final tiene que ser humana. (Recomendación de la UNESCO, párr. 26)"
+     "t": "Cuando una decisión tiene un impacto irreversible o difícil de revertir, la decisión final tiene que ser humana. (UNESCO, 2022, párr. 26)"
     },
     {
-     "t": "Predecir el comportamiento futuro de las personas es especialmente difícil. Muchos sistemas de IA predictiva sobre personas no funcionan como se promete. (Narayanan y Kapoor, AI Snake Oil, cap. 1)"
+     "t": "Predecir el comportamiento futuro de las personas es especialmente difícil. Muchos sistemas de IA predictiva sobre personas no funcionan como se promete. (Narayanan y Kapoor, 2024, cap. 1)"
     },
     {
-     "t": "Automatizar puede eliminar el margen de criterio humano, que es útil cuando no se puede especificar de antemano cómo tomar cada decisión. (Barocas, Hardt y Narayanan)"
+     "t": "Automatizar puede eliminar el margen de criterio humano, que es útil cuando no se puede especificar de antemano cómo tomar cada decisión. (Barocas et al., 2023)"
     },
     {
-     "t": "Antes de usar IA, preguntate: ¿hace falta? ¿hay alternativas más simples? ¿qué pasa si se equivoca? (Guía de IA generativa para empleados públicos) Decidir no usar un sistema en una situación es parte de la supervisión humana. (Directrices éticas de la UE)"
+     "t": "Antes de usar IA, preguntate: ¿hace falta? ¿hay alternativas más simples? ¿qué pasa si se equivoca? (Asociación Española… Contratación Pública, 2024) Decidir no usar un sistema en una situación es parte de la supervisión humana. (Grupo de Expertos de Alto Nivel sobre IA, 2019)"
     }
    ],
    "ejemplo": {
@@ -3961,7 +4131,7 @@ window.CONTENIDO = {
      "flags": [
       "S"
      ],
-     "expl": "el principio de proporcionalidad pide justificar el uso. Fuente: Recomendación de la UNESCO, párr. 26.",
+     "expl": "el principio de proporcionalidad pide justificar el uso. Fuente: UNESCO, 2022, párr. 26.",
      "tipo": "mc",
      "texto": "Según la UNESCO, ¿qué tiene que cumplir la decisión de usar un sistema de IA?",
      "opciones": [
@@ -3981,7 +4151,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "cuando el impacto es irreversible o difícil de revertir, debe aplicarse la determinación humana final. Fuente: Recomendación de la UNESCO, párr. 26.",
+     "expl": "cuando el impacto es irreversible o difícil de revertir, debe aplicarse la determinación humana final. Fuente: UNESCO, 2022, párr. 26.",
      "tipo": "mc",
      "texto": "¿Qué pasa con las decisiones de impacto irreversible?",
      "opciones": [
@@ -4001,7 +4171,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "la supervisión \"al mando\" incluye decidir no usar el sistema. Fuente: Directrices éticas de la UE.",
+     "expl": "la supervisión \"al mando\" incluye decidir no usar el sistema. Fuente: Grupo de Expertos de Alto Nivel sobre IA, 2019.",
      "tipo": "vf",
      "texto": "Verdadero o falso: decidir no usar un sistema de IA en una situación puede ser parte de la supervisión humana.",
      "ok": true
@@ -4010,7 +4180,7 @@ window.CONTENIDO = {
      "flags": [
       "F"
      ],
-     "expl": "la IA predictiva sobre personas muchas veces no funciona como se promete. Fuente: Narayanan y Kapoor, AI Snake Oil, cap. 1.",
+     "expl": "la IA predictiva sobre personas muchas veces no funciona como se promete. Fuente: Narayanan y Kapoor, 2024, cap. 1.",
      "tipo": "mc",
      "texto": "Un proveedor ofrece un sistema que predice el comportamiento futuro de beneficiarios. ¿Qué pedís primero?",
      "opciones": [
@@ -4044,7 +4214,14 @@ window.CONTENIDO = {
     "texto": "completá: \"Cuando el impacto es irreversible, la decisión final tiene que ser ______.\"",
     "resp": "humana",
     "nota": ""
-   }
+   },
+   "fuentes": [
+    "UNESCO",
+    "ASO",
+    "FAIR",
+    "GUIA-CP",
+    "HLEG"
+   ]
   },
   "M7.1a": {
    "id": "M7.1a",
@@ -4056,11 +4233,11 @@ window.CONTENIDO = {
       "por SMS (*smishing*);",
       "por llamada (*vishing*);",
       "dirigido a una persona en particular (*spear phishing*);",
-      "con códigos QR (*quishing*). (AGESIC, ¿Qué es el phishing?)"
+      "con códigos QR (*quishing*). (Agesic, 2026)"
      ]
     },
     {
-     "t": "La IA generativa reduce el tiempo y el esfuerzo que necesitan los delincuentes para engañar. Les permite escribir mensajes sin errores, traducirlos, armar perfiles falsos y crear sitios con chats que parecen reales. (FBI, alerta sobre fraude con IA)"
+     "t": "La IA generativa reduce el tiempo y el esfuerzo que necesitan los delincuentes para engañar. Les permite escribir mensajes sin errores, traducirlos, armar perfiles falsos y crear sitios con chats que parecen reales. (FBI, 2024)"
     },
     {
      "t": "Por eso las faltas de ortografía ya no alcanzan como señal. Las señales que siguen sirviendo son:",
@@ -4068,14 +4245,14 @@ window.CONTENIDO = {
       "la **urgencia** (\"tu cuenta se bloquea hoy\");",
       "un **remitente** que no coincide;",
       "**enlaces o archivos** inesperados;",
-      "un **pedido de datos** o de dinero. (AGESIC, ¿Qué es el phishing?; Ministerio del Interior, campaña Deepfake)"
+      "un **pedido de datos** o de dinero. (Agesic, 2026; Ministerio del Interior, 2026a)"
      ]
     },
     {
-     "t": "\"Nadie debe pedirte que reveles contraseñas, PIN, códigos de seguridad de la tarjeta de crédito.\" (AGESIC, ¿Qué es el phishing?)"
+     "t": "\"Nadie debe pedirte que reveles contraseñas, PIN, códigos de seguridad de la tarjeta de crédito.\" (Agesic, 2026)"
     },
     {
-     "t": "El *whaling* apunta a personas con cargos altos o se hace pasar por ellas, y a veces empieza con una llamada para ganar confianza. Busca transferencias, credenciales o información financiera. (CERTuy, whaling)"
+     "t": "El *whaling* apunta a personas con cargos altos o se hace pasar por ellas, y a veces empieza con una llamada para ganar confianza. Busca transferencias, credenciales o información financiera. (CERTuy, 2020)"
     }
    ],
    "ejemplo": {
@@ -4087,7 +4264,7 @@ window.CONTENIDO = {
      "flags": [
       "S"
      ],
-     "expl": "el FBI advierte que la IA reduce el tiempo y el esfuerzo que necesitan los delincuentes y hace más creíbles sus mensajes. Fuente: FBI, alerta sobre fraude con IA.",
+     "expl": "el FBI advierte que la IA reduce el tiempo y el esfuerzo que necesitan los delincuentes y hace más creíbles sus mensajes. Fuente: FBI, 2024.",
      "tipo": "mc",
      "texto": "¿Por qué las faltas de ortografía ya no son una buena señal de phishing?",
      "opciones": [
@@ -4107,7 +4284,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "la urgencia y el pedido de datos o dinero son las señales que más se repiten. El logo y la buena redacción se copian fácil. Fuentes: AGESIC, ¿Qué es el phishing?; Ministerio del Interior, campaña Deepfake.",
+     "expl": "la urgencia y el pedido de datos o dinero son las señales que más se repiten. El logo y la buena redacción se copian fácil. Fuentes: Agesic, 2026; Ministerio del Interior, 2026a.",
      "tipo": "mc",
      "texto": "¿Cuál de estas señales sigue siendo útil para detectar phishing?",
      "opciones": [
@@ -4127,14 +4304,14 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "\"Nadie debe pedirte que reveles contraseñas, PIN, códigos de seguridad de la tarjeta de crédito\". Fuente: AGESIC, ¿Qué es el phishing?.",
+     "expl": "\"Nadie debe pedirte que reveles contraseñas, PIN, códigos de seguridad de la tarjeta de crédito\". Fuente: Agesic, 2026.",
      "tipo": "vf",
      "texto": "Verdadero o falso: si alguien de \"soporte técnico\" te pide tu contraseña para ayudarte, es razonable dársela.",
      "ok": false
     },
     {
      "flags": [],
-     "expl": "es una modalidad que alertó el Ministerio del Interior: el código era el de registro de WhatsApp. Nunca compartas ese código ni el PIN de verificación en dos pasos. Fuente: Ministerio del Interior, estafa por WhatsApp.",
+     "expl": "es una modalidad que alertó el Ministerio del Interior: el código era el de registro de WhatsApp. Nunca compartas ese código ni el PIN de verificación en dos pasos. Fuente: Montevideo Portal, 2024b.",
      "tipo": "mc",
      "texto": "Te llaman por WhatsApp de un supuesto organismo de salud y te piden un código de seis números que te llegó por SMS. ¿Qué es probable que estén intentando?",
      "opciones": [
@@ -4163,13 +4340,20 @@ window.CONTENIDO = {
      "A veces"
     ]
    },
-   "caso": "el Ministerio del Interior alertó sobre llamadas por WhatsApp de supuestos funcionarios de ASSE. Pedían un código de seis números \"para corroborar las dosis\" de la vacuna. Ese código era el de registro de WhatsApp, y la víctima perdía el control de su cuenta. (Ministerio del Interior, estafa por WhatsApp)",
+   "caso": "el Ministerio del Interior alertó sobre llamadas por WhatsApp de supuestos funcionarios de ASSE. Pedían un código de seis números \"para corroborar las dosis\" de la vacuna. Ese código era el de registro de WhatsApp, y la víctima perdía el control de su cuenta. (Montevideo Portal, 2024b)",
    "mito": "\"Un mensaje bien escrito es confiable.\"",
    "cierre": {
     "texto": "nombrá dos señales de phishing que siguen sirviendo aunque el mensaje esté perfecto",
     "resp": "urgencia, pedido de datos o dinero",
     "nota": "(también vale: remitente que no coincide, enlace inesperado)"
-   }
+   },
+   "fuentes": [
+    "AG-PH",
+    "IC3",
+    "MI-DF",
+    "CERT-WH",
+    "VISH"
+   ]
   },
   "M7.1b": {
    "id": "M7.1b",
@@ -4179,16 +4363,16 @@ window.CONTENIDO = {
      "t": "Un **deepfake** es un audio, una imagen o un video generado o alterado con IA para que alguien parezca decir o hacer algo que nunca dijo ni hizo."
     },
     {
-     "t": "Con unos pocos segundos de audio se puede clonar una voz. El FBI advierte sobre audios cortos con la voz de un familiar \"en crisis\" que pide dinero urgente, y sobre videollamadas con supuestos ejecutivos o autoridades. (FBI, alerta sobre fraude con IA)"
+     "t": "Con unos pocos segundos de audio se puede clonar una voz. El FBI advierte sobre audios cortos con la voz de un familiar \"en crisis\" que pide dinero urgente, y sobre videollamadas con supuestos ejecutivos o autoridades. (FBI, 2024)"
     },
     {
-     "t": "**Caso Arup (2024):** un empleado de finanzas de la oficina de Hong Kong de Arup, una firma de ingeniería y diseño, participó en una videollamada con el supuesto director financiero y otros colegas. Todos eran deepfakes. Al principio dudó, pero terminó haciendo 15 transferencias por 200 millones de dólares de Hong Kong (unos 25 millones de dólares estadounidenses). La empresa confirmó que se usaron voces e imágenes falsas. (Fortune, caso Arup)"
+     "t": "**Caso Arup (2024):** un empleado de finanzas de la oficina de Hong Kong de Arup, una firma de ingeniería y diseño, participó en una videollamada con el supuesto director financiero y otros colegas. Todos eran deepfakes. Al principio dudó, pero terminó haciendo 15 transferencias por 200 millones de dólares de Hong Kong (unos 25 millones de dólares estadounidenses). La empresa confirmó que se usaron voces e imágenes falsas. (Prakash, 2024)"
     },
     {
-     "t": "**En Uruguay:** circularon videos hechos con IA con la imagen del presidente Yamandú Orsi (2025), del presidente del BCU (2024) y de la ministra Fernanda Cardona, a quien hicieron \"promocionar\" un programa de inversión de UTE que no existe (2026). (Ministerio del Interior, video falso de Orsi; Banco Central del Uruguay; MIEM, video falso de la ministra)"
+     "t": "**En Uruguay:** circularon videos hechos con IA con la imagen del presidente Yamandú Orsi (2025), del presidente del BCU (2024) y de la ministra Fernanda Cardona, a quien hicieron \"promocionar\" un programa de inversión de UTE que no existe (2026). (Montevideo Portal, 2025; Montevideo Portal, 2024a; Montevideo Portal, 2026)"
     },
     {
-     "t": "Algunas señales: manos, dientes u ojos raros, sombras incorrectas, retrasos o movimientos poco naturales, y un tono o unas palabras que no son los de esa persona. (FBI, alerta sobre fraude con IA) En una videollamada, podés pedirle a la persona que gire la cabeza: la imagen suele deformarse. (Fortune, caso Arup)"
+     "t": "Algunas señales: manos, dientes u ojos raros, sombras incorrectas, retrasos o movimientos poco naturales, y un tono o unas palabras que no son los de esa persona. (FBI, 2024) En una videollamada, podés pedirle a la persona que gire la cabeza: la imagen suele deformarse. (Prakash, 2024)"
     },
     {
      "t": "**Cuidado:** las señales cada vez son más difíciles de ver. La defensa más fuerte no es detectar el deepfake, sino **verificar por otro canal** (M7.1c)."
@@ -4196,14 +4380,14 @@ window.CONTENIDO = {
    ],
    "ejemplo": {
     "F": "recibís un audio de WhatsApp con la voz de la directora: \"Estoy en una reunión, no puedo hablar. Necesito que hoy pagues esta factura urgente a este proveedor nuevo\". Voz conocida + urgencia + cambio de procedimiento = parar y verificar.",
-    "C": "en redes ves un video de una autoridad recomendando una plataforma de inversión con ganancias garantizadas. El BCU recuerda que sus autoridades nunca hacen recomendaciones sobre mecanismos de inversión. (Banco Central del Uruguay)"
+    "C": "en redes ves un video de una autoridad recomendando una plataforma de inversión con ganancias garantizadas. El BCU recuerda que sus autoridades nunca hacen recomendaciones sobre mecanismos de inversión. (Montevideo Portal, 2024a)"
    },
    "preguntas": [
     {
      "flags": [
       "S"
      ],
-     "expl": "dudó al principio, pero ver y escuchar a personas conocidas disipó sus dudas. Fuente: Fortune, caso Arup.",
+     "expl": "dudó al principio, pero ver y escuchar a personas conocidas disipó sus dudas. Fuente: Prakash, 2024.",
      "tipo": "mc",
      "texto": "¿Qué convenció al empleado de Arup de hacer las transferencias?",
      "opciones": [
@@ -4223,7 +4407,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "el MIEM aclaró que el programa del video no existía y que la voz había sido alterada con IA. El Ministerio del Interior pide no entrar al enlace ni compartirlo. Fuentes: MIEM, video falso de la ministra; Ministerio del Interior, video falso de Orsi.",
+     "expl": "el MIEM aclaró que el programa del video no existía y que la voz había sido alterada con IA. El Ministerio del Interior pide no entrar al enlace ni compartirlo. Fuentes: Montevideo Portal, 2026; Montevideo Portal, 2025.",
      "tipo": "mc",
      "texto": "Un video muestra a una ministra recomendando un \"programa de inversión ciudadana\". ¿Qué hacés?",
      "opciones": [
@@ -4243,14 +4427,14 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "la clonación de voz puede imitar a un familiar con pocos segundos de audio. Fuente: FBI, alerta sobre fraude con IA.",
+     "expl": "la clonación de voz puede imitar a un familiar con pocos segundos de audio. Fuente: FBI, 2024.",
      "tipo": "vf",
      "texto": "Verdadero o falso: si la voz suena exactamente como la de un familiar, la llamada es auténtica.",
      "ok": false
     },
     {
      "flags": [],
-     "expl": "al girar, la cara generada suele deformarse. Aun así, lo más seguro es verificar por otro canal. Fuente: Fortune, caso Arup.",
+     "expl": "al girar, la cara generada suele deformarse. Aun así, lo más seguro es verificar por otro canal. Fuente: Prakash, 2024.",
      "tipo": "mc",
      "texto": "¿Qué podés pedir en una videollamada para detectar un posible deepfake?",
      "opciones": [
@@ -4284,29 +4468,36 @@ window.CONTENIDO = {
     "texto": "completá: \"La mejor defensa ante un deepfake no es detectarlo, es ______ por otro canal.\"",
     "resp": "verificar",
     "nota": ""
-   }
+   },
+   "fuentes": [
+    "IC3",
+    "ARUP",
+    "ORSI",
+    "BCU",
+    "CARD"
+   ]
   },
   "M7.1c": {
    "id": "M7.1c",
    "titulo": "Verificar por un segundo canal",
    "explicacion": [
     {
-     "t": "La consigna de la campaña de Interpol, a la que se sumó Uruguay, resume el hábito: **\"Espera. Verifica. No caigas en la trampa\"**. (Ministerio del Interior, campaña Deepfake)"
+     "t": "La consigna de la campaña de Interpol, a la que se sumó Uruguay, resume el hábito: **\"Espera. Verifica. No caigas en la trampa\"**. (Ministerio del Interior, 2026a)"
     },
     {
-     "t": "**Segundo canal:** cortá la llamada o no respondas el mensaje. Contactá a la persona o la institución por un medio que ya conocías: su número agendado, el teléfono oficial del banco, el sitio web escrito a mano. (Ministerio del Interior, campaña Deepfake; FBI, alerta sobre fraude con IA; AGESIC, ¿Qué es el phishing?)"
+     "t": "**Segundo canal:** cortá la llamada o no respondas el mensaje. Contactá a la persona o la institución por un medio que ya conocías: su número agendado, el teléfono oficial del banco, el sitio web escrito a mano. (Ministerio del Interior, 2026a; FBI, 2024; Agesic, 2026)"
     },
     {
-     "t": "**Palabra clave:** acordá con tu familia una palabra o frase secreta para confirmar identidades en una emergencia. (Ministerio del Interior, campaña Deepfake; FBI, alerta sobre fraude con IA)"
+     "t": "**Palabra clave:** acordá con tu familia una palabra o frase secreta para confirmar identidades en una emergencia. (Ministerio del Interior, 2026a; FBI, 2024)"
     },
     {
-     "t": "**Señales para frenar:** contacto que no pediste, urgencia, presión emocional, pedido de secreto, pagos por transferencia, criptomonedas o tarjetas de regalo, y alguien que quiere sacar la conversación de los canales oficiales. (Ministerio del Interior, campaña Deepfake)"
+     "t": "**Señales para frenar:** contacto que no pediste, urgencia, presión emocional, pedido de secreto, pagos por transferencia, criptomonedas o tarjetas de regalo, y alguien que quiere sacar la conversación de los canales oficiales. (Ministerio del Interior, 2026a)"
     },
     {
-     "t": "**En las organizaciones:** verificar en varios pasos las transacciones, con confirmación presencial para sumas grandes, y capacitar al personal sobre deepfakes e ingeniería social. (Ministerio del Interior, campaña Deepfake)"
+     "t": "**En las organizaciones:** verificar en varios pasos las transacciones, con confirmación presencial para sumas grandes, y capacitar al personal sobre deepfakes e ingeniería social. (Ministerio del Interior, 2026a)"
     },
     {
-     "t": "Hablar con alguien de confianza antes de decidir también es un segundo canal. (Ministerio del Interior, prevención de estafas; Ministerio del Interior, campaña Deepfake)"
+     "t": "Hablar con alguien de confianza antes de decidir también es un segundo canal. (Ministerio del Interior, 2025a; Ministerio del Interior, 2026a)"
     }
    ],
    "ejemplo": {
@@ -4318,7 +4509,7 @@ window.CONTENIDO = {
      "flags": [
       "S"
      ],
-     "expl": "verificar cortando y llamando a un número conocido es la recomendación del Ministerio del Interior y del FBI. Fuentes: Ministerio del Interior, campaña Deepfake; FBI, alerta sobre fraude con IA.",
+     "expl": "verificar cortando y llamando a un número conocido es la recomendación del Ministerio del Interior y del FBI. Fuentes: Ministerio del Interior, 2026a; FBI, 2024.",
      "tipo": "mc",
      "texto": "Te llama alguien del \"banco\" diciendo que detectaron un movimiento raro y te pide confirmar tus datos. ¿Qué es lo más seguro?",
      "opciones": [
@@ -4338,7 +4529,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "un clon de voz puede sonar igual, pero no conoce la palabra clave. Fuentes: Ministerio del Interior, campaña Deepfake; FBI, alerta sobre fraude con IA.",
+     "expl": "un clon de voz puede sonar igual, pero no conoce la palabra clave. Fuentes: Ministerio del Interior, 2026a; FBI, 2024.",
      "tipo": "mc",
      "texto": "¿Para qué sirve acordar una palabra clave con la familia?",
      "opciones": [
@@ -4358,7 +4549,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "\"Espera. Verifica. No caigas en la trampa\". Fuente: Ministerio del Interior, campaña Deepfake.",
+     "expl": "\"Espera. Verifica. No caigas en la trampa\". Fuente: Ministerio del Interior, 2026a.",
      "tipo": "orden",
      "texto": "Ordená los pasos ante un pedido urgente.",
      "items": [
@@ -4369,7 +4560,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "el Ministerio del Interior y el FBI incluyen estos medios de pago entre las señales típicas de estafa. Fuentes: Ministerio del Interior, campaña Deepfake; FBI, alerta sobre fraude con IA.",
+     "expl": "el Ministerio del Interior y el FBI incluyen estos medios de pago entre las señales típicas de estafa. Fuentes: Ministerio del Interior, 2026a; FBI, 2024.",
      "tipo": "vf",
      "texto": "Verdadero o falso: si te piden pagar con tarjetas de regalo o criptomonedas, es una señal de alerta.",
      "ok": true
@@ -4390,7 +4581,13 @@ window.CONTENIDO = {
     "texto": "completá la consigna: \"Espera. ______. No caigas en la trampa.\"",
     "resp": "Verifica",
     "nota": ""
-   }
+   },
+   "fuentes": [
+    "MI-DF",
+    "IC3",
+    "AG-PH",
+    "MI-PREV"
+   ]
   },
   "M7.1d": {
    "id": "M7.1d",
@@ -4400,30 +4597,30 @@ window.CONTENIDO = {
      "t": "**Actuá rápido y sin vergüenza:** a cualquiera le puede pasar, y el tiempo importa."
     },
     {
-     "t": "**Si diste una contraseña:** cambiala en el servicio que imitaron y activá el doble factor de autenticación. Avisá a la organización que suplantaron. (AGESIC, ¿Qué es el phishing?)"
+     "t": "**Si diste una contraseña:** cambiala en el servicio que imitaron y activá el doble factor de autenticación. Avisá a la organización que suplantaron. (Agesic, 2026)"
     },
     {
-     "t": "**Si pagaste:** comunicate con tu banco lo antes posible. (Ministerio del Interior, campaña Deepfake)"
+     "t": "**Si pagaste:** comunicate con tu banco lo antes posible. (Ministerio del Interior, 2026a)"
     },
     {
-     "t": "**Si dudás de un mensaje antes de actuar:** consultá a **Verificá**, el servicio del Ministerio del Interior: WhatsApp 098 111 911 o verifica@minterior.gub.uy, las 24 horas. Ellos contactan a la fuente oficial para confirmar. No es un canal de denuncias. (Ministerio del Interior, Verificá)"
+     "t": "**Si dudás de un mensaje antes de actuar:** consultá a **Verificá**, el servicio del Ministerio del Interior: WhatsApp 098 111 911 o verifica@minterior.gub.uy, las 24 horas. Ellos contactan a la fuente oficial para confirmar. No es un canal de denuncias. (Ministerio del Interior, 2025b)"
     },
     {
-     "t": "**Si fuiste víctima de una estafa (personas):** denunciá en la seccional de tu barrio, al 0800 5000 o en línea en https://denuncia.minterior.gub.uy/. (Ministerio del Interior, prevención de estafas; Ministerio del Interior, campaña Deepfake; Ministerio del Interior, Verificá)"
+     "t": "**Si fuiste víctima de una estafa (personas):** denunciá en la seccional de tu barrio, al 0800 5000 o en línea en https://denuncia.minterior.gub.uy/. (Ministerio del Interior, 2025a; Ministerio del Interior, 2026a; Ministerio del Interior, 2025b)"
     },
     {
      "t": "**Si pasó en tu organización (incidente de seguridad):**",
      "sub": [
       "Avisá al equipo de informática o de seguridad de tu organización.",
-      "Reportalo al **CERTuy** de inmediato y con la mayor cantidad de datos posible: formulario de contacto de su sitio, correo cert@cert.uy o teléfono (+598) 150 2378, las 24 horas. (CERTuy, contacto)",
-      "Los sectores críticos tienen la obligación de reportar dentro de las 24 horas siguientes a detectar el incidente (Ley 20.212, art. 78). (CERTuy, cómo reportar un incidente)"
+      "Reportalo al **CERTuy** de inmediato y con la mayor cantidad de datos posible: formulario de contacto de su sitio, correo cert@cert.uy o teléfono (+598) 150 2378, las 24 horas. (CERTuy, s. f.)",
+      "Los sectores críticos tienen la obligación de reportar dentro de las 24 horas siguientes a detectar el incidente (Ley 20.212, art. 78). (CERTuy, 2026)"
      ]
     },
     {
-     "t": "**No borres nada:** conservá los mensajes y el equipo tal como estaban, salvo medidas urgentes, para no alterar la evidencia. (CERTuy, cómo reportar un incidente)"
+     "t": "**No borres nada:** conservá los mensajes y el equipo tal como estaban, salvo medidas urgentes, para no alterar la evidencia. (CERTuy, 2026)"
     },
     {
-     "t": "**Si se afectaron datos personales:** se denuncia ante la URCDP en un plazo de 72 horas (Decreto 64/020). (CERTuy, cómo reportar un incidente)"
+     "t": "**Si se afectaron datos personales:** se denuncia ante la URCDP en un plazo de 72 horas (Decreto 64/020). (CERTuy, 2026)"
     }
    ],
    "ejemplo": {
@@ -4435,7 +4632,7 @@ window.CONTENIDO = {
      "flags": [
       "S"
      ],
-     "expl": "es la primera recomendación de AGESIC si fuiste víctima de phishing. Fuente: AGESIC, ¿Qué es el phishing?.",
+     "expl": "es la primera recomendación de AGESIC si fuiste víctima de phishing. Fuente: Agesic, 2026.",
      "tipo": "mc",
      "texto": "Pusiste tu contraseña en un sitio falso. ¿Qué hacés primero?",
      "opciones": [
@@ -4457,7 +4654,7 @@ window.CONTENIDO = {
      "flags": [
       "F"
      ],
-     "expl": "el CERTuy es el Centro Nacional de Respuesta a Incidentes de Seguridad Informática y recibe reportes las 24 horas. Fuente: CERTuy, cómo reportar un incidente.",
+     "expl": "el CERTuy es el Centro Nacional de Respuesta a Incidentes de Seguridad Informática y recibe reportes las 24 horas. Fuente: CERTuy, 2026.",
      "tipo": "mc",
      "texto": "En tu organización detectan un incidente de seguridad. ¿A qué organismo nacional se reporta?",
      "opciones": [
@@ -4477,7 +4674,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "el CERTuy pide no alterar la evidencia y conservar el sistema tal como estaba, salvo medidas urgentes. Fuente: CERTuy, cómo reportar un incidente.",
+     "expl": "el CERTuy pide no alterar la evidencia y conservar el sistema tal como estaba, salvo medidas urgentes. Fuente: CERTuy, 2026.",
      "tipo": "vf",
      "texto": "Verdadero o falso: después de un incidente, lo mejor es borrar todo para que no se propague.",
      "ok": false
@@ -4486,7 +4683,7 @@ window.CONTENIDO = {
      "flags": [
       "C"
      ],
-     "expl": "son los canales que indica el Ministerio del Interior. Fuentes: Ministerio del Interior, prevención de estafas; Ministerio del Interior, campaña Deepfake.",
+     "expl": "son los canales que indica el Ministerio del Interior. Fuentes: Ministerio del Interior, 2025a; Ministerio del Interior, 2026a.",
      "tipo": "mc",
      "texto": "Fuiste víctima de una estafa por WhatsApp. ¿Dónde podés denunciar?",
      "opciones": [
@@ -4520,7 +4717,15 @@ window.CONTENIDO = {
     "texto": "completá: \"Si pagaste por error, llamá a tu ______ lo antes posible.\"",
     "resp": "banco",
     "nota": ""
-   }
+   },
+   "fuentes": [
+    "AG-PH",
+    "MI-DF",
+    "VERIF",
+    "MI-PREV",
+    "CERT-C",
+    "CERT"
+   ]
   }
  },
  "misiones": {
@@ -4560,7 +4765,7 @@ window.CONTENIDO = {
      "ruta": null,
      "t": "Un termostato mecánico que corta la calefacción cuando el metal se dilata",
      "caja": "no",
-     "expl": "Funciona por un principio físico, sin datos ni aprendizaje (Narayanan y Kapoor, AI Snake Oil, cap. 1)."
+     "expl": "Funciona por un principio físico, sin datos ni aprendizaje (Narayanan y Kapoor, 2024, cap. 1)."
     },
     {
      "id": "2",
@@ -4574,14 +4779,14 @@ window.CONTENIDO = {
      "ruta": null,
      "t": "El filtro de spam del correo",
      "caja": "clasifica",
-     "expl": "Aprendió de muchos correos clasificados a separar spam de correo útil. Es IA \"invisible\" (Narayanan y Kapoor, AI Snake Oil, cap. 1)."
+     "expl": "Aprendió de muchos correos clasificados a separar spam de correo útil. Es IA \"invisible\" (Narayanan y Kapoor, 2024, cap. 1)."
     },
     {
      "id": "4",
      "ruta": null,
      "t": "El desbloqueo del celular con tu cara",
      "caja": "reconoce",
-     "expl": "Reconocimiento facial: compara tu cara con la registrada (Narayanan y Kapoor, AI Snake Oil, cap. 1)."
+     "expl": "Reconocimiento facial: compara tu cara con la registrada (Narayanan y Kapoor, 2024, cap. 1)."
     },
     {
      "id": "5",
@@ -4595,7 +4800,7 @@ window.CONTENIDO = {
      "ruta": null,
      "t": "Un programa que crea una ilustración a partir de una descripción",
      "caja": "genera",
-     "expl": "Generador de imágenes (Narayanan y Kapoor, AI Snake Oil, cap. 1; Prince, Understanding Deep Learning, 1.1.5)."
+     "expl": "Generador de imágenes (Narayanan y Kapoor, 2024, cap. 1; Prince, 2023, 1.1.5)."
     },
     {
      "id": "7",
@@ -4609,14 +4814,14 @@ window.CONTENIDO = {
      "ruta": null,
      "t": "El traductor automático",
      "caja": "genera",
-     "expl": "Produce un texto nuevo en otro idioma. Prince lo trata como una tarea de salida estructurada (Prince, Understanding Deep Learning, 1.1.5)."
+     "expl": "Produce un texto nuevo en otro idioma. Prince lo trata como una tarea de salida estructurada (Prince, 2023, 1.1.5)."
     },
     {
      "id": "9",
      "ruta": null,
      "t": "Un asistente que pasa a texto el audio de una reunión",
      "caja": "reconoce",
-     "expl": "Reconocimiento de voz, alimentado por aprendizaje profundo (Prince, Understanding Deep Learning, cap. 1)."
+     "expl": "Reconocimiento de voz, alimentado por aprendizaje profundo (Prince, 2023, cap. 1)."
     },
     {
      "id": "10",
@@ -4637,7 +4842,7 @@ window.CONTENIDO = {
      "ruta": "F",
      "t": "Un sistema que sugiere a qué oficina derivar un expediente según su texto",
      "caja": "clasifica",
-     "expl": "Infiere el tema a partir del texto y recomienda (Estrategia Nacional de IA de Uruguay, definición)."
+     "expl": "Infiere el tema a partir del texto y recomienda (Agesic, 2024, definición)."
     },
     {
      "id": "13F",
@@ -4693,8 +4898,13 @@ window.CONTENIDO = {
      "ruta": "C",
      "t": "La app de fotos que junta automáticamente las fotos de cada persona",
      "caja": "reconoce",
-     "expl": "Reconocimiento facial que agrupa imágenes (Narayanan y Kapoor, AI Snake Oil, cap. 1)."
+     "expl": "Reconocimiento facial que agrupa imágenes (Narayanan y Kapoor, 2024, cap. 1)."
     }
+   ],
+   "fuentes": [
+    "ASO",
+    "PRI",
+    "ENIA"
    ]
   },
   "M2-mision": {
@@ -4743,70 +4953,70 @@ window.CONTENIDO = {
      "ruta": null,
      "t": "Una consulta con el nombre, la cédula y la dirección de una persona",
      "caja": "anon",
-     "expl": "Son datos personales: cambialos por términos genéricos antes de pedir ayuda (Ley 18.331, art. 4; Guía de IA generativa para empleados públicos)."
+     "expl": "Son datos personales: cambialos por términos genéricos antes de pedir ayuda (Ley N.º 18.331, 2008, art. 4; Asociación Española… Contratación Pública, 2024)."
     },
     {
      "id": "4",
      "ruta": null,
      "t": "La historia clínica de un familiar, para que la explique",
      "caja": "no",
-     "expl": "Es un dato sensible de salud de otra persona (Ley 18.331, art. 4). Preguntá por los términos que no entendés, sin datos que la identifiquen."
+     "expl": "Es un dato sensible de salud de otra persona (Ley N.º 18.331, 2008, art. 4). Preguntá por los términos que no entendés, sin datos que la identifiquen."
     },
     {
      "id": "5",
      "ruta": null,
      "t": "Una contraseña o un código de verificación, \"para que el asistente configure la cuenta\"",
      "caja": "no",
-     "expl": "Nadie debe pedirte contraseñas ni códigos, tampoco una herramienta (AGESIC, ¿Qué es el phishing?, M7.1)."
+     "expl": "Nadie debe pedirte contraseñas ni códigos, tampoco una herramienta (Agesic, 2026, M7.1)."
     },
     {
      "id": "6",
      "ruta": null,
      "t": "Una pregunta general: \"¿Cómo se estructura un informe técnico?\"",
      "caja": "si",
-     "expl": "Es una consulta genérica: la forma más segura de pedir ayuda (Guía de IA generativa para empleados públicos)."
+     "expl": "Es una consulta genérica: la forma más segura de pedir ayuda (Asociación Española… Contratación Pública, 2024)."
     },
     {
      "id": "7F",
      "ruta": "F",
      "t": "El expediente de una licencia de obra con el nombre del solicitante y la dirección",
      "caja": "anon",
-     "expl": "Cambiá los datos por términos genéricos: \"expediente de licencia de obra en zona residencial\" (Guía de IA generativa para empleados públicos)."
+     "expl": "Cambiá los datos por términos genéricos: \"expediente de licencia de obra en zona residencial\" (Asociación Española… Contratación Pública, 2024)."
     },
     {
      "id": "8F",
      "ruta": "F",
      "t": "Un pliego con el nombre del proveedor actual y el precio del contrato vigente",
      "caja": "anon",
-     "expl": "Pedí la estructura del pliego con especificaciones genéricas, sin proveedores ni precios (Guía de IA generativa para empleados públicos)."
+     "expl": "Pedí la estructura del pliego con especificaciones genéricas, sin proveedores ni precios (Asociación Española… Contratación Pública, 2024)."
     },
     {
      "id": "9F",
      "ruta": "F",
      "t": "La lista de beneficiarios de un programa social, con sus cédulas",
      "caja": "no",
-     "expl": "Son datos personales que conocés por tu trabajo: tenés deber de secreto (Ley 18.331, art. 11)."
+     "expl": "Son datos personales que conocés por tu trabajo: tenés deber de secreto (Ley N.º 18.331, 2008, art. 11)."
     },
     {
      "id": "10F",
      "ruta": "F",
      "t": "Un informe interno, no publicado, sobre una investigación administrativa en curso",
      "caja": "no",
-     "expl": "Es información oficial no publicada. La regla de referencia es no cargarla en herramientas públicas (Guía de IA del gobierno británico)."
+     "expl": "Es información oficial no publicada. La regla de referencia es no cargarla en herramientas públicas (Government Digital Service, 2025)."
     },
     {
      "id": "11F",
      "ruta": "F",
      "t": "\"¿Cuál es la estructura recomendada para responder un recurso administrativo?\"",
      "caja": "si",
-     "expl": "Es una consulta genérica, sin datos del caso (Guía de IA generativa para empleados públicos)."
+     "expl": "Es una consulta genérica, sin datos del caso (Asociación Española… Contratación Pública, 2024)."
     },
     {
      "id": "12F",
      "ruta": "F",
      "t": "La grabación de una reunión de trabajo, para que una app externa la transcriba",
      "caja": "no",
-     "expl": "Las herramientas externas de transcripción suben la grabación a otro servicio y pueden filtrar información (Guía de IA del gobierno británico)."
+     "expl": "Las herramientas externas de transcripción suben la grabación a otro servicio y pueden filtrar información (Government Digital Service, 2025)."
     },
     {
      "id": "7C",
@@ -4827,14 +5037,14 @@ window.CONTENIDO = {
      "ruta": "C",
      "t": "Un conflicto con tu vecino, con su nombre y su dirección",
      "caja": "anon",
-     "expl": "Contá la situación sin datos que identifiquen a la otra persona (Guía de IA generativa para empleados públicos)."
+     "expl": "Contá la situación sin datos que identifiquen a la otra persona (Asociación Española… Contratación Pública, 2024)."
     },
     {
      "id": "10C",
      "ruta": "C",
      "t": "Los resultados de tus análisis médicos",
      "caja": "no",
-     "expl": "Son tus datos y decidís vos, pero son datos de salud: en una herramienta pública perdés el control sobre ellos (Ley 18.331, art. 4; Guía de IA del gobierno británico)."
+     "expl": "Son tus datos y decidís vos, pero son datos de salud: en una herramienta pública perdés el control sobre ellos (Ley N.º 18.331, 2008, art. 4; Government Digital Service, 2025)."
     },
     {
      "id": "11C",
@@ -4850,6 +5060,12 @@ window.CONTENIDO = {
      "caja": "si",
      "expl": "Es un texto público."
     }
+   ],
+   "fuentes": [
+    "LEY",
+    "GUIA-CP",
+    "AG-PH",
+    "UKPB"
    ]
   },
   "M3-mision": {
@@ -4888,127 +5104,140 @@ window.CONTENIDO = {
      "ruta": null,
      "t": "Un sistema de detección de fraude usa la nacionalidad de las personas como factor de riesgo",
      "caja": "equidad",
-     "expl": "Es el caso de las asignaciones para cuidado infantil en Países Bajos: la nacionalidad llevó a perfilamiento discriminatorio (Amnistía Internacional)."
+     "expl": "Es el caso de las asignaciones para cuidado infantil en Países Bajos: la nacionalidad llevó a perfilamiento discriminatorio (Amnistía Internacional, 2021)."
     },
     {
      "id": "2",
      "ruta": null,
      "t": "Las personas acusadas de fraude preguntan qué dato estaba mal y el organismo se niega a explicarlo",
      "caja": "transparencia",
-     "expl": "Sin explicación, nadie puede defenderse ni corregir errores. También pasó en Países Bajos (Amnistía Internacional)."
+     "expl": "Sin explicación, nadie puede defenderse ni corregir errores. También pasó en Países Bajos (Amnistía Internacional, 2021)."
     },
     {
      "id": "3",
      "ruta": null,
      "t": "Un tribunal concluye que no se puede saber qué datos llevan a marcar a alguien como \"de riesgo\"",
      "caja": "transparencia",
-     "expl": "Fue el centro del fallo sobre SyRI: la ley no era suficientemente transparente ni verificable (Tribunal de La Haya, fallo SyRI)."
+     "expl": "Fue el centro del fallo sobre SyRI: la ley no era suficientemente transparente ni verificable (Rechtbank Den Haag, 2020)."
     },
     {
      "id": "4",
      "ruta": null,
      "t": "Un sistema cruza datos de muchos organismos sobre barrios enteros, más allá de lo necesario para el fin",
      "caja": "datos",
-     "expl": "Va contra la limitación de la finalidad y la minimización de datos (Tribunal de La Haya, fallo SyRI; Ley 18.331, arts. 7 y 8)."
+     "expl": "Va contra la limitación de la finalidad y la minimización de datos (Rechtbank Den Haag, 2020; Ley N.º 18.331, 2008, arts. 7 y 8)."
     },
     {
      "id": "5",
      "ruta": null,
      "t": "Un equipo acepta todas las recomendaciones del sistema sin revisarlas porque \"casi nunca se equivoca\"",
      "caja": "supervision",
-     "expl": "Es \"dormirse al volante\": la supervisión deja de ser real (Mollick, Co-Intelligence, cap. 6; Estrategia Nacional de IA de Uruguay, principio 4)."
+     "expl": "Es \"dormirse al volante\": la supervisión deja de ser real (Mollick, 2024, cap. 6; Agesic, 2024, principio 4)."
     },
     {
      "id": "6",
      "ruta": null,
      "t": "Un modelo de contratación no usa el género, pero sí variables muy relacionadas con él, y termina descartando más mujeres",
      "caja": "equidad",
-     "expl": "Discriminación indirecta por variables sustitutas (Barocas, Hardt y Narayanan)."
+     "expl": "Discriminación indirecta por variables sustitutas (Barocas et al., 2023)."
     },
     {
      "id": "7F",
      "ruta": "F",
      "t": "Un programa calcula deudas de beneficiarios con un promedio de ingresos que no corresponde a la ley",
      "caja": "supervision",
-     "expl": "En Robodebt, los controles no frenaron un sistema que producía resultados inexactos (Comisión Real sobre Robodebt). También afecta la legalidad."
+     "expl": "En Robodebt, los controles no frenaron un sistema que producía resultados inexactos (Australian Prudential Regulation Authority, 2024). También afecta la legalidad."
     },
     {
      "id": "8F",
      "ruta": "F",
      "t": "Un organismo usa un puntaje automático para negar un beneficio y no ofrece forma de impugnar",
      "caja": "transparencia",
-     "expl": "La Ley 18.331 reconoce el derecho a impugnar y a conocer los criterios de valoración (Ley 18.331, art. 16)."
+     "expl": "La Ley 18.331 reconoce el derecho a impugnar y a conocer los criterios de valoración (Ley N.º 18.331, 2008, art. 16)."
     },
     {
      "id": "9F",
      "ruta": "F",
      "t": "Para entrenar un modelo, un organismo reutiliza datos de salud recogidos para otro trámite, sin evaluar si es compatible",
      "caja": "datos",
-     "expl": "El principio de finalidad no permite usos incompatibles con el original (Ley 18.331, art. 8)."
+     "expl": "El principio de finalidad no permite usos incompatibles con el original (Ley N.º 18.331, 2008, art. 8)."
     },
     {
      "id": "10F",
      "ruta": "F",
      "t": "Un modelo para priorizar inspecciones aprende de diez años de inspecciones concentradas en los mismos barrios",
      "caja": "equidad",
-     "expl": "Los datos del pasado arrastran decisiones pasadas (Barocas, Hardt y Narayanan)."
+     "expl": "Los datos del pasado arrastran decisiones pasadas (Barocas et al., 2023)."
     },
     {
      "id": "11F",
      "ruta": "F",
      "t": "Nadie en el organismo sabe quién es responsable del sistema ni cómo se audita",
      "caja": "supervision",
-     "expl": "La Estrategia pide definir responsables y sistemas auditables (Estrategia Nacional de IA de Uruguay, principio 7)."
+     "expl": "La Estrategia pide definir responsables y sistemas auditables (Agesic, 2024, principio 7)."
     },
     {
      "id": "12F",
      "ruta": "F",
      "t": "Un chat de atención responde como si fuera una persona y nunca avisa que es automático",
      "caja": "transparencia",
-     "expl": "Las personas tienen derecho a saber cuándo interactúan con IA (Recomendación de la OCDE sobre IA, 1.3; Estrategia Nacional de IA de Uruguay, principio 6)."
+     "expl": "Las personas tienen derecho a saber cuándo interactúan con IA (OCDE, 2024, 1.3; Agesic, 2024, principio 6)."
     },
     {
      "id": "7C",
      "ruta": "C",
      "t": "Un modelo ajusta las notas de un examen y, tras las quejas, las autoridades deciden volver a las notas de los docentes",
      "caja": "supervision",
-     "expl": "En el Reino Unido, en 2020, el regulador dio marcha atrás y priorizó el criterio de los docentes (Ofqual (regulador británico))."
+     "expl": "En el Reino Unido, en 2020, el regulador dio marcha atrás y priorizó el criterio de los docentes (Tes, 2020)."
     },
     {
      "id": "8C",
      "ruta": "C",
      "t": "Una aseguradora sube mucho las tarifas a personas mayores porque el modelo detectó que comparan menos precios",
      "caja": "equidad",
-     "expl": "El regulador de Maryland rechazó el modelo por discriminatorio (Narayanan y Kapoor, AI Snake Oil, cap. 1)."
+     "expl": "El regulador de Maryland rechazó el modelo por discriminatorio (Narayanan y Kapoor, 2024, cap. 1)."
     },
     {
      "id": "9C",
      "ruta": "C",
      "t": "Un comercio te rechaza un crédito por una \"evaluación automática\" y no te dice en qué se basó",
      "caja": "transparencia",
-     "expl": "Tenés derecho a conocer los criterios de valoración e impugnar (Ley 18.331, art. 16)."
+     "expl": "Tenés derecho a conocer los criterios de valoración e impugnar (Ley N.º 18.331, 2008, art. 16)."
     },
     {
      "id": "10C",
      "ruta": "C",
      "t": "Una app municipal pide tu ubicación permanente aunque solo la necesita para un trámite puntual",
      "caja": "datos",
-     "expl": "Los datos tienen que ser adecuados y no excesivos para el fin (Ley 18.331, art. 7)."
+     "expl": "Los datos tienen que ser adecuados y no excesivos para el fin (Ley N.º 18.331, 2008, art. 7)."
     },
     {
      "id": "11C",
      "ruta": "C",
      "t": "Un sistema de salud prioriza pacientes según cuánto se gastó antes en ellos, y perjudica a un grupo que históricamente recibió menos atención",
      "caja": "equidad",
-     "expl": "El objetivo elegido (el gasto) no representaba la necesidad real (Barocas, Hardt y Narayanan)."
+     "expl": "El objetivo elegido (el gasto) no representaba la necesidad real (Barocas et al., 2023)."
     },
     {
      "id": "12C",
      "ruta": "C",
      "t": "Un sistema decide automáticamente cortar un servicio básico y nadie puede revisar el caso",
      "caja": "supervision",
-     "expl": "Las decisiones de impacto difícil de revertir requieren decisión humana final (Recomendación de la UNESCO, párr. 26)."
+     "expl": "Las decisiones de impacto difícil de revertir requieren decisión humana final (UNESCO, 2022, párr. 26)."
     }
+   ],
+   "fuentes": [
+    "AMN",
+    "SYRI",
+    "LEY",
+    "MOL",
+    "ENIA",
+    "FAIR",
+    "ROBO",
+    "OCDE",
+    "OFQ",
+    "ASO",
+    "UNESCO"
    ]
   },
   "M7.1-mision": {
@@ -5028,7 +5257,7 @@ window.CONTENIDO = {
       "Hacer lo que pide, porque parece legítimo",
       "Responder en el mismo canal para preguntar si es real"
      ],
-     "expl": "Urgencia, pago pequeño y enlace inesperado (AGESIC, ¿Qué es el phishing?; Ministerio del Interior, campaña Deepfake)."
+     "expl": "Urgencia, pago pequeño y enlace inesperado (Agesic, 2026; Ministerio del Interior, 2026a)."
     },
     {
      "id": "2",
@@ -5040,7 +5269,7 @@ window.CONTENIDO = {
       "Hacer lo que pide, porque parece legítimo",
       "Responder en el mismo canal para preguntar si es real"
      ],
-     "expl": "Es la modalidad que alertó el Ministerio del Interior: ese código es el de tu cuenta (Ministerio del Interior, estafa por WhatsApp)."
+     "expl": "Es la modalidad que alertó el Ministerio del Interior: ese código es el de tu cuenta (Montevideo Portal, 2024b)."
     },
     {
      "id": "3",
@@ -5052,7 +5281,7 @@ window.CONTENIDO = {
       "Denunciarlo como estafa",
       "Bloquear el contacto sin leer más"
      ],
-     "expl": "No pide datos, no apura y no trae enlace. Aun así, el hábito es ir directo a la fuente (AGESIC, ¿Qué es el phishing?)."
+     "expl": "No pide datos, no apura y no trae enlace. Aun así, el hábito es ir directo a la fuente (Agesic, 2026)."
     },
     {
      "id": "4",
@@ -5064,7 +5293,7 @@ window.CONTENIDO = {
       "Hacer lo que pide, porque parece legítimo",
       "Responder en el mismo canal para preguntar si es real"
      ],
-     "expl": "Las autoridades del BCU nunca recomiendan mecanismos de inversión, y las ganancias garantizadas son una señal clásica (Banco Central del Uruguay; Ministerio del Interior, video falso de Orsi)."
+     "expl": "Las autoridades del BCU nunca recomiendan mecanismos de inversión, y las ganancias garantizadas son una señal clásica (Montevideo Portal, 2024a; Montevideo Portal, 2025)."
     },
     {
      "id": "5",
@@ -5076,7 +5305,7 @@ window.CONTENIDO = {
       "Hacer lo que pide, porque parece legítimo",
       "Responder en el mismo canal para preguntar si es real"
      ],
-     "expl": "Voz conocida, urgencia y pedido de secreto: puede ser una voz clonada (FBI, alerta sobre fraude con IA; Ministerio del Interior, campaña Deepfake)."
+     "expl": "Voz conocida, urgencia y pedido de secreto: puede ser una voz clonada (FBI, 2024; Ministerio del Interior, 2026a)."
     },
     {
      "id": "6",
@@ -5088,7 +5317,7 @@ window.CONTENIDO = {
       "Hacer lo que pide, porque parece legítimo",
       "Responder en el mismo canal para preguntar si es real"
      ],
-     "expl": "\"Nadie debe pedirte que reveles contraseñas, PIN, códigos de seguridad\" (AGESIC, ¿Qué es el phishing?)."
+     "expl": "\"Nadie debe pedirte que reveles contraseñas, PIN, códigos de seguridad\" (Agesic, 2026)."
     },
     {
      "id": "7F",
@@ -5100,7 +5329,7 @@ window.CONTENIDO = {
       "Hacer lo que pide, porque parece legítimo",
       "Responder en el mismo canal para preguntar si es real"
      ],
-     "expl": "Remitente que no coincide, urgencia y enlace. La buena redacción ya no prueba nada (FBI, alerta sobre fraude con IA; AGESIC, ¿Qué es el phishing?)."
+     "expl": "Remitente que no coincide, urgencia y enlace. La buena redacción ya no prueba nada (FBI, 2024; Agesic, 2026)."
     },
     {
      "id": "8F",
@@ -5112,7 +5341,7 @@ window.CONTENIDO = {
       "Hacer lo que pide, porque parece legítimo",
       "Responder en el mismo canal para preguntar si es real"
      ],
-     "expl": "Es el mismo patrón del caso Arup: urgencia, secreto y un cambio de procedimiento (Fortune, caso Arup; Ministerio del Interior, campaña Deepfake)."
+     "expl": "Es el mismo patrón del caso Arup: urgencia, secreto y un cambio de procedimiento (Prakash, 2024; Ministerio del Interior, 2026a)."
     },
     {
      "id": "9F",
@@ -5136,7 +5365,7 @@ window.CONTENIDO = {
       "Hacer lo que pide, porque parece legítimo",
       "Responder en el mismo canal para preguntar si es real"
      ],
-     "expl": "Un cambio de cuenta bancaria por correo es una de las estafas más comunes en organizaciones (Ministerio del Interior, campaña Deepfake: verificación en varios pasos)."
+     "expl": "Un cambio de cuenta bancaria por correo es una de las estafas más comunes en organizaciones (Ministerio del Interior, 2026a: verificación en varios pasos)."
     },
     {
      "id": "11F",
@@ -5148,7 +5377,7 @@ window.CONTENIDO = {
       "Hacer lo que pide, porque parece legítimo",
       "Responder en el mismo canal para preguntar si es real"
      ],
-     "expl": "Información oficial solo por canales institucionales verificados (Ministerio del Interior, video falso de Orsi)."
+     "expl": "Información oficial solo por canales institucionales verificados (Montevideo Portal, 2025)."
     },
     {
      "id": "12F",
@@ -5160,7 +5389,7 @@ window.CONTENIDO = {
       "Hacer lo que pide, porque parece legítimo",
       "Responder en el mismo canal para preguntar si es real"
      ],
-     "expl": "Los incidentes se gestionan con tu equipo de informática y se reportan al CERTuy por sus canales oficiales. Que te llamen pidiendo acceso remoto es una señal de alerta (CERTuy, cómo reportar un incidente)."
+     "expl": "Los incidentes se gestionan con tu equipo de informática y se reportan al CERTuy por sus canales oficiales. Que te llamen pidiendo acceso remoto es una señal de alerta (CERTuy, 2026)."
     },
     {
      "id": "7C",
@@ -5172,7 +5401,7 @@ window.CONTENIDO = {
       "Hacer lo que pide, porque parece legítimo",
       "Responder en el mismo canal para preguntar si es real"
      ],
-     "expl": "Número nuevo, urgencia y pedido de dinero (Ministerio del Interior, prevención de estafas; Ministerio del Interior, campaña Deepfake)."
+     "expl": "Número nuevo, urgencia y pedido de dinero (Ministerio del Interior, 2025a; Ministerio del Interior, 2026a)."
     },
     {
      "id": "8C",
@@ -5184,7 +5413,7 @@ window.CONTENIDO = {
       "Hacer lo que pide, porque parece legítimo",
       "Responder en el mismo canal para preguntar si es real"
      ],
-     "expl": "El FBI advierte sobre imágenes y videos de celebridades generados para promocionar productos falsos (FBI, alerta sobre fraude con IA)."
+     "expl": "El FBI advierte sobre imágenes y videos de celebridades generados para promocionar productos falsos (FBI, 2024)."
     },
     {
      "id": "9C",
@@ -5208,7 +5437,7 @@ window.CONTENIDO = {
       "Hacer lo que pide, porque parece legítimo",
       "Responder en el mismo canal para preguntar si es real"
      ],
-     "expl": "Relación virtual acelerada que intenta salir de las plataformas oficiales y termina pidiendo dinero (Ministerio del Interior, campaña Deepfake; FBI, alerta sobre fraude con IA)."
+     "expl": "Relación virtual acelerada que intenta salir de las plataformas oficiales y termina pidiendo dinero (Ministerio del Interior, 2026a; FBI, 2024)."
     },
     {
      "id": "11C",
@@ -5220,7 +5449,7 @@ window.CONTENIDO = {
       "Hacer lo que pide, porque parece legítimo",
       "Responder en el mismo canal para preguntar si es real"
      ],
-     "expl": "El código es el de tu WhatsApp, y la voz conocida puede venir de una cuenta robada o clonada (Ministerio del Interior, estafa por WhatsApp; FBI, alerta sobre fraude con IA)."
+     "expl": "El código es el de tu WhatsApp, y la voz conocida puede venir de una cuenta robada o clonada (Montevideo Portal, 2024b; FBI, 2024)."
     },
     {
      "id": "12C",
@@ -5232,10 +5461,188 @@ window.CONTENIDO = {
       "Hacer lo que pide, porque parece legítimo",
       "Responder en el mismo canal para preguntar si es real"
      ],
-     "expl": "El MIEM desmintió un programa así: el video tenía la voz alterada con IA (MIEM, video falso de la ministra)."
+     "expl": "El MIEM desmintió un programa así: el video tenía la voz alterada con IA (Montevideo Portal, 2026)."
     }
+   ],
+   "fuentes": [
+    "AG-PH",
+    "MI-DF",
+    "VISH",
+    "BCU",
+    "ORSI",
+    "IC3",
+    "ARUP",
+    "CERT",
+    "MI-PREV",
+    "CARD"
    ]
   }
  },
- "generado": "desde base-conocimiento/"
+ "generado": "desde base-conocimiento/",
+ "referencias": {
+  "ASO": {
+   "apa": "Narayanan, A. y Kapoor, S. (2024). *AI snake oil: What artificial intelligence can do, what it can't, and how to tell the difference*. Princeton University Press.",
+   "url": "https://press.princeton.edu/books/hardcover/9780691249131/ai-snake-oil"
+  },
+  "ENIA": {
+   "apa": "Agesic. (2024). *Estrategia Nacional de Inteligencia Artificial del Uruguay 2024–2030*.",
+   "url": "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/comunicacion/publicaciones/estrategia-nacional-inteligencia-artificial-uruguay-2024-2030"
+  },
+  "OCDE": {
+   "apa": "OCDE. (2024). *Recommendation of the Council on Artificial Intelligence* (OECD/LEGAL/0449).",
+   "url": "https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0449"
+  },
+  "TUR": {
+   "apa": "Turing, A. M. (1950). Computing machinery and intelligence. *Mind*, *59*(236), 433–460.",
+   "url": "https://doi.org/10.1093/mind/LIX.236.433"
+  },
+  "DART": {
+   "apa": "Dartmouth College. (s. f.). *Artificial intelligence (AI) coined at Dartmouth*. Consultado el 30 de noviembre de 2026.",
+   "url": "https://home.dartmouth.edu/about/artificial-intelligence-ai-coined-dartmouth"
+  },
+  "AI100": {
+   "apa": "One Hundred Year Study on Artificial Intelligence. (2016). *Artificial intelligence and life in 2030* (Apéndice I: A short history of AI). Stanford University.",
+   "url": "https://ai100.stanford.edu/2016-report/appendix-i-short-history-ai"
+  },
+  "PRI": {
+   "apa": "Prince, S. J. D. (2023). *Understanding deep learning*. MIT Press.",
+   "url": "https://udlbook.com"
+  },
+  "VAS": {
+   "apa": "Vaswani, A., Shazeer, N., Parmar, N., Uszkoreit, J., Jones, L., Gomez, A. N., Kaiser, Ł. y Polosukhin, I. (2017). *Attention is all you need*. arXiv.",
+   "url": "https://arxiv.org/abs/1706.03762"
+  },
+  "OCDE-AG": {
+   "apa": "Rendtorff-Smith, S., Corruble, V., Rossi, F., Aranda, L. y Sugimoto, K. (2026, 3 de marzo). *Can we create a clear understanding of what agentic AI is and does?* OECD.AI.",
+   "url": "https://oecd.ai/en/wonk/what-agentic-ai-is-and-does"
+  },
+  "OBS": {
+   "apa": "Agesic. (s. f.). *Inteligencia artificial en el Estado: casos de uso*. Consultado el 30 de noviembre de 2026.",
+   "url": "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/casos-de-uso-inteligencia-artificial"
+  },
+  "MOL": {
+   "apa": "Mollick, E. (2024). *Co-intelligence: Living and working with AI*. Portfolio.",
+   "url": "https://www.penguinrandomhouse.com/books/741805/co-intelligence-by-ethan-mollick"
+  },
+  "ANTH-CTX": {
+   "apa": "Anthropic. (s. f.-a). *Context windows* [Documentación]. Consultado el 30 de noviembre de 2026.",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/context-windows"
+  },
+  "GUIA-CP": {
+   "apa": "Asociación Española para el Estudio, Promoción y Desarrollo del Marco de Competencias Profesionales en Contratación Pública. (2024). *Guía práctica para el uso de la IA generativa por empleados públicos*. Universidad Carlos III de Madrid.",
+   "url": "https://www.uc3m.es/uc3m/media/uc3m/doc/archivo/doc_guia_uso_ia-generativa_empleados_publicos/guia-ia-generativa-empleados-publicos.pdf"
+  },
+  "UKPB": {
+   "apa": "Government Digital Service. (2025). *Artificial intelligence playbook for the UK Government*. GOV.UK.",
+   "url": "https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government/artificial-intelligence-playbook-for-the-uk-government-html"
+  },
+  "ANTH": {
+   "apa": "Anthropic. (s. f.-b). *Prompting best practices* [Documentación]. Consultado el 30 de noviembre de 2026.",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices"
+  },
+  "KAL": {
+   "apa": "Kalai, A. T., Nachum, O., Vempala, S. S. y Zhang, E. (2025). *Why language models hallucinate*. arXiv.",
+   "url": "https://arxiv.org/abs/2509.04664"
+  },
+  "WIN": {
+   "apa": "Wineburg, S. y McGrew, S. (2017). *Lateral reading: Reading less and learning more when evaluating digital information* (Documento de trabajo n.º 2017.A1). Stanford History Education Group.",
+   "url": "https://ssrn.com/abstract=3048994"
+  },
+  "LEY": {
+   "apa": "Ley N.º 18.331. Ley de protección de datos personales. (2008, 11 de agosto). Texto actualizado en IMPO.",
+   "url": "https://www.impo.com.uy/bases/leyes/18331-2008"
+  },
+  "USCO": {
+   "apa": "U.S. Copyright Office. (2025). *Copyright and artificial intelligence, Part 2: Copyrightability*.",
+   "url": "https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-2-Copyrightability-Report.pdf"
+  },
+  "AMN": {
+   "apa": "Amnistía Internacional. (2021). *Xenophobic machines: Discrimination through unregulated use of algorithms in the Dutch childcare benefits scandal* (EUR 35/4686/2021).",
+   "url": "https://www.amnesty.org/en/documents/eur35/4686/2021/en/"
+  },
+  "ROBO": {
+   "apa": "Australian Prudential Regulation Authority. (2024). *Robodebt Royal Commission: Overview of final report*.",
+   "url": "https://www.apra.gov.au/sites/default/files/2024-02/Robodebt%20Royal%20Commision%20-%20Overview%20of%20Final%20Report.pdf"
+  },
+  "OFQ": {
+   "apa": "Tes. (2020, 17 de agosto). In full: Ofqual's A-level and GCSE U-turn statement. *Tes*.",
+   "url": "https://tes.com/news/full-ofquals-level-and-gcse-u-turn-statement"
+  },
+  "SYRI": {
+   "apa": "Rechtbank Den Haag. (2020, 5 de febrero). *Sentencia C-09-550982-HA ZA 18-388* (ECLI:NL:RBDHA:2020:1878) [Versión en inglés].",
+   "url": "https://biodiritto.org/ocmultibinary/download/4589/53571/1/ee2ce5d6e636f8e1bf4a1295d9c47e86/file/ECLI_NL_RBDHA_2020_1878.pdf"
+  },
+  "FAIR": {
+   "apa": "Barocas, S., Hardt, M. y Narayanan, A. (2023). *Fairness and machine learning: Limitations and opportunities*. MIT Press.",
+   "url": "https://fairmlbook.org/"
+  },
+  "UNESCO": {
+   "apa": "UNESCO. (2022). *Recommendation on the ethics of artificial intelligence*.",
+   "url": "https://unesdoc.unesco.org/ark:/48223/pf0000381137"
+  },
+  "AGE-TA": {
+   "apa": "Agesic y Unidad de Acceso a la Información Pública. (2024). *Recomendaciones sobre transparencia algorítmica*.",
+   "url": "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/comunicacion/publicaciones/recomendaciones-sobre-transparencia-algoritmica"
+  },
+  "HLEG": {
+   "apa": "High-Level Expert Group on Artificial Intelligence. (2019). *Ethics guidelines for trustworthy AI*. Comisión Europea.",
+   "url": "https://digital-strategy.ec.europa.eu/en/library/ethics-guidelines-trustworthy-ai"
+  },
+  "MVD24": {
+   "apa": "Presidencia de la República. (2024, 4 de octubre). *Declaración de Montevideo destaca el avance de Uruguay en el uso de inteligencia artificial*.",
+   "url": "https://www.gub.uy/presidencia/comunicacion/noticias/declaracion-montevideo-destaca-avance-uruguay-uso-inteligencia-artificial"
+  },
+  "AG-PH": {
+   "apa": "Agesic. (2026, 25 de marzo). *¿Qué es el phishing y cómo prevenirlo?* Seguro te Conectás.",
+   "url": "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/comunicacion/publicaciones/es-ataque-phishing"
+  },
+  "IC3": {
+   "apa": "Federal Bureau of Investigation. (2024, 3 de diciembre). *Criminals use generative artificial intelligence to facilitate financial fraud* (Alerta I-120324-PSA). Internet Crime Complaint Center.",
+   "url": "https://www.ic3.gov/psa/2024/psa241203"
+  },
+  "MI-DF": {
+   "apa": "Ministerio del Interior. (2026a, 23 de octubre). *Deepfake* [Campaña].",
+   "url": "https://www.gub.uy/ministerio-interior/comunicacion/campanas/deepfake"
+  },
+  "CERT-WH": {
+   "apa": "CERTuy. (2020, 20 de junio). *Whaling: una variedad de phishing*.",
+   "url": "https://www.gub.uy/centro-nacional-respuesta-incidentes-seguridad-informatica/comunicacion/noticias/whaling-variedad-phishing"
+  },
+  "VISH": {
+   "apa": "Montevideo Portal. (2024b, 26 de enero). Vishing: Ministerio del Interior advierte por tipo de estafa a través de WhatsApp.",
+   "url": "https://www.montevideo.com.uy/Noticias/Vishing-Ministerio-del-Interior-advierte-por-tipo-de-estafa-a-traves-de-WhatsApp-uc877860"
+  },
+  "ARUP": {
+   "apa": "Prakash, P. (2024, 17 de mayo). A deepfake 'CFO' tricked the British design firm behind the Sydney Opera House in $25 million scam. *Fortune*.",
+   "url": "https://fortune.com/europe/2024/05/17/arup-deepfake-fraud-scam-victim-hong-kong-25-million-cfo/"
+  },
+  "ORSI": {
+   "apa": "Montevideo Portal. (2025, 19 de noviembre). Circula un intento de estafa con \"deepfake\" de Orsi, alertó el Ministerio del Interior.",
+   "url": "https://www.montevideo.com.uy/Noticias/Circula-un-intento-de-estafa-con-deepfake-de-Orsi-alerto-el-Ministerio-del-Interior-uc943776"
+  },
+  "BCU": {
+   "apa": "Montevideo Portal. (2024a, 28 de noviembre). BCU denuncia difusión de video creado con IA que usa imagen de su presidente para estafas.",
+   "url": "https://www.montevideo.com.uy/Noticias/BCU-denuncia-difusion-de-video-creado-con-IA-que-usa-imagen-de-su-presidente-para-estafas-uc907982"
+  },
+  "CARD": {
+   "apa": "Montevideo Portal. (2026, 10 de enero). \"Programa inexistente\": alertan por estafa virtual que usa imagen de la ministra Cardona.",
+   "url": "https://www.montevideo.com.uy/Noticias/-Programa-inexistente--alertan-por-estafa-virtual-que-usa-imagen-de-la-ministra-Cardona-uc949249"
+  },
+  "MI-PREV": {
+   "apa": "Ministerio del Interior. (2025a, 9 de julio). *Medidas de prevención ante la manipulación de los estafadores*.",
+   "url": "https://www.gub.uy/ministerio-interior/comunicacion/noticias/medidas-prevencion-ante-manipulacion-estafadores"
+  },
+  "VERIF": {
+   "apa": "Ministerio del Interior. (2025b, 10 de septiembre). *Ministerio del Interior lanzó \"Verificá\", un servicio para detectar noticias falsas y prevenir estafas*.",
+   "url": "https://www.gub.uy/ministerio-interior/comunicacion/noticias/ministerio-del-interior-lanzo-verifica-servicio-para-detectar-noticias-falsas"
+  },
+  "CERT-C": {
+   "apa": "CERTuy. (s. f.). *Contacto*. Consultado el 30 de noviembre de 2026.",
+   "url": "https://www.gub.uy/centro-nacional-respuesta-incidentes-seguridad-informatica/institucional/contacto"
+  },
+  "CERT": {
+   "apa": "CERTuy. (2026, 9 de abril). *¿Cómo reportar un incidente?*",
+   "url": "https://www.gub.uy/centro-nacional-respuesta-incidentes-seguridad-informatica/comunicacion/publicaciones/reportar-incidente"
+  }
+ }
 };

@@ -131,6 +131,15 @@
     $app.focus({ preventScroll: true });
   }
 
+  /* ---------- Referencias ---------- */
+  function bloqueFuentes(codigos, titulo) {
+    var refs = (codigos || []).map(function (c) { return C.referencias[c]; }).filter(Boolean);
+    if (!refs.length) return "";
+    refs.sort(function (a, b) { return a.apa.localeCompare(b.apa, "es"); });
+    return '<details class="fuentes"><summary>' + esc(titulo || "Fuentes de esta lección") + ico("mas") + '</summary><ul>' +
+      refs.map(function (r) { return '<li>' + md(r.apa) + ' <a href="' + esc(r.url) + '" target="_blank" rel="noopener">Ver fuente' + ico("flecha") + "</a></li>"; }).join("") + "</ul></details>";
+  }
+
   /* ---------- Vistas ---------- */
   function avisoGuardado() { return guardable ? "" : '<p class="aviso" role="status">' + ico("alerta") + "Este navegador no permite guardar datos. Podés usar la plataforma, pero tu progreso se va a perder al cerrar.</p>"; }
 
@@ -395,7 +404,7 @@
           (st.arranque ? '<p class="small muted" style="margin-top:14px">Al empezar respondiste «' + esc(st.arranque) + "». ¿Cambió tu idea?</p>" : "") +
           '<div class="btn-row" style="margin-top:22px">' +
           (misionAhora ? '<a class="btn" href="#/mision/' + m.mision + '">Jugar la misión' + ico("flecha") + "</a>" : sig ? '<a class="btn" href="#/leccion/' + sig + '">Siguiente: ' + sig + ico("flecha") + "</a>" : '<a class="btn" href="#/inicio">Volver al inicio' + ico("flecha") + "</a>") +
-          '<a class="link" href="#/modulo/' + m.id + '">Ver el módulo' + ico("flecha") + "</a></div>";
+          '<a class="link" href="#/modulo/' + m.id + '">Ver el módulo' + ico("flecha") + "</a></div>" + bloqueFuentes(L.fuentes);
       }
       h += "</div></div>";
       $app.innerHTML = h;
@@ -539,7 +548,7 @@
         '<div class="grid2" style="margin-top:20px"><div class="card"><p class="kicker">Puntaje</p><p class="resumen-num" style="margin:0">' + puntos + "/" + max + '</p><p class="small muted">Para superarla: ' + minimo + '.</p></div><div class="card' + (sup ? " done" : "") + '"><p class="kicker">Insignia</p><h3>' + esc(mi.insignia) + '</h3><p class="small">' + (sup ? (primera ? "La ganaste ahora. +50 puntos de aprendizaje." : "Ya la tenías.") : "Te faltan " + (minimo - puntos) + " para ganarla.") + "</p></div></div>" +
         (mi.tipo === "clasificar" && mi.cierre ? '<div class="caja"><p class="kicker">' + esc(mi.cierre[0]) + '</p><p style="margin:0">' + esc(mi.cierre[1]).replace(/\n/g, "<br>") + '</p><p class="small muted">' + esc(mi.cierre[2]) + "</p></div>"
           : '<div class="caja"><p class="kicker">El hábito</p><h3>Frená, cambiá de canal, confirmá</h3><p class="small" style="margin:0">No se trata de desconfiar de todo: algunas piezas eran confiables. La clave es verificar cuando hay urgencia, secreto o un pedido de datos o de dinero.</p></div>') +
-        '<div class="btn-row" style="margin-top:20px">' + (sup ? '<a class="btn" href="#/inicio">Volver al inicio' + ico("flecha") + "</a>" : '<button class="btn" id="otra">Jugar otra vez' + ico("flecha") + "</button>") + '<a class="link" href="#/modulo/' + m.id + '">Ver el módulo' + ico("flecha") + "</a></div></div></div>";
+        '<div class="btn-row" style="margin-top:20px">' + (sup ? '<a class="btn" href="#/inicio">Volver al inicio' + ico("flecha") + "</a>" : '<button class="btn" id="otra">Jugar otra vez' + ico("flecha") + "</button>") + '<a class="link" href="#/modulo/' + m.id + '">Ver el módulo' + ico("flecha") + "</a></div>" + bloqueFuentes(mi.fuentes, "Fuentes de esta misión") + "</div></div>";
       var o = document.getElementById("otra"); if (o) o.onclick = function () { vMision(id); };
     }
     intro();
