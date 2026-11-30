@@ -156,13 +156,13 @@ window.CONTENIDO = {
    "titulo": "Una historia corta de la IA",
    "explicacion": [
     {
-     "t": "La idea es vieja. En 1950, Alan Turing se preguntó si las máquinas podían pensar, y en 1956 un grupo de investigadores reunido en Dartmouth (Estados Unidos) usó por primera vez el nombre \"inteligencia artificial\". [VERIFICAR]"
+     "t": "La idea es vieja. En 1950, Alan Turing abrió un artículo con la pregunta \"¿Pueden pensar las máquinas?\". (TUR) En 1956, John McCarthy organizó un taller en Dartmouth (Estados Unidos) que se considera el nacimiento del campo; a él se le atribuye el primer uso del término \"inteligencia artificial\". (DART; AI100)"
     },
     {
-     "t": "Durante décadas se probaron sistemas basados en reglas escritas por especialistas: los \"sistemas expertos\". Las promesas fueron más grandes que los resultados, y hubo períodos de desencanto y poca inversión, conocidos como \"inviernos de la IA\". [VERIFICAR]"
+     "t": "Durante décadas se probaron \"sistemas expertos\": depósitos de conocimiento armados para áreas especializadas, como la química o el diagnóstico médico. Las promesas fueron más grandes que los resultados: a mediados de los años 80 el interés cayó y el financiamiento se cortó. Ese período se conoce como \"invierno de la IA\". (AI100)"
     },
     {
-     "t": "Alrededor de 2012 el aprendizaje profundo dio un salto en reconocimiento de imágenes. En 2017 apareció la arquitectura *transformer*, que está en la base de los chats actuales. [VERIFICAR]"
+     "t": "En 2012, mejoras sorprendentes en la clasificación de imágenes dieron inicio a la era moderna del aprendizaje profundo. (PRI, notas del cap. 4) En 2017 se publicó la arquitectura *transformer*, basada en mecanismos de atención (VAS), que está en la base de los chats actuales."
     },
     {
      "t": "En noviembre de 2022 se lanzó ChatGPT. Según se informó, dos meses después tenía más de cien millones de usuarios. (ASO, cap. 1)"
@@ -225,16 +225,16 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "la historia de la IA alterna entusiasmo y desencanto. Sirve para leer con cuidado las promesas de hoy. [VERIFICAR]",
+     "expl": "a mediados de los años 80 el interés en la IA cayó y se cortó el financiamiento. Sirve para leer con cuidado las promesas de hoy. Fuente: AI100.",
      "tipo": "mc",
-     "texto": "¿Qué fueron los \"inviernos de la IA\"?",
+     "texto": "¿Qué fue el \"invierno de la IA\"?",
      "opciones": [
       {
        "t": "Meses en que los centros de datos se apagaban por el frío.",
        "ok": false
       },
       {
-       "t": "Períodos de desencanto y poca inversión después de promesas que no se cumplieron.",
+       "t": "Un período de desencanto y recorte de financiamiento, después de promesas que no se cumplieron.",
        "ok": true
       },
       {
@@ -619,7 +619,7 @@ window.CONTENIDO = {
      "t": "Las dos tienen problemas distintos. La generativa es muy capaz pero todavía poco confiable y fácil de usar mal. La predictiva sobre personas muchas veces no funciona tan bien como se promete, porque predecir el comportamiento humano es muy difícil. (ASO, cap. 1)"
     },
     {
-     "t": "**Multimodal:** un modelo que trabaja con varios tipos de dato a la vez, como texto, imagen y audio. **Agente:** un sistema que, además de responder, planifica pasos y usa herramientas para hacer tareas, como buscar en la web o completar un formulario. [VERIFICAR, se profundiza en M12]"
+     "t": "**Multimodal:** un modelo que combina varios tipos de dato, por ejemplo recibe un texto y genera una imagen. (PRI, 1.1.5) **Agente:** un sistema que percibe su entorno y actúa sobre él con cierto grado de autonomía, usando herramientas para lograr objetivos, como buscar en la web o completar un formulario. (OCDE-AG; se profundiza en M12)"
     }
    ],
    "ejemplo": {
@@ -678,7 +678,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "un agente actúa, por ejemplo buscando información o completando un formulario. Por eso se le dan permisos con cuidado (M7 y M12). [VERIFICAR]",
+     "expl": "según la OCDE, un agente percibe y actúa sobre su entorno con cierto grado de autonomía y usa herramientas para lograr objetivos. Por eso se le dan permisos con cuidado (M7 y M12). Fuente: OCDE-AG.",
      "tipo": "mc",
      "texto": "¿Qué distingue a un agente de un chat común?",
      "opciones": [
@@ -687,7 +687,7 @@ window.CONTENIDO = {
        "ok": false
       },
       {
-       "t": "Puede planificar pasos y usar herramientas para hacer tareas, no solo responder.",
+       "t": "Puede actuar con cierta autonomía y usar herramientas para hacer tareas, no solo responder.",
        "ok": true
       },
       {
@@ -831,12 +831,18 @@ window.CONTENIDO = {
      "t": "Hay IA que ayuda y no genera problemas, e IA que plantea dudas: o porque no funciona como se promete, o porque funciona demasiado bien en manos equivocadas. El reconocimiento facial, por ejemplo, puede ser muy preciso y aun así usarse para vigilar a manifestantes. (ASO, cap. 1)"
     },
     {
-     "t": "En el Estado, la IA se usa para clasificar expedientes, responder consultas con asistentes de atención, detectar fraude, prever la demanda de servicios y analizar imágenes satelitales. (Currícula, M1.4)",
+     "t": "Uruguay tiene un **Observatorio de IA en el Estado** (2024), que incluyó un primer relevamiento de casos de uso de IA en organismos públicos y una guía de transparencia algorítmica. (ENIA) Su listado reúne decenas de iniciativas de organismos uruguayos. (OBS)",
      "ruta": "F"
     },
     {
-     "t": "Uruguay tiene un **Observatorio de IA en el Estado** (2024), que incluyó un primer relevamiento de casos de uso de IA en organismos públicos y una guía de transparencia algorítmica. (ENIA) **[PENDIENTE: tomar 3 o 4 casos concretos del Observatorio]**",
-     "ruta": "F"
+     "t": "Algunos casos del Observatorio:",
+     "ruta": "F",
+     "sub": [
+      "AGESIC: un modelo lee la descripción de cada pedido que llega a su mesa de soporte interno y le asigna categoría y técnico responsable. Está en producción desde 2022.",
+      "Intendencia de Montevideo: búsqueda de la reglamentación del Digesto sobre permisos de construcción.",
+      "Gobiernos departamentales: un asistente que responde consultas sobre normativa interna de recursos humanos.",
+      "Ceibal: un sistema que asiste en la corrección de la prueba Acredita EBI de ANEP. (OBS)"
+     ]
     },
     {
      "t": "Cuando el Estado usa IA para decidir sobre personas, la persona no puede \"elegir otro proveedor\". Por eso la vara es más alta que en una empresa. (ASO, cap. 1; se profundiza en M3)",
@@ -1640,13 +1646,16 @@ window.CONTENIDO = {
      "t": "**Si pagaste:** comunicate con tu banco lo antes posible. (MI-DF)"
     },
     {
-     "t": "**Si fuiste víctima de una estafa (personas):** denunciá en la seccional de tu barrio, al 0800 5000 o en línea en https://denuncia.minterior.gub.uy/. (MI-PREV; MI-DF)"
+     "t": "**Si dudás de un mensaje antes de actuar:** consultá a **Verificá**, el servicio del Ministerio del Interior: WhatsApp 098 111 911 o verifica@minterior.gub.uy, las 24 horas. Ellos contactan a la fuente oficial para confirmar. No es un canal de denuncias. (VERIF)"
+    },
+    {
+     "t": "**Si fuiste víctima de una estafa (personas):** denunciá en la seccional de tu barrio, al 0800 5000 o en línea en https://denuncia.minterior.gub.uy/. (MI-PREV; MI-DF; VERIF)"
     },
     {
      "t": "**Si pasó en tu organización (incidente de seguridad):**",
      "sub": [
       "Avisá al equipo de informática o de seguridad de tu organización.",
-      "Reportalo al **CERTuy** de inmediato y con la mayor cantidad de datos posible: formulario web, correo cert@cert.uy o teléfono (+598 2) 150 2378, las 24 horas.",
+      "Reportalo al **CERTuy** de inmediato y con la mayor cantidad de datos posible: formulario de contacto de su sitio, correo cert@cert.uy o teléfono (+598) 150 2378, las 24 horas. (CERT-C)",
       "Los sectores críticos tienen la obligación de reportar dentro de las 24 horas siguientes a detectar el incidente (Ley 20.212, art. 78). (CERT)"
      ]
     },
