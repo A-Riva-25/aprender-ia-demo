@@ -108,6 +108,25 @@ window.CONTENIDO = {
    "mision": "M5-mision"
   },
   {
+   "id": "M6",
+   "titulo": "Gobernanza, regulación y transparencia algorítmica",
+   "ilus": "espiral-sistemas",
+   "bajada": "Niveles de riesgo, normas uruguayas, gobernanza institucional y registros de algoritmos.",
+   "mision_tras": "M6.2a",
+   "lecciones": [
+    "M6.1a",
+    "M6.2a",
+    "M6.2b",
+    "M6.3a",
+    "M6.3b",
+    "M6.4a",
+    "M6.5a",
+    "M6.6a",
+    "M6.6b"
+   ],
+   "mision": "M6-mision"
+  },
+  {
    "id": "M7.1",
    "titulo": "Que no te engañen: IA y ciberseguridad básica",
    "ilus": "faro",
@@ -6737,6 +6756,1056 @@ window.CONTENIDO = {
     "ENIA"
    ]
   },
+  "M6.1a": {
+   "id": "M6.1a",
+   "titulo": "Formas de regular la IA",
+   "explicacion": [
+    {
+     "t": "No hay una sola forma de regular la IA. Los enfoques más comunes se combinan entre sí."
+    },
+    {
+     "t": "**Por riesgo:** las reglas dependen de cuánto daño puede causar el uso. Es el enfoque del reglamento europeo de IA, con cuatro niveles. (Comisión Europea, 2026)"
+    },
+    {
+     "t": "**Por principios:** se fijan valores generales (equidad, transparencia, rendición de cuentas) y cada organismo los aplica. Es el enfoque de la Recomendación de la OCDE. (OCDE, 2024) En Uruguay, la ley pide que la estrategia de IA se funde en principios como equidad, no discriminación, responsabilidad, rendición de cuentas, transparencia y auditoría. (Ley N.º 20.212, 2023)"
+    },
+    {
+     "t": "**Normas técnicas y marcos voluntarios:** guías que las organizaciones adoptan si quieren, como el marco de gestión de riesgos de IA del NIST, que se define como voluntario y no específico de ningún sector. (National Institute of Standards and Technology, 2023)"
+    },
+    {
+     "t": "**Entornos controlados de prueba** (*sandboxes*): espacios temporales y supervisados para probar proyectos innovadores, a veces con excepciones a las reglas. Uruguay los reguló en 2025. (Decreto N.º 276/025, 2025)"
+    },
+    {
+     "t": "La diferencia entre **leyes** (obligatorias) y **guías** (recomendaciones) importa: incumplir una ley tiene consecuencias jurídicas; una guía orienta."
+    }
+   ],
+   "ejemplo": {
+    "F": "un organismo que usa IA en Uruguay se guía hoy por leyes generales (datos personales, acceso a la información), la Estrategia Nacional de IA y recomendaciones de Agesic.",
+    "C": "si usás una app europea, sus obligaciones vienen del reglamento europeo, aunque vivas en Uruguay y la app no tenga oficinas acá."
+   },
+   "preguntas": [
+    {
+     "flags": [
+      "S"
+     ],
+     "expl": "define cuatro niveles de riesgo con obligaciones distintas. Fuente: Comisión Europea, 2026.",
+     "tipo": "mc",
+     "texto": "¿Qué enfoque usa el reglamento europeo de IA?",
+     "opciones": [
+      {
+       "t": "Solo principios generales.",
+       "ok": false
+      },
+      {
+       "t": "Reglas según el nivel de riesgo del uso.",
+       "ok": true
+      },
+      {
+       "t": "Autorregulación de las empresas.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "son tres de los enfoques más usados. Fuentes: Comisión Europea, 2026; National Institute of Standards and Technology, 2023; Decreto N.º 276/025, 2025.",
+     "tipo": "unir",
+     "texto": "Uní cada enfoque con su ejemplo.",
+     "pares": [
+      [
+       "reglamento europeo con cuatro niveles",
+       "por riesgo"
+      ],
+      [
+       "marco de gestión de riesgos del NIST",
+       "norma voluntaria"
+      ],
+      [
+       "espacio temporal y supervisado para probar un proyecto",
+       "entorno controlado de prueba"
+      ]
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "el propio documento lo define como voluntario. Fuente: National Institute of Standards and Technology, 2023.",
+     "tipo": "vf",
+     "texto": "Verdadero o falso: el marco de gestión de riesgos de IA del NIST es obligatorio para todas las organizaciones.",
+     "ok": false
+    },
+    {
+     "flags": [],
+     "expl": "están en el artículo 74. Fuente: Ley N.º 20.212, 2023.",
+     "tipo": "mc",
+     "texto": "¿Qué principios nombra la Ley 20.212 para la estrategia uruguaya de IA?",
+     "opciones": [
+      {
+       "t": "Equidad, no discriminación, responsabilidad, rendición de cuentas, transparencia, auditoría e innovación segura.",
+       "ok": true
+      },
+      {
+       "t": "Rapidez, ahorro y automatización total.",
+       "ok": false
+      },
+      {
+       "t": "Ninguno.",
+       "ok": false
+      }
+     ]
+    }
+   ],
+   "min": 6,
+   "objetivo": "distinguir regulación por riesgo, por principios, normas técnicas voluntarias y entornos de prueba.",
+   "arranque": {
+    "texto": "¿la IA se regula con una sola ley?",
+    "opciones": [
+     "Sí",
+     "No",
+     "No sé"
+    ]
+   },
+   "esquema": "cuatro enfoques: por riesgo, por principios, normas voluntarias, entornos de prueba.",
+   "cierre": {
+    "texto": "¿cómo se llaman los espacios temporales y supervisados para probar proyectos innovadores?",
+    "resp": "entornos controlados de prueba",
+    "nota": ""
+   },
+   "fuentes": [
+    "EUAI",
+    "OCDE",
+    "L20212",
+    "RMF",
+    "D276"
+   ]
+  },
+  "M6.2a": {
+   "id": "M6.2a",
+   "titulo": "El reglamento europeo: cuatro niveles de riesgo",
+   "explicacion": [
+    {
+     "t": "El reglamento europeo de IA (Reglamento (UE) 2024/1689) clasifica los usos en cuatro niveles. (Comisión Europea, 2026)"
+    },
+    {
+     "t": "**Riesgo inaceptable (prohibido):** usos que se consideran una amenaza para la seguridad y los derechos. Entre ellos: la manipulación dañina, la **puntuación social**, la recolección masiva de imágenes de caras de internet para reconocimiento facial, el reconocimiento de emociones en el trabajo y en la educación, y la identificación biométrica remota en tiempo real por la policía en espacios públicos. (Comisión Europea, 2026)"
+    },
+    {
+     "t": "**Alto riesgo:** usos permitidos, pero con obligaciones estrictas: evaluación y mitigación de riesgos, datos de calidad para reducir resultados discriminatorios, registro de actividad, documentación detallada, información clara a quien lo usa, supervisión humana, y robustez, ciberseguridad y precisión. Incluye infraestructuras críticas, educación (sistemas que pueden determinar el acceso a la educación, como calificar exámenes), empleo (ordenar currículums), acceso a servicios públicos y privados esenciales, biometría, policía, migración y control de fronteras, y justicia y procesos democráticos. (Comisión Europea, 2026)"
+    },
+    {
+     "t": "**Riesgo de transparencia:** hay que avisar. Un chatbot tiene que informar que la persona habla con una máquina, y los deepfakes y ciertos textos generados por IA se tienen que etiquetar. (Comisión Europea, 2026)"
+    },
+    {
+     "t": "**Riesgo mínimo:** sin reglas nuevas, como los filtros de correo no deseado o los videojuegos con IA. (Comisión Europea, 2026)"
+    }
+   ],
+   "ejemplo": {
+    "F": "un sistema que decide quién accede a una prestación social toca el área de servicios públicos esenciales: conviene tratarlo como de alto riesgo. Un chatbot que responde preguntas sobre horarios es de transparencia: tiene que avisar que es una máquina.",
+    "C": "el filtro de spam de tu correo es de riesgo mínimo. Un video falso de una figura pública tiene que estar etiquetado."
+   },
+   "preguntas": [
+    {
+     "flags": [
+      "S"
+     ],
+     "expl": "la puntuación social está entre las prácticas prohibidas. Fuente: Comisión Europea, 2026.",
+     "tipo": "mc",
+     "texto": "Según el reglamento europeo, ¿en qué nivel está un sistema de puntuación social?",
+     "opciones": [
+      {
+       "t": "Riesgo inaceptable: está prohibido.",
+       "ok": true
+      },
+      {
+       "t": "Alto riesgo.",
+       "ok": false
+      },
+      {
+       "t": "Riesgo mínimo.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "cuanto mayor el riesgo, más obligaciones; arriba de todo, la prohibición. Fuente: Comisión Europea, 2026.",
+     "tipo": "orden",
+     "texto": "Ordená de más estricto a menos estricto.",
+     "items": [
+      "riesgo inaceptable",
+      "alto riesgo",
+      "riesgo de transparencia",
+      "riesgo mínimo"
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "es una obligación de transparencia. Fuente: Comisión Europea, 2026.",
+     "tipo": "mc",
+     "texto": "¿Qué obligación tiene un chatbot según el reglamento europeo?",
+     "opciones": [
+      {
+       "t": "Ninguna.",
+       "ok": false
+      },
+      {
+       "t": "Informar que la persona está hablando con una máquina.",
+       "ok": true
+      },
+      {
+       "t": "Estar prohibido.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "el empleo es una de las áreas de alto riesgo. Fuente: Comisión Europea, 2026.",
+     "tipo": "vf",
+     "texto": "Verdadero o falso: un sistema que ordena currículums para seleccionar personal es de alto riesgo en el reglamento europeo.",
+     "ok": true
+    }
+   ],
+   "min": 7,
+   "objetivo": "explicar los cuatro niveles de riesgo del reglamento europeo con un ejemplo de cada uno.",
+   "arranque": {
+    "texto": "un filtro de correo no deseado y un sistema que califica exámenes, ¿deberían tener las mismas reglas?",
+    "opciones": [
+     "Sí",
+     "No",
+     "Depende"
+    ]
+   },
+   "esquema": "pirámide de cuatro pisos: prohibido arriba, alto riesgo, transparencia, mínimo en la base.",
+   "cierre": {
+    "texto": "¿cómo se llama el nivel de riesgo de los usos prohibidos?",
+    "resp": "riesgo inaceptable",
+    "nota": ""
+   },
+   "fuentes": [
+    "EUAI"
+   ]
+  },
+  "M6.2b": {
+   "id": "M6.2b",
+   "titulo": "Plazos y modelos de propósito general",
+   "explicacion": [
+    {
+     "t": "El reglamento entró en vigor el 1 de agosto de 2024, pero sus obligaciones se aplican por etapas. (Comisión Europea, 2026)"
+    },
+    {
+     "t": "Calendario, según la Comisión Europea: (Comisión Europea, 2026)",
+     "sub": [
+      "**2 de febrero de 2025:** prohibiciones y obligación de alfabetización en IA.",
+      "**2 de agosto de 2025:** reglas de gobernanza y obligaciones para modelos de propósito general.",
+      "**2 de agosto de 2026:** aplicación general, incluidas las obligaciones de transparencia.",
+      "**2 de diciembre de 2027:** obligaciones de alto riesgo para las áreas como educación, empleo o servicios públicos.",
+      "**2 de agosto de 2028:** alto riesgo para sistemas que forman parte de productos regulados."
+     ]
+    },
+    {
+     "t": "En noviembre de 2025 la Comisión propuso un paquete de simplificación, el **Ómnibus Digital** sobre IA. Entró en vigor el 27 de julio de 2026 y extendió los plazos de alto riesgo. (Comisión Europea, 2025; Comisión Europea, 2026)"
+    },
+    {
+     "t": "Los **modelos de propósito general** (los grandes modelos que sirven para muchas tareas) tienen reglas de transparencia y de derechos de autor. Los que tienen riesgo sistémico, además, tienen que evaluar y mitigar esos riesgos. (Comisión Europea, 2026)"
+    },
+    {
+     "t": "Aunque Uruguay no está obligado por el reglamento europeo, muchos proveedores que venden al Estado sí lo están. Y sus categorías sirven como referencia para clasificar los usos propios.",
+     "ruta": "F"
+    }
+   ],
+   "ejemplo": {
+    "F": "al comprar un sistema de IA a un proveedor europeo, se puede pedir la documentación que el reglamento le exige.",
+    "C": "las prohibiciones ya rigen en Europa desde 2025; las reglas de alto riesgo, recién desde fines de 2027."
+   },
+   "preguntas": [
+    {
+     "flags": [
+      "S"
+     ],
+     "expl": "fueron lo primero en aplicarse, junto con la alfabetización en IA. Fuente: Comisión Europea, 2026.",
+     "tipo": "mc",
+     "texto": "¿Desde cuándo rigen las prohibiciones del reglamento europeo?",
+     "opciones": [
+      {
+       "t": "Desde 2028.",
+       "ok": false
+      },
+      {
+       "t": "Desde el 2 de febrero de 2025.",
+       "ok": true
+      },
+      {
+       "t": "Todavía no rigen.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "entró en vigor el 27 de julio de 2026. Fuentes: Comisión Europea, 2025; Comisión Europea, 2026.",
+     "tipo": "mc",
+     "texto": "¿Qué hizo el Ómnibus Digital sobre IA?",
+     "opciones": [
+      {
+       "t": "Derogó el reglamento.",
+       "ok": false
+      },
+      {
+       "t": "Extendió los plazos de las obligaciones de alto riesgo.",
+       "ok": true
+      },
+      {
+       "t": "Prohibió los chatbots.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "febrero de 2025, agosto de 2025, agosto de 2026 y diciembre de 2027. Fuente: Comisión Europea, 2026.",
+     "tipo": "orden",
+     "texto": "Ordená cronológicamente.",
+     "items": [
+      "prohibiciones",
+      "obligaciones de modelos de propósito general",
+      "aplicación general",
+      "alto riesgo en áreas como educación y empleo"
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "también de derechos de autor, y más obligaciones si tienen riesgo sistémico. Fuente: Comisión Europea, 2026.",
+     "tipo": "vf",
+     "texto": "Verdadero o falso: el reglamento europeo pide reglas de transparencia a los modelos de propósito general.",
+     "ok": true
+    }
+   ],
+   "min": 5,
+   "objetivo": "ubicar en el tiempo las obligaciones del reglamento europeo y explicar qué pide a los modelos de propósito general.",
+   "arranque": {
+    "texto": "¿el reglamento europeo ya se aplica entero?",
+    "opciones": [
+     "Sí",
+     "No",
+     "No sé"
+    ]
+   },
+   "esquema": "línea de tiempo 2024 → 2025 → 2026 → 2027 → 2028.",
+   "cierre": {
+    "texto": "¿cómo se llama el paquete que extendió los plazos de alto riesgo?",
+    "resp": "Ómnibus Digital",
+    "nota": ""
+   },
+   "fuentes": [
+    "EUAI",
+    "OMNI"
+   ]
+  },
+  "M6.3a": {
+   "id": "M6.3a",
+   "titulo": "El marco uruguayo",
+   "explicacion": [
+    {
+     "t": "Uruguay no tiene una ley general de IA. El artículo 74 de la **Ley 20.212** (2023) le encargó a Agesic una estrategia nacional de datos e IA basada en estándares internacionales, para el sector público y el privado. (Ley N.º 20.212, 2023)"
+    },
+    {
+     "t": "La misma ley pidió presentar al Parlamento un informe y recomendaciones para regular la IA, orientados al desarrollo ético, la protección de los derechos humanos y el fomento de la innovación. Y le dio a Agesic la tarea de hacer recomendaciones a entidades públicas y privadas. (Ley N.º 20.212, 2023)"
+    },
+    {
+     "t": "En el tratamiento de datos personales, Agesic tiene que actuar junto con la URCDP, y los principios de la Ley 18.331 forman parte de la estrategia. (Ley N.º 20.212, 2023)"
+    },
+    {
+     "t": "La **Estrategia Nacional de IA 2024–2030** es el marco de política pública. (Agesic, 2024b)"
+    },
+    {
+     "t": "Se aplican además leyes generales: la **Ley 18.331** de protección de datos personales (Ley N.º 18.331, 2008) y la **Ley 18.381** de acceso a la información pública, que presume pública toda la información en poder de los organismos, salvo excepciones legales. (Ley N.º 18.381, 2008)"
+    },
+    {
+     "t": "Para un sistema de IA en tu organismo, la lista mínima: ¿trata datos personales? (Ley 18.331) ¿Puedo explicar cómo funciona si me lo piden? (Ley 18.381) ¿Sigue las recomendaciones de Agesic? (Ley N.º 20.212, 2023; Agesic y UAIP, 2024)",
+     "ruta": "F"
+    }
+   ],
+   "ejemplo": {
+    "F": "un organismo que usa un modelo para priorizar inspecciones tiene que cumplir la ley de datos personales y estar listo para responder pedidos de acceso a la información sobre ese sistema.",
+    "C": "aunque no haya una ley de IA, tus datos personales están protegidos por la Ley 18.331, también cuando los usa un sistema de IA."
+   },
+   "preguntas": [
+    {
+     "flags": [
+      "S"
+     ],
+     "expl": "es de 2023 y abarca el sector público y el privado. Fuente: Ley N.º 20.212, 2023.",
+     "tipo": "mc",
+     "texto": "¿Qué norma le encargó a Agesic la estrategia nacional de datos e IA?",
+     "opciones": [
+      {
+       "t": "La Ley 18.331.",
+       "ok": false
+      },
+      {
+       "t": "El artículo 74 de la Ley 20.212.",
+       "ok": true
+      },
+      {
+       "t": "Un reglamento europeo.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "son las tres normas básicas para la IA en el Estado. Fuentes: Ley N.º 18.331, 2008; Ley N.º 18.381, 2008; Ley N.º 20.212, 2023.",
+     "tipo": "unir",
+     "texto": "Uní cada ley con su tema.",
+     "pares": [
+      [
+       "Ley 18.331",
+       "datos personales"
+      ],
+      [
+       "Ley 18.381",
+       "acceso a la información pública"
+      ],
+      [
+       "Ley 20.212, art. 74",
+       "estrategia nacional de datos e IA"
+      ]
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "lo dice su artículo 4. Fuente: Ley N.º 18.381, 2008.",
+     "tipo": "vf",
+     "texto": "Verdadero o falso: según la Ley 18.381, se presume pública toda la información en poder de los organismos, salvo las excepciones legales.",
+     "ok": true
+    },
+    {
+     "flags": [],
+     "expl": "la ley exige la actuación conjunta con la Unidad Reguladora y de Control de Datos Personales. Fuente: Ley N.º 20.212, 2023.",
+     "tipo": "mc",
+     "texto": "¿Con quién tiene que actuar Agesic cuando la estrategia toca datos personales?",
+     "opciones": [
+      {
+       "t": "Con la URCDP.",
+       "ok": true
+      },
+      {
+       "t": "Con una empresa proveedora.",
+       "ok": false
+      },
+      {
+       "t": "Con nadie.",
+       "ok": false
+      }
+     ]
+    }
+   ],
+   "min": 7,
+   "objetivo": "nombrar las normas uruguayas que se aplican a un sistema de IA en el Estado.",
+   "arranque": {
+    "texto": "¿Uruguay tiene una ley específica de IA?",
+    "opciones": [
+     "Sí",
+     "No",
+     "No sé"
+    ]
+   },
+   "esquema": "tres capas: ley que da el mandato (20.212) → estrategia (Agesic, 2024b) → leyes generales (18.331 y 18.381).",
+   "cierre": {
+    "texto": "¿qué ley uruguaya regula el acceso a la información pública?",
+    "resp": "la Ley 18.381",
+    "nota": ""
+   },
+   "fuentes": [
+    "L20212",
+    "ENIA",
+    "LEY",
+    "L18381",
+    "AGE-TA"
+   ]
+  },
+  "M6.3b": {
+   "id": "M6.3b",
+   "titulo": "Entornos controlados de prueba en Uruguay",
+   "explicacion": [
+    {
+     "t": "El **Decreto 276/025** (diciembre de 2025) creó un esquema mínimo de gobernanza para **entornos controlados de prueba** y **espacios de datos**, sobre todo para proyectos de datos e IA. (Decreto N.º 276/025, 2025)"
+    },
+    {
+     "t": "Un entorno controlado de prueba es un espacio de experimentación **temporal**, para un ámbito y un público definidos, bajo supervisión de entidades públicas que pueden dar excepciones regulatorias o autorizaciones especiales. (Decreto N.º 276/025, 2025)"
+    },
+    {
+     "t": "Lo evalúa un **Comité Técnico** presidido por Agesic, con la URCDP, el Ministerio de Industria, Energía y Minería y la ANII. Agesic lo aprueba solo con informe favorable del Comité. (Decreto N.º 276/025, 2025)"
+    },
+    {
+     "t": "Garantías: dura **dos años como máximo**; las excepciones no pueden violar la ley, la Constitución ni los derechos humanos; los proyectos tienen que estimar los perjuicios posibles y cómo se reparan; y son **públicos**, salvo las excepciones de la Ley 18.381. (Decreto N.º 276/025, 2025)"
+    },
+    {
+     "t": "El decreto define sistema de IA como un sistema basado en máquinas que infiere, a partir de lo que recibe, salidas como predicciones, contenidos, recomendaciones o decisiones. (Decreto N.º 276/025, 2025)"
+    }
+   ],
+   "ejemplo": {
+    "F": "un organismo quiere probar un asistente con IA para un trámite y necesita una autorización especial. Presenta el entorno al Comité con el análisis jurídico, el plazo, los requisitos y los criterios de evaluación.",
+    "C": "Agesic tiene que publicar en su web la lista de iniciativas evaluadas, con su objetivo, alcance y resultados."
+   },
+   "preguntas": [
+    {
+     "flags": [
+      "S"
+     ],
+     "expl": "el plazo nunca puede exceder dos años, y las excepciones no pueden pasar ese plazo. Fuente: Decreto N.º 276/025, 2025.",
+     "tipo": "mc",
+     "texto": "¿Cuánto puede durar como máximo un entorno controlado de prueba según el Decreto 276/025?",
+     "opciones": [
+      {
+       "t": "Seis meses.",
+       "ok": false
+      },
+      {
+       "t": "Dos años.",
+       "ok": true
+      },
+      {
+       "t": "No tiene límite.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "lo integran también la URCDP, el MIEM y la ANII. Fuente: Decreto N.º 276/025, 2025.",
+     "tipo": "mc",
+     "texto": "¿Quién preside el Comité Técnico de Evaluación de Entornos Controlados?",
+     "opciones": [
+      {
+       "t": "Agesic.",
+       "ok": true
+      },
+      {
+       "t": "La ANII.",
+       "ok": false
+      },
+      {
+       "t": "Una empresa privada.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "las excepciones no pueden vulnerar disposiciones legales o constitucionales ni los derechos humanos. Fuente: Decreto N.º 276/025, 2025.",
+     "tipo": "vf",
+     "texto": "Verdadero o falso: dentro de un entorno controlado de prueba se pueden dar excepciones que violen la Constitución.",
+     "ok": false
+    },
+    {
+     "flags": [],
+     "expl": "también la evaluación de impacto en datos personales cuando corresponde. Fuente: Decreto N.º 276/025, 2025.",
+     "tipo": "mc",
+     "texto": "¿Qué tiene que incluir un proyecto que quiere participar?",
+     "opciones": [
+      {
+       "t": "Su plazo, a quiénes alcanza, la estimación de perjuicios y cómo se reparan.",
+       "ok": true
+      },
+      {
+       "t": "Solo el nombre de la empresa.",
+       "ok": false
+      },
+      {
+       "t": "Nada, si es innovador.",
+       "ok": false
+      }
+     ]
+    }
+   ],
+   "min": 6,
+   "objetivo": "explicar qué es un entorno controlado de prueba y qué garantías exige el Decreto 276/025.",
+   "arranque": {
+    "texto": "si una idea con IA choca con una norma vigente, ¿se puede probar igual?",
+    "opciones": [
+     "No, nunca",
+     "Sí, en un espacio controlado",
+     "Sí, sin límites"
+    ]
+   },
+   "cierre": {
+    "texto": "¿qué decreto reguló en 2025 los entornos controlados de prueba en Uruguay?",
+    "resp": "el Decreto 276/025",
+    "nota": ""
+   },
+   "fuentes": [
+    "D276"
+   ]
+  },
+  "M6.4a": {
+   "id": "M6.4a",
+   "titulo": "Clasificar usos del Estado por riesgo",
+   "explicacion": [
+    {
+     "t": "Muchos usos de IA del Estado tocan áreas que el reglamento europeo considera de **alto riesgo**: acceso a servicios públicos esenciales, educación, empleo, policía, migración y justicia. (Comisión Europea, 2026)"
+    },
+    {
+     "t": "Los casos de M3 (las asignaciones neerlandesas, Robodebt, SyRI) eran de esas áreas: decisiones sobre prestaciones o fraude que afectaban derechos."
+    },
+    {
+     "t": "Para clasificar un uso, conviene preguntar: ¿la decisión afecta derechos o el acceso a un servicio? ¿Quién queda afectado si se equivoca? ¿Hay una persona que revisa? ¿Hay algo que la persona tenga que saber, como que habla con una máquina?"
+    },
+    {
+     "t": "Clasificar sirve para decidir cuánto control poner: un uso de riesgo mínimo puede avanzar rápido; uno de alto riesgo necesita evaluación de impacto, documentación y supervisión humana. (Comisión Europea, 2026; National Institute of Standards and Technology, 2023)"
+    }
+   ],
+   "ejemplo": {
+    "F": "un traductor automático para borradores internos es de riesgo mínimo. Un modelo que prioriza a quién se inspecciona por fraude en prestaciones conviene tratarlo como de alto riesgo: afecta el acceso a un servicio público esencial.",
+    "C": "el asistente de un sitio público que responde preguntas frecuentes tiene que avisar que es una máquina. Si además decide sobre tu trámite, el riesgo es otro."
+   },
+   "preguntas": [
+    {
+     "flags": [
+      "S"
+     ],
+     "expl": "toca el acceso a servicios públicos esenciales, un área de alto riesgo. La Comisión da como ejemplo el puntaje crediticio que niega un préstamo. Fuente: Comisión Europea, 2026.",
+     "tipo": "mc",
+     "texto": "Con los criterios europeos, ¿cómo conviene tratar un sistema que decide el acceso a una prestación social?",
+     "opciones": [
+      {
+       "t": "Como de riesgo mínimo.",
+       "ok": false
+      },
+      {
+       "t": "Como de alto riesgo.",
+       "ok": true
+      },
+      {
+       "t": "Solo con obligaciones de transparencia.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "son ejemplos de los cuatro niveles. Fuente: Comisión Europea, 2026.",
+     "tipo": "unir",
+     "texto": "Uní cada uso con su nivel.",
+     "pares": [
+      [
+       "reconocimiento de emociones de estudiantes en clase",
+       "prohibido"
+      ],
+      [
+       "calificar exámenes en un centro educativo",
+       "alto riesgo"
+      ],
+      [
+       "chatbot de preguntas frecuentes",
+       "transparencia"
+      ],
+      [
+       "corrector ortográfico",
+       "mínimo"
+      ]
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "a mayor riesgo, más evaluación, documentación y supervisión humana. Fuentes: Comisión Europea, 2026; National Institute of Standards and Technology, 2023.",
+     "tipo": "vf",
+     "texto": "Verdadero o falso: clasificar por riesgo sirve para decidir cuánto control poner a cada sistema.",
+     "ok": true
+    },
+    {
+     "flags": [],
+     "expl": "el riesgo depende del impacto sobre las personas.",
+     "tipo": "mc",
+     "texto": "¿Cuál de estas preguntas ayuda a clasificar un uso?",
+     "opciones": [
+      {
+       "t": "¿La decisión afecta derechos o el acceso a un servicio?",
+       "ok": true
+      },
+      {
+       "t": "¿El proveedor es conocido?",
+       "ok": false
+      },
+      {
+       "t": "¿El sistema es nuevo?",
+       "ok": false
+      }
+     ]
+    }
+   ],
+   "min": 6,
+   "objetivo": "ubicar usos típicos del sector público en un nivel de riesgo.",
+   "arranque": {
+    "texto": "un sistema que ayuda a decidir quién recibe una prestación, ¿qué riesgo tiene?",
+    "opciones": [
+     "Bajo",
+     "Alto",
+     "Ninguno"
+    ]
+   },
+   "cierre": {
+    "texto": "¿qué nivel de riesgo tiene, en el reglamento europeo, un sistema que califica exámenes?",
+    "resp": "alto riesgo",
+    "nota": ""
+   },
+   "fuentes": [
+    "EUAI",
+    "RMF"
+   ]
+  },
+  "M6.5a": {
+   "id": "M6.5a",
+   "titulo": "Gobernar la IA en un organismo",
+   "explicacion": [
+    {
+     "t": "El **marco de gestión de riesgos de IA del NIST** (2023) organiza la tarea en cuatro funciones: (National Institute of Standards and Technology, 2023)",
+     "sub": [
+      "**Gobernar:** cultura, políticas, roles y procesos. Atraviesa todas las demás.",
+      "**Mapear:** entender el contexto y los riesgos de cada sistema.",
+      "**Medir:** analizar, evaluar y monitorear esos riesgos, con pruebas antes de implementar y durante la operación.",
+      "**Gestionar:** asignar recursos a los riesgos, y planificar cómo responder a incidentes, recuperarse y comunicarlo."
+     ]
+    },
+    {
+     "t": "Las funciones no son una lista de control ni pasos fijos: se aplican de forma continua en todo el ciclo de vida del sistema. (National Institute of Standards and Technology, 2023)"
+    },
+    {
+     "t": "Entre los resultados de \"gobernar\", el marco pide tener mecanismos para hacer un **inventario** de los sistemas de IA, roles y responsabilidades claros, revisiones periódicas y procesos para retirar sistemas de forma segura. (National Institute of Standards and Technology, 2023)"
+    },
+    {
+     "t": "Recomienda equipos diversos y multidisciplinarios, porque ayudan a detectar problemas. (National Institute of Standards and Technology, 2023)"
+    },
+    {
+     "t": "Piezas básicas para un organismo: una **política de uso de IA** (incluida la IA generativa), una persona o comité **responsable**, un **inventario** de sistemas y un procedimiento para clasificar cada uno por riesgo.",
+     "ruta": "F"
+    }
+   ],
+   "ejemplo": {
+    "F": "un comité de IA hace el inventario: encuentra un chatbot, un modelo de priorización y varias personas que usan asistentes generativos sin reglas. Escribe una política de uso y clasifica cada sistema.",
+    "C": "una empresa seria que usa IA debería poder decirte quién es responsable del sistema y cómo reclamar."
+   },
+   "preguntas": [
+    {
+     "flags": [
+      "S"
+     ],
+     "expl": "gobernar atraviesa las otras tres. Fuente: National Institute of Standards and Technology, 2023.",
+     "tipo": "mc",
+     "texto": "¿Cuáles son las cuatro funciones del marco de gestión de riesgos de IA del NIST?",
+     "opciones": [
+      {
+       "t": "Comprar, instalar, usar y borrar.",
+       "ok": false
+      },
+      {
+       "t": "Gobernar, mapear, medir y gestionar.",
+       "ok": true
+      },
+      {
+       "t": "Planificar, programar, probar y publicar.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "la cuarta, gobernar, da la cultura, las políticas y los roles. Fuente: National Institute of Standards and Technology, 2023.",
+     "tipo": "unir",
+     "texto": "Uní cada función con lo que hace.",
+     "pares": [
+      [
+       "entender el contexto y los riesgos",
+       "mapear"
+      ],
+      [
+       "evaluar y monitorear con pruebas",
+       "medir"
+      ],
+      [
+       "responder a incidentes y asignar recursos",
+       "gestionar"
+      ]
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "no son una lista de control y se aplican de forma continua en todo el ciclo de vida. Fuente: National Institute of Standards and Technology, 2023.",
+     "tipo": "vf",
+     "texto": "Verdadero o falso: según el NIST, las funciones son una lista de control que se completa una sola vez.",
+     "ok": false
+    },
+    {
+     "flags": [
+      "F"
+     ],
+     "expl": "sin saber qué sistemas hay, no se puede clasificarlos ni gestionarlos. Fuente: National Institute of Standards and Technology, 2023.",
+     "tipo": "mc",
+     "texto": "¿Qué es lo primero que conviene tener para gobernar la IA en un organismo?",
+     "opciones": [
+      {
+       "t": "Un inventario de los sistemas de IA que se usan.",
+       "ok": true
+      },
+      {
+       "t": "Un logo para el comité.",
+       "ok": false
+      },
+      {
+       "t": "El modelo más grande disponible.",
+       "ok": false
+      }
+     ]
+    }
+   ],
+   "min": 7,
+   "objetivo": "nombrar las cuatro funciones del marco del NIST y las piezas básicas de la gobernanza de IA en una institución.",
+   "arranque": {
+    "texto": "en tu organismo, ¿alguien sabe qué sistemas de IA se usan?",
+    "opciones": [
+     "Sí",
+     "No",
+     "No sé"
+    ]
+   },
+   "esquema": "cuatro funciones, con \"gobernar\" en el centro y mapear, medir y gestionar alrededor.",
+   "cierre": {
+    "texto": "¿qué función del NIST atraviesa a todas las demás?",
+    "resp": "gobernar",
+    "nota": ""
+   },
+   "fuentes": [
+    "RMF"
+   ]
+  },
+  "M6.6a": {
+   "id": "M6.6a",
+   "titulo": "Registros públicos de algoritmos",
+   "explicacion": [
+    {
+     "t": "Un **registro de algoritmos** es un sitio público donde un gobierno cuenta qué sistemas usa, para qué y quién responde por ellos."
+    },
+    {
+     "t": "**Helsinki** tiene un registro de IA que explica en qué servicios y cómo usa la ciudad la IA. Para cada sistema muestra una descripción, cuándo se usa, quién lo supervisa y cómo funciona. (City of Helsinki, s. f.)"
+    },
+    {
+     "t": "**Ámsterdam** publica sus algoritmos en el registro nacional de los Países Bajos: unos veinte sistemas, separados en algoritmos de impacto y otros, con su estado (en uso, en desarrollo, fuera de uso) y sus evaluaciones de impacto. (Het Algoritmeregister, s. f.)"
+    },
+    {
+     "t": "El **Reino Unido** tiene un estándar de registro (Government Digital Service, 2023) obligatorio para los ministerios y para ciertos organismos que prestan servicios al público. La información tiene que ser completa, abierta, entendible y de fácil acceso. (Government Digital Service, 2023)"
+    },
+    {
+     "t": "En **Chile**, el GobLab de la Universidad Adolfo Ibáñez mantiene una plataforma para conocer cómo el Estado automatiza decisiones, con un repositorio de algoritmos públicos. (GobLab UAI, s. f.)"
+    },
+    {
+     "t": "En Uruguay, las recomendaciones de transparencia algorítmica de Agesic proponen documentar los datos, el grado de automatización y la intervención humana. (Agesic y UAIP, 2024)"
+    }
+   ],
+   "ejemplo": {
+    "F": "una ficha de registro para un chatbot municipal: qué hace, qué datos usa, quién responde, si decide algo o solo informa, cómo reclamar.",
+    "C": "en el registro de Helsinki se puede ver quién supervisa cada sistema de IA de la ciudad."
+   },
+   "preguntas": [
+    {
+     "flags": [
+      "S"
+     ],
+     "expl": "busca que la ciudadanía sepa qué sistemas se usan. Fuentes: City of Helsinki, s. f.; Het Algoritmeregister, s. f.; Government Digital Service, 2023.",
+     "tipo": "mc",
+     "texto": "¿Qué es un registro de algoritmos?",
+     "opciones": [
+      {
+       "t": "Un archivo secreto con el código.",
+       "ok": false
+      },
+      {
+       "t": "Un sitio público donde un gobierno cuenta qué sistemas usa, para qué y quién responde.",
+       "ok": true
+      },
+      {
+       "t": "Una lista de empresas proveedoras.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "también para ciertos organismos que prestan servicios al público. Fuente: Government Digital Service, 2023.",
+     "tipo": "vf",
+     "texto": "Verdadero o falso: en el Reino Unido, el estándar de registro algorítmico es obligatorio para los ministerios.",
+     "ok": true
+    },
+    {
+     "flags": [],
+     "expl": "son tres modelos distintos de registro. Fuentes: City of Helsinki, s. f.; Het Algoritmeregister, s. f.; GobLab UAI, s. f..",
+     "tipo": "unir",
+     "texto": "Uní cada registro con su lugar.",
+     "pares": [
+      [
+       "registro de IA con responsable de supervisión por sistema",
+       "Helsinki"
+      ],
+      [
+       "registro nacional con algoritmos de impacto",
+       "Países Bajos (Ámsterdam)"
+      ],
+      [
+       "plataforma de algoritmos públicos de una universidad",
+       "Chile"
+      ]
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "coincide con lo que muestran los registros y con las recomendaciones de Agesic. Fuentes: City of Helsinki, s. f.; Agesic y UAIP, 2024.",
+     "tipo": "mc",
+     "texto": "¿Qué información conviene incluir en la ficha de un sistema?",
+     "opciones": [
+      {
+       "t": "Qué hace, qué datos usa, quién responde y cómo reclamar.",
+       "ok": true
+      },
+      {
+       "t": "Solo el precio.",
+       "ok": false
+      },
+      {
+       "t": "Solo el nombre del proveedor.",
+       "ok": false
+      }
+     ]
+    }
+   ],
+   "min": 6,
+   "objetivo": "explicar qué es un registro de algoritmos y qué información muestra.",
+   "arranque": {
+    "texto": "¿te gustaría poder buscar en una web qué algoritmos usa tu intendencia?",
+    "opciones": [
+     "Sí",
+     "No",
+     "Me da igual"
+    ]
+   },
+   "cierre": {
+    "texto": "¿cómo se llama el sitio público donde un gobierno lista los algoritmos que usa?",
+    "resp": "registro de algoritmos",
+    "nota": ""
+   },
+   "fuentes": [
+    "HEL",
+    "AMS",
+    "ATRS",
+    "GOBLAB",
+    "AGE-TA"
+   ]
+  },
+  "M6.6b": {
+   "id": "M6.6b",
+   "titulo": "Pedir información sobre un algoritmo",
+   "explicacion": [
+    {
+     "t": "En Uruguay, el acceso a la información pública es un derecho de **todas las personas**, sin discriminación por nacionalidad, y **sin necesidad de justificar** para qué se pide. (Ley N.º 18.381, 2008, art. 3)"
+    },
+    {
+     "t": "El pedido se hace **por escrito** ante el titular del organismo, con tu identificación, domicilio y forma de contacto, y una descripción clara de lo que pedís. (Ley N.º 18.381, 2008, art. 13)"
+    },
+    {
+     "t": "El organismo no está obligado a crear información que no tiene. Si no la tiene, tiene que decirlo por escrito. (Ley N.º 18.381, 2008, art. 14)"
+    },
+    {
+     "t": "Si el organismo se niega o no responde en plazo, se puede presentar una **acción de acceso a la información** ante la Justicia. (Ley N.º 18.381, 2008, arts. 22 y 23)"
+    },
+    {
+     "t": "La Estrategia Nacional de IA dice que, en el sector público, la transparencia incluye garantizar el acceso a la información pública sobre los sistemas de IA. (Agesic, 2024b, principio 6)"
+    }
+   ],
+   "ejemplo": {
+    "F": "si recibís un pedido sobre el sistema de priorización de tu oficina, tener la ficha de transparencia y el inventario al día hace que la respuesta sea rápida.",
+    "C": "un pedido posible: \"Solicito saber si el organismo usa sistemas de IA para asignar turnos, qué datos usan, si interviene una persona en la decisión y quién es responsable.\""
+   },
+   "preguntas": [
+    {
+     "flags": [
+      "S"
+     ],
+     "expl": "es un derecho de todas las personas, sin necesidad de justificar las razones. Fuente: Ley N.º 18.381, 2008, art. 3.",
+     "tipo": "mc",
+     "texto": "¿Hay que justificar para qué se pide información pública en Uruguay?",
+     "opciones": [
+      {
+       "t": "Sí, siempre.",
+       "ok": false
+      },
+      {
+       "t": "No, no hace falta justificarlo.",
+       "ok": true
+      },
+      {
+       "t": "Solo si sos periodista.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "así lo prevé la Ley 18.381. Fuente: Ley N.º 18.381, 2008.",
+     "tipo": "orden",
+     "texto": "Ordená los pasos.",
+     "items": [
+      "escribir el pedido con una descripción clara",
+      "presentarlo ante el titular del organismo",
+      "esperar la respuesta",
+      "si se niega o no responde, presentar una acción judicial"
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "no está obligado a producir información que no tiene; tiene que avisar por escrito que no la tiene. Fuente: Ley N.º 18.381, 2008, art. 14.",
+     "tipo": "vf",
+     "texto": "Verdadero o falso: un organismo tiene que crear un informe nuevo si se lo pedís, aunque no tenga esa información.",
+     "ok": false
+    },
+    {
+     "flags": [],
+     "expl": "son los requisitos del artículo 13. Fuente: Ley N.º 18.381, 2008.",
+     "tipo": "mc",
+     "texto": "¿Qué tiene que tener un pedido de acceso?",
+     "opciones": [
+      {
+       "t": "Tu identificación, domicilio, forma de contacto y una descripción clara de lo que pedís.",
+       "ok": true
+      },
+      {
+       "t": "Una justificación firmada por un abogado.",
+       "ok": false
+      },
+      {
+       "t": "El pago de una tasa.",
+       "ok": false
+      }
+     ]
+    }
+   ],
+   "min": 6,
+   "objetivo": "armar un pedido de acceso a la información pública sobre un sistema de IA.",
+   "arranque": {
+    "texto": "¿cualquier persona puede pedirle información a un organismo sobre un sistema que usa?",
+    "opciones": [
+     "Sí",
+     "Solo periodistas",
+     "No"
+    ]
+   },
+   "cierre": {
+    "texto": "¿qué acción judicial se puede presentar si un organismo no entrega información pública?",
+    "resp": "acción de acceso a la información",
+    "nota": ""
+   },
+   "fuentes": [
+    "L18381",
+    "ENIA"
+   ]
+  },
   "M7.1a": {
    "id": "M7.1a",
    "titulo": "Phishing potenciado con IA",
@@ -8082,6 +9151,168 @@ window.CONTENIDO = {
     "NIST"
    ]
   },
+  "M6-mision": {
+   "id": "M6-mision",
+   "tipo": "clasificar",
+   "titulo": "¿Qué riesgo tiene?",
+   "insignia": "Pirámide de riesgos",
+   "minimo": 9,
+   "consigna": "Cada tarjeta describe un uso de IA. Elegí su nivel de riesgo según el reglamento europeo.",
+   "cierre": [
+    "Para llevarte",
+    "El riesgo depende del uso, no de la tecnología.",
+    "La misma IA puede ser de riesgo mínimo en un corrector y de alto riesgo si decide sobre derechos."
+   ],
+   "cajas": [
+    {
+     "id": "prohibido",
+     "t": "Prohibido"
+    },
+    {
+     "id": "alto",
+     "t": "Alto riesgo"
+    },
+    {
+     "id": "transparencia",
+     "t": "Transparencia"
+    },
+    {
+     "id": "minimo",
+     "t": "Mínimo"
+    }
+   ],
+   "tarjetas": [
+    {
+     "id": "1",
+     "ruta": null,
+     "t": "Un sistema que puntúa a la ciudadanía según su comportamiento social para darle o negarle beneficios",
+     "caja": "prohibido",
+     "expl": "La puntuación social es una práctica prohibida (Comisión Europea, 2026)."
+    },
+    {
+     "id": "2",
+     "ruta": null,
+     "t": "Un sistema que califica exámenes en un centro educativo",
+     "caja": "alto",
+     "expl": "Puede determinar el acceso a la educación y la trayectoria de una persona (Comisión Europea, 2026)."
+    },
+    {
+     "id": "3",
+     "ruta": null,
+     "t": "Un chatbot que responde preguntas frecuentes en una web",
+     "caja": "transparencia",
+     "expl": "Tiene que avisar que la persona habla con una máquina (Comisión Europea, 2026)."
+    },
+    {
+     "id": "4",
+     "ruta": null,
+     "t": "Un filtro de correo no deseado",
+     "caja": "minimo",
+     "expl": "No tiene reglas nuevas (Comisión Europea, 2026)."
+    },
+    {
+     "id": "5",
+     "ruta": null,
+     "t": "Un video generado con IA que muestra a una persona real diciendo algo que no dijo",
+     "caja": "transparencia",
+     "expl": "Los deepfakes se tienen que etiquetar de forma visible (Comisión Europea, 2026)."
+    },
+    {
+     "id": "6",
+     "ruta": null,
+     "t": "Un sistema que ordena currículums para preseleccionar personal",
+     "caja": "alto",
+     "expl": "El empleo es un área de alto riesgo (Comisión Europea, 2026)."
+    },
+    {
+     "id": "7F",
+     "ruta": "F",
+     "t": "Un sistema que reconoce las emociones de los funcionarios por cámara durante la jornada",
+     "caja": "prohibido",
+     "expl": "El reconocimiento de emociones en el trabajo está prohibido (Comisión Europea, 2026)."
+    },
+    {
+     "id": "8F",
+     "ruta": "F",
+     "t": "Un sistema que ayuda a evaluar solicitudes de asilo o de residencia",
+     "caja": "alto",
+     "expl": "Migración, asilo y control de fronteras son áreas de alto riesgo (Comisión Europea, 2026)."
+    },
+    {
+     "id": "9F",
+     "ruta": "F",
+     "t": "Un asistente que sugiere correcciones de estilo en borradores internos",
+     "caja": "minimo",
+     "expl": "No decide sobre personas ni derechos (Comisión Europea, 2026)."
+    },
+    {
+     "id": "10F",
+     "ruta": "F",
+     "t": "Una base de caras armada descargando fotos de internet sin selección para reconocimiento facial",
+     "caja": "prohibido",
+     "expl": "La recolección masiva de imágenes faciales está prohibida (Comisión Europea, 2026)."
+    },
+    {
+     "id": "11F",
+     "ruta": "F",
+     "t": "El asistente virtual de un trámite en línea que conversa con la ciudadanía",
+     "caja": "transparencia",
+     "expl": "Tiene que informar que es una máquina (Comisión Europea, 2026)."
+    },
+    {
+     "id": "12F",
+     "ruta": "F",
+     "t": "Un sistema que ayuda a un juzgado a analizar hechos y normas para resolver",
+     "caja": "alto",
+     "expl": "La administración de justicia es un área de alto riesgo (Comisión Europea, 2026)."
+    },
+    {
+     "id": "7C",
+     "ruta": "C",
+     "t": "Una app que manipula a las personas para que hagan algo que las perjudica",
+     "caja": "prohibido",
+     "expl": "La manipulación dañina está prohibida (Comisión Europea, 2026)."
+    },
+    {
+     "id": "8C",
+     "ruta": "C",
+     "t": "Un videojuego con personajes manejados por IA",
+     "caja": "minimo",
+     "expl": "Los videojuegos con IA no tienen reglas nuevas (Comisión Europea, 2026)."
+    },
+    {
+     "id": "9C",
+     "ruta": "C",
+     "t": "Un sistema de puntaje crediticio que decide si te dan un préstamo",
+     "caja": "alto",
+     "expl": "El acceso a servicios esenciales es un área de alto riesgo (Comisión Europea, 2026)."
+    },
+    {
+     "id": "10C",
+     "ruta": "C",
+     "t": "Una cámara en clase que mide si los estudiantes están aburridos o contentos",
+     "caja": "prohibido",
+     "expl": "El reconocimiento de emociones en la educación está prohibido (Comisión Europea, 2026)."
+    },
+    {
+     "id": "11C",
+     "ruta": "C",
+     "t": "Una imagen falsa de una figura pública generada con IA",
+     "caja": "transparencia",
+     "expl": "Tiene que estar etiquetada como generada con IA (Comisión Europea, 2026)."
+    },
+    {
+     "id": "12C",
+     "ruta": "C",
+     "t": "El corrector ortográfico de tu celular",
+     "caja": "minimo",
+     "expl": "No tiene reglas nuevas (Comisión Europea, 2026)."
+    }
+   ],
+   "fuentes": [
+    "EUAI"
+   ]
+  },
   "M7.1-mision": {
    "id": "M7.1-mision",
    "tipo": "real-o-falso",
@@ -8525,6 +9756,46 @@ window.CONTENIDO = {
   "NUBEP": {
    "apa": "Agesic. (2023, 28 de marzo). *Principios generales de la Nube Pública en el Estado*.",
    "url": "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/comunicacion/publicaciones/principios-generales-nube-publica-estado"
+  },
+  "EUAI": {
+   "apa": "Comisión Europea. (2026, 27 de noviembre). *AI Act*. Shaping Europe's digital future.",
+   "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+  },
+  "L20212": {
+   "apa": "Ley N.º 20.212. Aprobación de rendición de cuentas y balance de ejecución presupuestal. Ejercicio 2022. (2023, 6 de noviembre). Artículo 74. IMPO.",
+   "url": "https://www.impo.com.uy/bases/leyes/20212-2023/74"
+  },
+  "RMF": {
+   "apa": "National Institute of Standards and Technology. (2023). *Artificial intelligence risk management framework (AI RMF 1.0)* (NIST AI 100-1). https://doi.org/10.6028/NIST.AI.100-1",
+   "url": "https://doi.org/10.6028/NIST.AI.100-1"
+  },
+  "D276": {
+   "apa": "Decreto N.º 276/025. Reglamentación de los arts. 74 y 75 de la Ley 20.212, relativos a la promoción de proyectos innovadores, en especial en el área de uso de datos e inteligencia artificial. (2025, 2 de diciembre). IMPO.",
+   "url": "https://www.impo.com.uy/bases/decretos/276-2025"
+  },
+  "OMNI": {
+   "apa": "Comisión Europea. (2025, 19 de noviembre). *Digital omnibus on AI regulation proposal*. Shaping Europe's digital future.",
+   "url": "https://digital-strategy.ec.europa.eu/en/library/digital-omnibus-ai-regulation-proposal"
+  },
+  "L18381": {
+   "apa": "Ley N.º 18.381. Ley sobre el derecho de acceso a la información pública. (2008, 17 de octubre). Texto actualizado en IMPO.",
+   "url": "https://www.impo.com.uy/bases/leyes/18381-2008"
+  },
+  "HEL": {
+   "apa": "City of Helsinki. (s. f.). *AI register*. Consultado el 1 de diciembre de 2026.",
+   "url": "https://www.hel.fi/en/decision-making/information-on-helsinki/design-and-digitalisation/digital-helsinki/ai-in-the-city-of-helsinkis-services/ai-register"
+  },
+  "AMS": {
+   "apa": "Het Algoritmeregister. (s. f.). *Gemeente Amsterdam* [Registro de algoritmos]. Consultado el 1 de diciembre de 2026.",
+   "url": "https://algoritmes.overheid.nl/nl/organisatie/gemeente-amsterdam"
+  },
+  "ATRS": {
+   "apa": "Government Digital Service. (2023). *Algorithmic Transparency Recording Standard hub* [Actualizado el 8 de mayo de 2025]. GOV.UK.",
+   "url": "https://www.gov.uk/government/collections/algorithmic-transparency-recording-standard-hub"
+  },
+  "GOBLAB": {
+   "apa": "GobLab UAI. (s. f.). *Plataforma de Algoritmos Públicos*. Universidad Adolfo Ibáñez. Consultado el 1 de diciembre de 2026.",
+   "url": "https://www.algoritmospublicos.cl/"
   },
   "AG-PH": {
    "apa": "Agesic. (2026b, 25 de marzo). *¿Qué es el phishing y cómo prevenirlo?* Seguro te Conectás.",
