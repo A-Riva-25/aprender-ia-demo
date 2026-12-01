@@ -7,6 +7,7 @@ window.CONTENIDO = {
    "ilus": "grafico-lupa",
    "bajada": "Un modelo mental claro de la IA, sin mitos ni tecnicismos.",
    "mision_tras": "M1.4a",
+   "categoria": "Educación",
    "lecciones": [
     "M1.1a",
     "M1.1b",
@@ -20,7 +21,15 @@ window.CONTENIDO = {
     "M1.5b",
     "M1.5c"
    ],
-   "mision": "M1-mision"
+   "mision": "M1-mision",
+   "gama": {
+    "marca": "#0a93c8",
+    "p": "#086e96",
+    "hover": "#065878",
+    "oscuro": "#04425a",
+    "tinte": "#cde1e1",
+    "resalte": "#fdf24b"
+   }
   },
   {
    "id": "M2",
@@ -28,6 +37,7 @@ window.CONTENIDO = {
    "ilus": "rompecabezas-equipos",
    "bajada": "Pedir bien, verificar siempre y saber qué no cargar.",
    "mision_tras": "M2.4a",
+   "categoria": "Capital Humano",
    "lecciones": [
     "M2.1a",
     "M2.1b",
@@ -42,7 +52,15 @@ window.CONTENIDO = {
     "M2.5b",
     "M2.6a"
    ],
-   "mision": "M2-mision"
+   "mision": "M2-mision",
+   "gama": {
+    "marca": "#d71fc3",
+    "p": "#b71aa6",
+    "hover": "#921585",
+    "oscuro": "#610e58",
+    "tinte": "#eecfe0",
+    "resalte": "#f7eb9c"
+   }
   },
   {
    "id": "M3",
@@ -50,6 +68,7 @@ window.CONTENIDO = {
    "ilus": "dimensiones",
    "bajada": "Sesgos, transparencia, datos personales y supervisión humana.",
    "mision_tras": "M3.3b",
+   "categoria": "Desarrollo Humano",
    "lecciones": [
     "M3.1a",
     "M3.1b",
@@ -64,7 +83,15 @@ window.CONTENIDO = {
     "M3.6a",
     "M3.6b"
    ],
-   "mision": "M3-mision"
+   "mision": "M3-mision",
+   "gama": {
+    "marca": "#8b4b74",
+    "p": "#8b4b74",
+    "hover": "#6f3c5d",
+    "oscuro": "#3f2234",
+    "tinte": "#e2d6d4",
+    "resalte": "#fdf24b"
+   }
   },
   {
    "id": "M4",
@@ -72,6 +99,7 @@ window.CONTENIDO = {
    "ilus": "checklist-territorio",
    "bajada": "Calidad, gobernanza, datos abiertos e interoperabilidad.",
    "mision_tras": "M4.1b",
+   "categoria": "Servicios Públicos",
    "lecciones": [
     "M4.1a",
     "M4.1b",
@@ -86,7 +114,15 @@ window.CONTENIDO = {
     "M4.6a",
     "M4.6b"
    ],
-   "mision": "M4-mision"
+   "mision": "M4-mision",
+   "gama": {
+    "marca": "#6b50a1",
+    "p": "#6b50a1",
+    "hover": "#564081",
+    "oscuro": "#302448",
+    "tinte": "#dcd6db",
+    "resalte": "#fdf24b"
+   }
   },
   {
    "id": "M5",
@@ -94,6 +130,7 @@ window.CONTENIDO = {
    "ilus": "orbitas-conexion",
    "bajada": "Nube, modelos abiertos, costos, soberanía y energía.",
    "mision_tras": "M5.2b",
+   "categoria": "Finanzas Municipales",
    "lecciones": [
     "M5.1a",
     "M5.2a",
@@ -107,7 +144,15 @@ window.CONTENIDO = {
     "M5.6b",
     "M5.6c"
    ],
-   "mision": "M5-mision"
+   "mision": "M5-mision",
+   "gama": {
+    "marca": "#162d56",
+    "p": "#162d56",
+    "hover": "#122445",
+    "oscuro": "#0a1427",
+    "tinte": "#cfd1cf",
+    "resalte": "#fdf24b"
+   }
   },
   {
    "id": "M6",
@@ -115,6 +160,7 @@ window.CONTENIDO = {
    "ilus": "espiral-sistemas",
    "bajada": "Niveles de riesgo, normas uruguayas, gobernanza institucional y registros de algoritmos.",
    "mision_tras": "M6.2a",
+   "categoria": "Gestión y Gobernanza",
    "lecciones": [
     "M6.1a",
     "M6.2a",
@@ -126,7 +172,15 @@ window.CONTENIDO = {
     "M6.6a",
     "M6.6b"
    ],
-   "mision": "M6-mision"
+   "mision": "M6-mision",
+   "gama": {
+    "marca": "#527c97",
+    "p": "#4a7088",
+    "hover": "#3b5a6d",
+    "oscuro": "#253844",
+    "tinte": "#d8ddd9",
+    "resalte": "#fdf24b"
+   }
   },
   {
    "id": "M7.1",
@@ -134,13 +188,22 @@ window.CONTENIDO = {
    "ilus": "faro",
    "bajada": "Phishing, deepfakes y qué hacer si algo sale mal.",
    "mision_tras": "M7.1c",
+   "categoria": "Seguridad Ciudadana",
    "lecciones": [
     "M7.1a",
     "M7.1b",
     "M7.1c",
     "M7.1d"
    ],
-   "mision": "M7.1-mision"
+   "mision": "M7.1-mision",
+   "gama": {
+    "marca": "#c49628",
+    "p": "#7f621a",
+    "hover": "#664e15",
+    "oscuro": "#584412",
+    "tinte": "#ebe2c8",
+    "resalte": "#fdf24b"
+   }
   },
   {
    "id": "M7",
@@ -148,6 +211,7 @@ window.CONTENIDO = {
    "ilus": "red-personas",
    "bajada": "Filtración de datos, inyección de instrucciones, agentes, desinformación y el marco uruguayo.",
    "mision_tras": "M7.3c",
+   "categoria": "Seguridad Ciudadana",
    "lecciones": [
     "M7.2a",
     "M7.3a",
@@ -159,7 +223,15 @@ window.CONTENIDO = {
     "M7.6a",
     "M7.6b"
    ],
-   "mision": "M7-mision"
+   "mision": "M7-mision",
+   "gama": {
+    "marca": "#c49628",
+    "p": "#7f621a",
+    "hover": "#664e15",
+    "oscuro": "#584412",
+    "tinte": "#ebe2c8",
+    "resalte": "#fdf24b"
+   }
   },
   {
    "id": "M8",
@@ -167,6 +239,7 @@ window.CONTENIDO = {
    "ilus": "pasos-metas",
    "bajada": "Del problema al piloto: viabilidad, compras, contratos, evaluación de impacto y medición.",
    "mision_tras": "M8.4a",
+   "categoria": "Desarrollo Económico",
    "lecciones": [
     "M8.1a",
     "M8.1b",
@@ -178,7 +251,15 @@ window.CONTENIDO = {
     "M8.4b",
     "M8.5a"
    ],
-   "mision": "M8-mision"
+   "mision": "M8-mision",
+   "gama": {
+    "marca": "#34a2a2",
+    "p": "#247171",
+    "hover": "#1d5a5a",
+    "oscuro": "#174949",
+    "tinte": "#d4e4db",
+    "resalte": "#fdf24b"
+   }
   }
  ],
  "lecciones": {

@@ -118,6 +118,18 @@
     var n = vencidos().length, c = document.getElementById("cuenta-repaso"); c.hidden = !n; c.textContent = Math.min(n, TOPE_REPASO);
   }
   function ir(h) { if (location.hash === h) router(); else location.hash = h; }
+  /* ---------- Color por módulo (manual de marca RIL: color de la categoría temática y su gama) ---------- */
+  var VARS = { p: "--p", hover: "--p-hover", oscuro: "--p-oscuro", tinte: "--p-tinte", resalte: "--amarillo" };
+  function varsModulo(m) {
+    if (!m || !m.gama) return "";
+    return Object.keys(VARS).map(function (k) { return VARS[k] + ":" + m.gama[k]; }).join(";");
+  }
+  function tema(m) {
+    var st = document.documentElement.style;
+    Object.keys(VARS).forEach(function (k) { if (m && m.gama) st.setProperty(VARS[k], m.gama[k]); else st.removeProperty(VARS[k]); });
+  }
+  function moduloDeMision(id) { return C.modulos.filter(function (m) { return m.mision === id; })[0]; }
+
   function router() {
     if (limpiarTeclas) { limpiarTeclas(); limpiarTeclas = null; }
     var p = (location.hash || "#/").slice(2).split("/");
@@ -125,8 +137,10 @@
     semanaActual();
     var v = { "bienvenida": vBienvenida, "inicio": vInicio, "ruta": vRuta, "modulo": vModulo, "leccion": vLeccion, "repaso": vRepaso, "mision": vMision, "progreso": vProgreso }[p[0]] || vInicio;
     var tab = { modulo: "ruta", leccion: "ruta", mision: "ruta" }[p[0]] || p[0] || "inicio";
+    var arg = decodeURIComponent(p[1] || "");
+    tema(p[0] === "modulo" ? C.modulos.filter(function (m) { return m.id === arg; })[0] : p[0] === "leccion" ? moduloDe(arg) : p[0] === "mision" ? moduloDeMision(arg) : null);
     pintarBarra(tab);
-    v(decodeURIComponent(p[1] || ""));
+    v(arg);
     window.scrollTo(0, 0);
     $app.focus({ preventScroll: true });
   }
@@ -178,16 +192,16 @@
     var misionPend = C.modulos.filter(function (m) { var mi = S.misiones[m.mision]; return misionDisponible(m) && !(mi && mi.superada); })[0];
     if (misionPend && (!sig || moduloDe(sig) !== misionPend || sig === misionPend.mision_tras)) {
       var mi = C.misiones[misionPend.mision];
-      return accion(mi.tipo === "clasificar" ? "pasos-juego" : "mano-bandera", "Misión desbloqueada", mi.titulo, "Poné a prueba lo que aprendiste con casos.", "#/mision/" + mi.id, "Jugar la misión");
+      return accion(mi.tipo === "clasificar" ? "pasos-juego" : "mano-bandera", "Misión desbloqueada", mi.titulo, "Poné a prueba lo que aprendiste con casos.", "#/mision/" + mi.id, "Jugar la misión", moduloDeMision(mi.id));
     }
     if (sig) {
       var L = C.lecciones[sig], emp = !!S.lecciones[sig];
-      return accion(moduloDe(sig).ilus, emp ? "Seguí donde dejaste" : "Lo que sigue", L.id + " · " + L.titulo, L.min + " minutos. " + L.objetivo.charAt(0).toUpperCase() + L.objetivo.slice(1), "#/leccion/" + sig, emp ? "Continuar" : "Empezar");
+      return accion(moduloDe(sig).ilus, emp ? "Seguí donde dejaste" : "Lo que sigue", L.id + " · " + L.titulo, L.min + " minutos. " + L.objetivo.charAt(0).toUpperCase() + L.objetivo.slice(1), "#/leccion/" + sig, emp ? "Continuar" : "Empezar", moduloDe(sig));
     }
     return accion("persona-crecimiento", "Todo al día", "Terminaste el prototipo", "Volvé cuando tengas repasos pendientes: te vamos a esperar con pocas preguntas.", "#/progreso", "Ver tu progreso");
   }
-  function accion(il, kick, tit, txt, href, btn) {
-    return '<div class="accion"><div class="art">' + img(il) + '</div><div><p class="kicker">' + esc(kick) + "</p><h3 style=\"font-size:26px\">" + esc(tit) + '</h3><p class="small" style="margin:4px 0 14px">' + esc(txt) + '</p><a class="btn" href="' + href + '">' + esc(btn) + ico("flecha") + "</a></div></div>";
+  function accion(il, kick, tit, txt, href, btn, mod) {
+    return '<div class="accion" style="' + varsModulo(mod) + '"><div class="art">' + img(il) + '</div><div><p class="kicker">' + esc(kick) + "</p><h3 style=\"font-size:26px\">" + esc(tit) + '</h3><p class="small" style="margin:4px 0 14px">' + esc(txt) + '</p><a class="btn" href="' + href + '">' + esc(btn) + ico("flecha") + "</a></div></div>";
   }
   function vInicio() {
     var sem = semanaActual(), hechas = sem.hechas.length;
@@ -206,7 +220,7 @@
   function tarjetaModulo(m) {
     var vistas = m.lecciones.filter(function (l) { return S.lecciones[l] && S.lecciones[l].hecha; }).length;
     var min = m.lecciones.reduce(function (a, l) { return a + C.lecciones[l].min; }, 0);
-    return '<a class="card modcard" href="#/modulo/' + m.id + '"><div class="art">' + img(m.ilus) + '</div><div><p class="kicker">' + m.id + "</p><h3>" + esc(m.titulo) + '</h3><span class="small">' + esc(m.bajada) + "</span>" +
+    return '<a class="card modcard" style="' + varsModulo(m) + '" href="#/modulo/' + m.id + '"><div class="art">' + img(m.ilus) + '</div><div><p class="kicker">' + m.id + "</p><h3>" + esc(m.titulo) + '</h3><span class="small">' + esc(m.bajada) + "</span>" +
       '<ul class="facts"><li>' + ico("hora") + min + ' min</li><li>' + ico("tilde") + vistas + "/" + m.lecciones.length + " hechas</li></ul></div></a>";
   }
   function vRuta() {
@@ -442,7 +456,7 @@
     function pintar() {
       if (i >= cola.length) {
         if (ok && S.insignias.indexOf("repaso-a-tiempo") < 0) { S.insignias.push("repaso-a-tiempo"); guardar(); }
-        revisarInsignias();
+        revisarInsignias(); tema(null);
         $app.innerHTML = '<div class="player"><div class="paso"><div class="celebra">' + img("checklist", "", "").replace("<img", '<img style="width:90px"') + '<div><p class="kicker">Repaso terminado</p><h2 style="margin:0">Hecho por <mark>hoy</mark></h2></div></div>' +
           '<div class="grid2" style="margin-top:20px"><div class="card"><p class="kicker">Recordaste</p><p class="resumen-num" style="margin:0">' + ok + "/" + cola.length + '</p></div><div class="card"><p class="kicker">Puntos de aprendizaje</p><p class="resumen-num" style="margin:0">+' + ganados + "</p></div></div>" +
           (fallados.length ? '<p style="margin-top:16px">Vuelven mañana: ' + fallados.map(function (f) { return "<b>" + f + "</b>"; }).join(", ") + ". Si querés, repasá la explicación.</p>" : "") +
@@ -450,6 +464,7 @@
         pintarBarra("repaso"); return;
       }
       var item = buscarItem(cola[i]), L = C.lecciones[item.lid];
+      tema(moduloDe(item.lid));
       $app.innerHTML = '<div class="player"><p class="kicker" style="margin-top:20px">Repaso · ' + (i + 1) + " de " + cola.length + " · " + item.lid + " " + esc(L.titulo) + '</p><div class="segmentos" aria-hidden="true">' + cola.map(function (c, k) { return '<i class="' + (k < i ? "ok" : k === i ? "act" : "") + '"></i>'; }).join("") + '</div><div class="paso" id="q"></div></div>';
       pintarPregunta($app.querySelector("#q"), item, function (bien) {
         if (bien) ok++; else if (fallados.indexOf(item.lid) < 0) fallados.push(item.lid);
