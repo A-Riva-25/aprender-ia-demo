@@ -160,6 +160,25 @@ window.CONTENIDO = {
     "M7.6b"
    ],
    "mision": "M7-mision"
+  },
+  {
+   "id": "M8",
+   "titulo": "Proyectos de IA en el Estado",
+   "ilus": "pasos-metas",
+   "bajada": "Del problema al piloto: viabilidad, compras, contratos, evaluación de impacto y medición.",
+   "mision_tras": "M8.4a",
+   "lecciones": [
+    "M8.1a",
+    "M8.1b",
+    "M8.2a",
+    "M8.2b",
+    "M8.3a",
+    "M8.3b",
+    "M8.4a",
+    "M8.4b",
+    "M8.5a"
+   ],
+   "mision": "M8-mision"
   }
  ],
  "lecciones": {
@@ -9598,6 +9617,1072 @@ window.CONTENIDO = {
     "ENCS",
     "MCU"
    ]
+  },
+  "M8.1a": {
+   "id": "M8.1a",
+   "titulo": "Primero, el problema",
+   "explicacion": [
+    {
+     "t": "La primera pregunta no es qué herramienta contratar. Es qué problema público se quiere resolver, con qué datos, bajo qué reglas y sin delegar qué decisiones. La IA responde a una prioridad de gestión, no a una moda ni a la oferta de un proveedor. (RIL, 2026a)"
+    },
+    {
+     "t": "La forma más efectiva de evitar el costo y la huella de la IA es no usarla cuando no hace falta, y para eso hay que definir bien el problema. (Lipstein, 2026) Las guías de desarrollo seguro también piden confirmar que la IA es la herramienta adecuada antes de diseñar. (National Cyber Security Centre et al., 2023)"
+    },
+    {
+     "t": "Criterios para priorizar un caso de uso: (RIL, 2026a)",
+     "sub": [
+      "**Impacto:** ¿cuántas personas se benefician y cuánto mejora el servicio?",
+      "**Datos:** ¿existen, son confiables y se pueden usar legalmente?",
+      "**Integración:** ¿con cuántos sistemas hay que conectarse?",
+      "**Costo:** ¿cuánto cuesta hoy y cuánto si el uso crece?",
+      "**Riesgo:** ¿afecta derechos, personas o recursos públicos?",
+      "**Capacidad:** ¿hay un equipo que pueda implementarlo y sostenerlo?"
+     ]
+    },
+    {
+     "t": "Sin datos ordenados, ninguna IA hace magia: si los datos están desactualizados, incompletos o reproducen desigualdades, la tecnología puede amplificar el problema. (RIL, 2026a)"
+    }
+   ],
+   "ejemplo": {
+    "F": "\"queremos un chatbot\" no es un problema. \"Las consultas sobre el trámite de habilitación tardan diez días en responderse\" sí lo es, y permite medir si la solución funciona.",
+    "C": "si tu intendencia anuncia un sistema con IA, podés preguntar qué problema resuelve y cómo van a saber si funcionó."
+   },
+   "preguntas": [
+    {
+     "flags": [
+      "S"
+     ],
+     "expl": "la IA responde a una prioridad de gestión, no a la oferta de un proveedor. Fuente: RIL, 2026a.",
+     "tipo": "mc",
+     "texto": "Según el manual de RIL, ¿cuál es la primera pregunta antes de incorporar IA?",
+     "opciones": [
+      {
+       "t": "Qué asistente está de moda.",
+       "ok": false
+      },
+      {
+       "t": "Qué problema público se quiere resolver, con qué datos y bajo qué reglas.",
+       "ok": true
+      },
+      {
+       "t": "Cuál es el proveedor más grande.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "son tres de los seis criterios de priorización. Fuente: RIL, 2026a.",
+     "tipo": "unir",
+     "texto": "Uní cada criterio con su pregunta.",
+     "pares": [
+      [
+       "impacto",
+       "¿cuántas personas se benefician?"
+      ],
+      [
+       "datos",
+       "¿existen y se pueden usar legalmente?"
+      ],
+      [
+       "capacidad",
+       "¿hay un equipo para sostenerlo?"
+      ]
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "sin datos ordenados, ninguna IA hace magia; con datos malos, puede amplificar el problema. Fuente: RIL, 2026a.",
+     "tipo": "vf",
+     "texto": "Verdadero o falso: con un buen modelo de IA, no importa el estado de los datos.",
+     "ok": false
+    },
+    {
+     "flags": [],
+     "expl": "un buen problema es concreto y medible, y no presupone la solución.",
+     "tipo": "mc",
+     "texto": "¿Cuál de estos es un problema bien formulado?",
+     "opciones": [
+      {
+       "t": "\"Necesitamos IA.\"",
+       "ok": false
+      },
+      {
+       "t": "\"Los reclamos de alumbrado tardan 15 días en derivarse al área correcta.\"",
+       "ok": true
+      },
+      {
+       "t": "\"Queremos el mismo chatbot que la ciudad vecina.\"",
+       "ok": false
+      }
+     ]
+    }
+   ],
+   "min": 6,
+   "objetivo": "decidir si un problema público se resuelve con IA usando criterios concretos.",
+   "arranque": {
+    "texto": "un proveedor ofrece un chatbot \"llave en mano\". ¿Qué pregunta va primero?",
+    "opciones": [
+     "¿Cuánto cuesta?",
+     "¿Qué problema resuelve?",
+     "¿Qué modelo usa?"
+    ]
+   },
+   "esquema": "embudo: problema público → datos → riesgo → costo → capacidad → ¿IA sí o no?",
+   "mito": "\"Si no usamos IA, quedamos atrás.\"",
+   "cierre": {
+    "texto": "¿qué va primero en un proyecto de IA: la herramienta o el problema?",
+    "resp": "el problema",
+    "nota": ""
+   },
+   "fuentes": [
+    "RIL-MAN",
+    "DS-GREEN",
+    "NCSC-SEC"
+   ]
+  },
+  "M8.1b": {
+   "id": "M8.1b",
+   "titulo": "¿Qué tan viable es?",
+   "explicacion": [
+    {
+     "t": "El mapa de viabilidad de RIL compara seis familias de soluciones de IA para gobiernos locales según tres momentos: qué **precondición** piden, qué tan **compleja** es implementarlas y qué exige **sostenerlas**. Mira infraestructura, capacidades, datos, regulación, complejidad, costo variable y soporte externo. (RIL, 2026b)"
+    },
+    {
+     "t": "En su valoración ilustrativa: (RIL, 2026b)",
+     "sub": [
+      "**Chatbots y asistentes virtuales:** esfuerzo bajo, impacto muy alto.",
+      "**Automatización de documentos y procesos:** esfuerzo medio, impacto medio.",
+      "**Analítica predictiva:** esfuerzo alto, impacto muy alto; pide muchos datos y capacidades.",
+      "**Visión por computadora:** esfuerzo alto, impacto alto; exige mucha infraestructura y tiene regulación alta.",
+      "**Internet de las cosas y sensores:** esfuerzo alto, impacto alto.",
+      "**Agentes autónomos:** esfuerzo muy alto; impacto alto en potencia, pero hoy es lo que menos se adopta."
+     ]
+    },
+    {
+     "t": "El propio mapa aclara que es una valoración para ordenar la conversación, no una medición: cada equipo la ajusta con su diagnóstico. (RIL, 2026b)"
+    },
+    {
+     "t": "Antes de priorizar conviene medir la preparación de la institución: el estado de la ciberseguridad, la calidad y conexión de las bases de datos y la capacidad técnica. (RIL, 2026a)"
+    }
+   ],
+   "ejemplo": {
+    "F": "una intendencia con pocos datos ordenados empieza por un asistente que responde con documentos autorizados, antes que por un modelo predictivo de focalización social.",
+    "C": "que un servicio público tenga un chatbot es más común y más simple que tener cámaras con reconocimiento automático, que además requieren más control."
+   },
+   "preguntas": [
+    {
+     "flags": [
+      "S"
+     ],
+     "expl": "su esfuerzo es bajo y su impacto, muy alto, en la valoración ilustrativa. Fuente: RIL, 2026b.",
+     "tipo": "mc",
+     "texto": "En el mapa de viabilidad de RIL, ¿qué familia de soluciones tiene el menor esfuerzo?",
+     "opciones": [
+      {
+       "t": "Chatbots y asistentes virtuales.",
+       "ok": true
+      },
+      {
+       "t": "Agentes autónomos.",
+       "ok": false
+      },
+      {
+       "t": "Visión por computadora.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "bajo, medio, alto y muy alto, según el mapa. Fuente: RIL, 2026b.",
+     "tipo": "orden",
+     "texto": "Ordená de menor a mayor esfuerzo.",
+     "items": [
+      "chatbots",
+      "automatización de documentos",
+      "analítica predictiva",
+      "agentes autónomos"
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "es una valoración ilustrativa; cada equipo la ajusta con su diagnóstico. Fuente: RIL, 2026b.",
+     "tipo": "vf",
+     "texto": "Verdadero o falso: el mapa de viabilidad es una medición exacta que sirve igual para todos los gobiernos.",
+     "ok": false
+    },
+    {
+     "flags": [],
+     "expl": "muestra qué soluciones son viables hoy. Fuente: RIL, 2026a.",
+     "tipo": "mc",
+     "texto": "¿Qué conviene medir antes de priorizar?",
+     "opciones": [
+      {
+       "t": "La preparación: ciberseguridad, bases de datos y capacidad técnica.",
+       "ok": true
+      },
+      {
+       "t": "Solo el presupuesto.",
+       "ok": false
+      },
+      {
+       "t": "La cantidad de proveedores.",
+       "ok": false
+      }
+     ]
+    }
+   ],
+   "min": 6,
+   "objetivo": "comparar familias de soluciones de IA por esfuerzo e impacto.",
+   "arranque": {
+    "texto": "¿qué es más fácil de implementar en una intendencia: un chatbot de trámites o cámaras con visión por computadora?",
+    "opciones": [
+     "El chatbot",
+     "Las cámaras",
+     "Igual"
+    ]
+   },
+   "esquema": "matriz de dos ejes: esfuerzo (horizontal) e impacto (vertical), con las seis familias ubicadas.",
+   "cierre": {
+    "texto": "¿qué tres momentos mira el mapa de viabilidad?",
+    "resp": "precondición, complejidad y sostenimiento",
+    "nota": ""
+   },
+   "fuentes": [
+    "RIL-MAPA",
+    "RIL-MAN"
+   ]
+  },
+  "M8.2a": {
+   "id": "M8.2a",
+   "titulo": "Ciclo de vida y equipo",
+   "explicacion": [
+    {
+     "t": "Un proyecto de IA no termina al instalarse. Las guías internacionales de desarrollo seguro lo dividen en diseño, desarrollo, despliegue y operación, y el marco del NIST pide gestionar los riesgos en todo el ciclo de vida, incluido el retiro seguro del sistema. (National Cyber Security Centre et al., 2023; National Institute of Standards and Technology, 2023)"
+    },
+    {
+     "t": "Si la IA queda solo en manos del área de tecnología, el gobierno pierde capacidad de decidir sobre lo que más importa: qué problemas resolver, con qué datos, con qué proveedores y bajo qué reglas. (RIL, 2026a)"
+    },
+    {
+     "t": "En el plan de 60 días del manual de RIL, el primer paso es nombrar una persona responsable política y otra técnica, y sumar a las áreas de modernización, atención ciudadana, legales, compras y a las que conocen el problema. (RIL, 2026a)"
+    },
+    {
+     "t": "Las políticas más transformadoras nacen de equipos interdisciplinarios con un objetivo común. Pero hay una base que no se puede saltear: procesos claros, herramientas definidas y bases de datos que se comuniquen. (RIL, 2026a)"
+    },
+    {
+     "t": "Un caso del taller de Rosario: un prototipo de presupuesto georreferenciado se diseñó en un día con IA, pero cargar y validar los datos llevó una semana de trabajo entre áreas. Construir es cada vez más rápido; validar datos y acordar con las áreas no se saltea. (RIL, 2026a)"
+    }
+   ],
+   "ejemplo": {
+    "F": "para un asistente de reclamos, el equipo incluye a atención ciudadana (conoce el problema), TI (integra los sistemas), legales (datos personales), compras y una persona responsable política.",
+    "C": "cuando un servicio público con IA funciona bien, detrás suele haber gente de varias áreas, no solo informáticos."
+   },
+   "preguntas": [
+    {
+     "flags": [
+      "S"
+     ],
+     "expl": "la IA es un tema estratégico, no solo técnico. Fuente: RIL, 2026a.",
+     "tipo": "mc",
+     "texto": "Según el manual de RIL, ¿qué pasa si la IA queda solo en manos del área de tecnología?",
+     "opciones": [
+      {
+       "t": "Se implementa más rápido y mejor.",
+       "ok": false
+      },
+      {
+       "t": "El gobierno pierde capacidad de decidir qué problemas resolver y bajo qué reglas.",
+       "ok": true
+      },
+      {
+       "t": "No pasa nada.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "el ciclo sigue después del despliegue, hasta el retiro. Fuentes: National Cyber Security Centre et al., 2023; National Institute of Standards and Technology, 2023.",
+     "tipo": "orden",
+     "texto": "Ordená las etapas.",
+     "items": [
+      "diseño",
+      "desarrollo o compra",
+      "piloto",
+      "despliegue",
+      "monitoreo",
+      "retiro"
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "el prototipo llevó un día; los datos, una semana de trabajo entre áreas. Fuente: RIL, 2026a.",
+     "tipo": "vf",
+     "texto": "Verdadero o falso: en el caso de Rosario, lo que más tiempo llevó fue validar los datos, no construir el prototipo.",
+     "ok": true
+    },
+    {
+     "flags": [],
+     "expl": "primero se ordenan las decisiones y el equipo. Fuente: RIL, 2026a.",
+     "tipo": "mc",
+     "texto": "¿Cuál es el primer paso del plan de 60 días de RIL?",
+     "opciones": [
+      {
+       "t": "Nombrar una persona responsable política y otra técnica, y sumar a las áreas involucradas.",
+       "ok": true
+      },
+      {
+       "t": "Comprar una herramienta.",
+       "ok": false
+      },
+      {
+       "t": "Lanzar un asistente virtual.",
+       "ok": false
+      }
+     ]
+    }
+   ],
+   "min": 6,
+   "objetivo": "describir las etapas de un proyecto de IA y quiénes tienen que participar.",
+   "arranque": {
+    "texto": "¿quién debería liderar un proyecto de IA en un organismo?",
+    "opciones": [
+     "El área de TI",
+     "Un equipo de varias áreas",
+     "El proveedor"
+    ]
+   },
+   "esquema": "ciclo: problema → datos → diseño → desarrollo o compra → prueba → piloto → despliegue → monitoreo → retiro.",
+   "cierre": {
+    "texto": "¿qué etapa del ciclo de vida se suele olvidar al final?",
+    "resp": "el retiro",
+    "nota": "del sistema"
+   },
+   "fuentes": [
+    "NCSC-SEC",
+    "RMF",
+    "RIL-MAN"
+   ]
+  },
+  "M8.2b": {
+   "id": "M8.2b",
+   "titulo": "Probar en pequeño",
+   "explicacion": [
+    {
+     "t": "El manual de RIL propone probar en pequeño: un problema prioritario, un piloto acotado con revisión humana y una meta medible. Después, decidir si corresponde **escalar, ajustar o detener**. (RIL, 2026a)"
+    },
+    {
+     "t": "Un **espacio de prueba** interno es un lugar seguro, con herramientas habilitadas, donde las personas registran cómo usan la IA. Sirve para detectar usos que conviene escalar a todo el gobierno. (RIL, 2026a)"
+    },
+    {
+     "t": "Cuando una prueba necesita excepciones a una norma, en Uruguay existe la figura de los **entornos controlados de prueba** (Decreto 276/025): temporales, de hasta dos años, con supervisión y garantías. (Decreto N.º 276/025, 2025)"
+    },
+    {
+     "t": "En el caso hipotético del manual, el primer piloto asiste la clasificación y la respuesta inicial de reclamos, responde solo con documentos autorizados, cita sus fuentes y siempre tiene revisión humana. La IA no decide sanciones, beneficios ni inspecciones. (RIL, 2026a)"
+    }
+   ],
+   "ejemplo": {
+    "F": "un piloto de tres meses en una sola oficina, con meta \"bajar el tiempo de derivación de reclamos de 15 a 5 días\" y revisión humana de cada derivación. Al terminar, se decide: escalar, ajustar o detener.",
+    "C": "que un servicio con IA arranque como \"prueba\" en un barrio o un trámite es una buena señal: se puede corregir antes de llegar a todos."
+   },
+   "preguntas": [
+    {
+     "flags": [
+      "S"
+     ],
+     "expl": "así se aprende antes de escalar. Fuente: RIL, 2026a.",
+     "tipo": "mc",
+     "texto": "Según el manual de RIL, ¿qué tiene que tener un buen piloto?",
+     "opciones": [
+      {
+       "t": "Todo el organismo involucrado desde el primer día.",
+       "ok": false
+      },
+      {
+       "t": "Un problema prioritario, un alcance acotado, revisión humana y una meta medible.",
+       "ok": true
+      },
+      {
+       "t": "El modelo más grande disponible.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "detener también es un resultado válido. Fuente: RIL, 2026a.",
+     "tipo": "mc",
+     "texto": "¿Qué tres decisiones se toman al terminar un piloto?",
+     "opciones": [
+      {
+       "t": "Escalar, ajustar o detener.",
+       "ok": true
+      },
+      {
+       "t": "Comprar, vender o alquilar.",
+       "ok": false
+      },
+      {
+       "t": "Publicar, borrar o esconder.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "detener es una de las tres decisiones previstas; evita gastar recursos en algo que no funciona. Fuente: RIL, 2026a.",
+     "tipo": "vf",
+     "texto": "Verdadero o falso: detener un piloto que no cumplió su meta es un fracaso que hay que evitar a toda costa.",
+     "ok": false
+    },
+    {
+     "flags": [
+      "F"
+     ],
+     "expl": "son temporales, supervisados y con garantías. Fuente: Decreto N.º 276/025, 2025.",
+     "tipo": "mc",
+     "texto": "Si una prueba necesita una excepción a una norma vigente, ¿qué figura prevé Uruguay?",
+     "opciones": [
+      {
+       "t": "Los entornos controlados de prueba del Decreto 276/025.",
+       "ok": true
+      },
+      {
+       "t": "Ninguna.",
+       "ok": false
+      },
+      {
+       "t": "Hacerlo igual sin avisar.",
+       "ok": false
+      }
+     ]
+    }
+   ],
+   "min": 5,
+   "objetivo": "diseñar un piloto acotado y decidir qué hacer con sus resultados.",
+   "arranque": {
+    "texto": "¿conviene lanzar un sistema de IA en todo el organismo de una vez?",
+    "opciones": [
+     "Sí",
+     "No",
+     "Depende"
+    ]
+   },
+   "cierre": {
+    "texto": "¿qué tres caminos hay después de un piloto?",
+    "resp": "escalar, ajustar o detener",
+    "nota": ""
+   },
+   "fuentes": [
+    "RIL-MAN",
+    "D276"
+   ]
+  },
+  "M8.3a": {
+   "id": "M8.3a",
+   "titulo": "Comprar IA: qué se compra y cuánto cuesta de verdad",
+   "explicacion": [
+    {
+     "t": "Antes de contratar, hay que distinguir qué se está comprando: el modelo, la plataforma, la integración, el alojamiento, los datos, el soporte o los servicios profesionales. (RIL, 2026a)"
+    },
+    {
+     "t": "Una compra pública de IA no define solo un proveedor: puede definir durante años la arquitectura, los datos, los costos y la capacidad futura del Estado. (RIL, 2026a)"
+    },
+    {
+     "t": "Componentes del **costo total** y la pregunta para el proveedor: (RIL, 2026a)",
+     "sub": [
+      "**Consumo:** ¿cuántos tokens o consultas incluye y cuánto cuesta el excedente?",
+      "**Integración:** ¿qué hace falta para conectarla con nuestros sistemas?",
+      "**Infraestructura:** ¿dónde corre y quién paga la nube o los servidores?",
+      "**Ciberseguridad, mantenimiento y soporte:** ¿qué controles incluye y quién actualiza?",
+      "**Datos:** ¿quién los mantiene al día y a quién pertenecen?",
+      "**Supervisión humana:** ¿cuántas horas del equipo requiere revisar los resultados?"
+     ]
+    },
+    {
+     "t": "Una pregunta clave: ¿qué pasa si el uso se multiplica por diez? (RIL, 2026a)"
+    },
+    {
+     "t": "Para no quedar atrapado (*lock-in*): que la plataforma permita integrar distintos modelos, use estándares abiertos, deje llevarse los datos y configuraciones, y registre sus acciones. (RIL, 2026a)"
+    },
+    {
+     "t": "Muchas herramientas de IA no se pueden pagar con los mecanismos de compra habituales: también hay que innovar en compras. (RIL, 2026a) A estos criterios se suman los ambientales de M5 y los de nube de Agesic.",
+     "ruta": "F"
+    }
+   ],
+   "ejemplo": {
+    "F": "dos ofertas para un asistente: una más barata por licencia, pero que cobra cada consulta excedente y no permite exportar los datos; otra más cara, con consumo incluido y portabilidad. El costo total puede invertir la comparación.",
+    "C": "como con el celular: el precio del equipo no es todo; importa el plan, los extras y si podés cambiarte de compañía."
+   },
+   "preguntas": [
+    {
+     "flags": [
+      "S"
+     ],
+     "expl": "el consumo puede crecer mucho y cambiar el costo. Fuente: RIL, 2026a.",
+     "tipo": "mc",
+     "texto": "¿Qué pregunta recomienda el manual de RIL para estimar el costo de una solución de IA?",
+     "opciones": [
+      {
+       "t": "¿Cuánto cuesta la licencia hoy?",
+       "ok": false
+      },
+      {
+       "t": "¿Qué pasa si el uso se multiplica por diez?",
+       "ok": true
+      },
+      {
+       "t": "¿Qué color tiene la interfaz?",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "son parte del costo total. Fuente: RIL, 2026a.",
+     "tipo": "unir",
+     "texto": "Uní cada componente con su pregunta.",
+     "pares": [
+      [
+       "consumo",
+       "¿cuánto cuesta el excedente?"
+      ],
+      [
+       "datos",
+       "¿a quién pertenecen?"
+      ],
+      [
+       "supervisión humana",
+       "¿cuántas horas del equipo requiere?"
+      ]
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "hay que sumar consumo, integración, infraestructura, seguridad, datos y supervisión humana. Fuente: RIL, 2026a.",
+     "tipo": "vf",
+     "texto": "Verdadero o falso: el precio de la licencia expresa el costo total de una solución de IA.",
+     "ok": false
+    },
+    {
+     "flags": [],
+     "expl": "el lock-in se evita antes de firmar. Fuente: RIL, 2026a.",
+     "tipo": "mc",
+     "texto": "¿Qué ayuda a evitar quedar atrapado en un proveedor?",
+     "opciones": [
+      {
+       "t": "Estándares abiertos y poder llevarse los datos y configuraciones.",
+       "ok": true
+      },
+      {
+       "t": "Firmar por diez años.",
+       "ok": false
+      },
+      {
+       "t": "Usar un solo modelo para todo.",
+       "ok": false
+      }
+     ]
+    }
+   ],
+   "min": 6,
+   "objetivo": "distinguir qué se está comprando y estimar el costo total de una solución de IA.",
+   "arranque": {
+    "texto": "el precio de la licencia de un sistema de IA, ¿es su costo total?",
+    "opciones": [
+     "Sí",
+     "No",
+     "Casi"
+    ]
+   },
+   "cierre": {
+    "texto": "¿cómo se llama quedar atado a un proveedor del que cuesta salir?",
+    "resp": "lock-in",
+    "nota": ""
+   },
+   "fuentes": [
+    "RIL-MAN"
+   ]
+  },
+  "M8.3b": {
+   "id": "M8.3b",
+   "titulo": "Cláusulas que no pueden faltar",
+   "explicacion": [
+    {
+     "t": "El manual de RIL lista las cláusulas que no pueden faltar: propiedad, acceso y **portabilidad de los datos**; niveles de servicio y continuidad; seguridad, **auditoría** y reporte de incidentes; qué puede hacer el proveedor con los datos, incluido entrenar modelos; y condiciones de **salida**, migración y transferencia de conocimiento. (RIL, 2026a)"
+    },
+    {
+     "t": "En Europa, una comunidad de compradores públicos impulsada por la Comisión Europea propuso **cláusulas contractuales modelo** para comprar IA, basadas en las que Ámsterdam desarrolló en 2018. Hay una versión para sistemas de alto riesgo y otra más liviana. (Procurement of AI Community, 2023)"
+    },
+    {
+     "t": "Entre otras cosas, piden que el proveedor: (Procurement of AI Community, 2023)",
+     "sub": [
+      "tenga un sistema de **gestión de riesgos** y pruebe el sistema antes de entregarlo;",
+      "aplique **gobernanza de datos**, incluido el examen de posibles sesgos;",
+      "diseñe el sistema para que personas puedan **supervisarlo** y estén atentas al exceso de confianza en la máquina;",
+      "ayude a **explicar** cómo se llegó a un resultado para una persona: al menos, los factores clave y qué tendría que cambiar para obtener otro resultado."
+     ]
+    },
+    {
+     "t": "Sobre los datos: los datos del organismo le pertenecen al organismo, el proveedor no puede usarlos para otros fines y debe entregarlos o destruirlos cuando se le pida. (Procurement of AI Community, 2023)"
+    },
+    {
+     "t": "También prevén que el organismo pueda publicar la información del sistema en un **registro de algoritmos** y pedir al proveedor la información necesaria para **auditar** que se cumple. (Procurement of AI Community, 2023)"
+    },
+    {
+     "t": "Esas cláusulas no son un contrato completo: no tratan propiedad intelectual, pagos, plazos ni responsabilidad, y se agregan como anexo. (Procurement of AI Community, 2023)"
+    }
+   ],
+   "ejemplo": {
+    "F": "el pliego de un asistente incluye: \"Los datos del organismo no podrán usarse para entrenar modelos del proveedor. Al finalizar el contrato, el proveedor entregará todos los datos en un formato abierto y asistirá en la migración.\"",
+    "C": "si un sistema público te niega algo, una cláusula de explicación permite que el organismo te diga qué factores pesaron."
+   },
+   "preguntas": [
+    {
+     "flags": [
+      "S"
+     ],
+     "expl": "el proveedor no puede usarlos para otros fines y debe entregarlos o destruirlos cuando se le pida. Fuente: Procurement of AI Community, 2023.",
+     "tipo": "mc",
+     "texto": "Según las cláusulas modelo europeas, ¿de quién son los datos que el organismo entrega al proveedor?",
+     "opciones": [
+      {
+       "t": "Del proveedor.",
+       "ok": false
+      },
+      {
+       "t": "Del organismo público.",
+       "ok": true
+      },
+      {
+       "t": "De nadie.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "así lo pide su artículo sobre explicación individual. Fuente: Procurement of AI Community, 2023.",
+     "tipo": "mc",
+     "texto": "¿Qué incluye como mínimo la obligación de explicar un resultado individual en esas cláusulas?",
+     "opciones": [
+      {
+       "t": "Los factores clave y qué tendría que cambiar para obtener otro resultado.",
+       "ok": true
+      },
+      {
+       "t": "Solo el nombre del proveedor.",
+       "ok": false
+      },
+      {
+       "t": "Nada.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "se agregan como anexo a un contrato que ya regula esos temas. Fuente: Procurement of AI Community, 2023.",
+     "tipo": "vf",
+     "texto": "Verdadero o falso: las cláusulas modelo europeas son un contrato completo que incluye pagos y plazos.",
+     "ok": false
+    },
+    {
+     "flags": [],
+     "expl": "son cláusulas que el manual de RIL considera imprescindibles. Fuentes: RIL, 2026a; Procurement of AI Community, 2023.",
+     "tipo": "unir",
+     "texto": "Uní cada cláusula con lo que protege.",
+     "pares": [
+      [
+       "portabilidad de datos",
+       "poder cambiar de proveedor"
+      ],
+      [
+       "auditoría",
+       "verificar que se cumple"
+      ],
+      [
+       "prohibición de entrenar con los datos",
+       "que el proveedor no use la información para sus fines"
+      ]
+     ]
+    }
+   ],
+   "min": 7,
+   "objetivo": "nombrar las cláusulas clave de un contrato de IA y por qué importan.",
+   "arranque": {
+    "texto": "si el proveedor se va, ¿el organismo se queda con sus datos?",
+    "opciones": [
+     "Sí, siempre",
+     "Solo si el contrato lo dice",
+     "No"
+    ]
+   },
+   "esquema": "cinco bloques de cláusulas: datos, servicio, seguridad y auditoría, uso de datos por el proveedor, salida.",
+   "cierre": {
+    "texto": "¿cómo se llama la cláusula que permite llevarse los datos al cambiar de proveedor?",
+    "resp": "portabilidad",
+    "nota": ""
+   },
+   "fuentes": [
+    "RIL-MAN",
+    "MCC"
+   ]
+  },
+  "M8.4a": {
+   "id": "M8.4a",
+   "titulo": "Evaluar el impacto antes de implementar",
+   "explicacion": [
+    {
+     "t": "Canadá exige a sus organismos federales una **evaluación de impacto algorítmico** para los sistemas de decisión automatizada. Es un cuestionario obligatorio que determina el nivel de impacto del sistema. (Gobierno de Canadá, s. f.)"
+    },
+    {
+     "t": "Tiene 65 preguntas sobre riesgos y 41 sobre medidas de mitigación. El resultado ubica al sistema en un nivel, de **I (poco impacto) a IV (impacto muy alto)**, y ese nivel define qué controles se exigen, como el tipo de revisión por pares y cuánta intervención humana hace falta. (Gobierno de Canadá, s. f.)"
+    },
+    {
+     "t": "Se completa al comienzo del diseño y otra vez antes de poner el sistema en producción. Los organismos tienen que **publicar** los resultados en el portal de gobierno abierto. (Gobierno de Canadá, s. f.)"
+    },
+    {
+     "t": "La UNESCO propone una **evaluación de impacto ético**, pensada sobre todo para quienes compran sistemas de IA en el sector público. Analiza si la automatización es la mejor solución, quiénes participan y, para cada principio de su Recomendación, las salvaguardas y los impactos positivos y negativos, a lo largo de todo el ciclo de vida. (UNESCO, 2023)"
+    },
+    {
+     "t": "Una versión simple para empezar: la **matriz de riesgo y control** del manual de RIL. (RIL, 2026a)",
+     "sub": [
+      "**Bajo** (redactar, resumir, traducir): herramientas habilitadas, sin datos personales, revisar antes de publicar.",
+      "**Medio** (priorizar reclamos, clasificar expedientes): fuentes trazables, probar errores y sesgos, validar con una persona antes de actuar.",
+      "**Alto** (beneficios, sanciones, inspecciones, decisiones sobre personas): sin resolución automática, decisión humana, registro de evidencias, análisis legal y posibilidad de revocar."
+     ]
+    },
+    {
+     "t": "Si el sistema trata datos personales, en Uruguay corresponde además la evaluación de impacto en protección de datos que vimos en M3 y M5.",
+     "ruta": "F"
+    }
+   ],
+   "ejemplo": {
+    "F": "un sistema que prioriza inspecciones de comercios se evalúa al diseñarlo: afecta a personas y recursos públicos, así que se ubica alto, con decisión humana y registro de evidencias.",
+    "C": "en Canadá, cualquier persona puede buscar en un portal las evaluaciones de impacto publicadas por el gobierno federal."
+   },
+   "preguntas": [
+    {
+     "flags": [
+      "S"
+     ],
+     "expl": "es obligatoria y se repite antes de poner el sistema en producción. Fuente: Gobierno de Canadá, s. f..",
+     "tipo": "mc",
+     "texto": "En la evaluación de impacto algorítmico de Canadá, ¿cuándo se completa el cuestionario?",
+     "opciones": [
+      {
+       "t": "Solo al final, cuando el sistema ya funciona.",
+       "ok": false
+      },
+      {
+       "t": "Al comienzo del diseño y otra vez antes de la producción.",
+       "ok": true
+      },
+      {
+       "t": "Nunca, es opcional.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "a mayor nivel, más controles. Fuente: Gobierno de Canadá, s. f..",
+     "tipo": "orden",
+     "texto": "Ordená los niveles de impacto de la evaluación canadiense.",
+     "items": [
+      "nivel I (poco impacto)",
+      "nivel II",
+      "nivel III",
+      "nivel IV (impacto muy alto)"
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "el riesgo depende de las consecuencias para las personas. Fuente: RIL, 2026a.",
+     "tipo": "unir",
+     "texto": "Uní cada uso con su nivel en la matriz de RIL.",
+     "pares": [
+      [
+       "resumir un informe",
+       "bajo"
+      ],
+      [
+       "clasificar expedientes para ordenar el trabajo",
+       "medio"
+      ],
+      [
+       "decidir quién recibe un beneficio",
+       "alto"
+      ]
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "los organismos deben publicarlos en el portal de gobierno abierto. Fuente: Gobierno de Canadá, s. f..",
+     "tipo": "vf",
+     "texto": "Verdadero o falso: en Canadá, los resultados de las evaluaciones de impacto algorítmico se publican.",
+     "ok": true
+    }
+   ],
+   "min": 7,
+   "objetivo": "explicar qué es una evaluación de impacto algorítmico y cómo se usa.",
+   "arranque": {
+    "texto": "¿cuándo conviene evaluar los riesgos de un sistema de IA?",
+    "opciones": [
+     "Al principio",
+     "Al final",
+     "Solo si hay quejas"
+    ]
+   },
+   "esquema": "escalera de cuatro niveles de impacto (I a IV), con más controles a medida que sube.",
+   "cierre": {
+    "texto": "¿qué nivel de impacto es el más alto en la evaluación canadiense?",
+    "resp": "nivel IV",
+    "nota": ""
+   },
+   "fuentes": [
+    "AIA",
+    "UNESCO-EIA",
+    "RIL-MAN"
+   ]
+  },
+  "M8.4b": {
+   "id": "M8.4b",
+   "titulo": "Medir si funcionó",
+   "explicacion": [
+    {
+     "t": "Cada iniciativa fija **antes** qué resultado busca: menos tiempo de respuesta, más acceso o mejor atención. Medir si la IA mejora la vida de las personas es una de las decisiones que no se delegan. (RIL, 2026a)"
+    },
+    {
+     "t": "Qué medir depende del frente: (RIL, 2026a)",
+     "sub": [
+      "**Hacia adentro** (una organización que usa IA en su trabajo): tiempo ahorrado, calidad, errores evitados y seguridad.",
+      "**Hacia afuera** (servicios a la comunidad): tiempo de respuesta, cobertura, satisfacción y equidad."
+     ]
+    },
+    {
+     "t": "Para medir hace falta una **línea de base**: cómo estaba el servicio antes del proyecto."
+    },
+    {
+     "t": "Y seguir el costo: cada proyecto necesita una estimación de uso y una respuesta a qué pasa si el uso se multiplica por diez. (RIL, 2026a)"
+    },
+    {
+     "t": "La productividad no llega por sumar IA a los procesos de siempre, sino al rediseñarlos. (RIL, 2026a)"
+    }
+   ],
+   "ejemplo": {
+    "F": "línea de base: los reclamos tardan 15 días en derivarse. Meta: 5 días en tres meses, sin bajar la satisfacción ni aumentar los errores de derivación.",
+    "C": "que un chatbot tenga muchas conversaciones no dice si resolvió algo; importa si la gente consiguió lo que buscaba."
+   },
+   "preguntas": [
+    {
+     "flags": [
+      "S"
+     ],
+     "expl": "sin un resultado definido antes, no se puede saber si funcionó. Fuente: RIL, 2026a.",
+     "tipo": "mc",
+     "texto": "¿Cuándo hay que definir qué resultado busca un proyecto de IA?",
+     "opciones": [
+      {
+       "t": "Antes de empezar.",
+       "ok": true
+      },
+      {
+       "t": "Al final, según cómo salió.",
+       "ok": false
+      },
+      {
+       "t": "No hace falta definirlo.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "son indicadores que propone el manual de RIL. Fuente: RIL, 2026a.",
+     "tipo": "unir",
+     "texto": "Uní cada indicador con su frente.",
+     "pares": [
+      [
+       "tiempo ahorrado por el personal",
+       "hacia adentro"
+      ],
+      [
+       "tiempo de respuesta a la ciudadanía",
+       "hacia afuera"
+      ],
+      [
+       "equidad en el acceso",
+       "hacia afuera"
+      ]
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "hay que medir resultados: tiempo de respuesta, cobertura, satisfacción y equidad. Fuente: RIL, 2026a.",
+     "tipo": "vf",
+     "texto": "Verdadero o falso: la cantidad de conversaciones de un chatbot alcanza para saber si mejoró la atención.",
+     "ok": false
+    },
+    {
+     "flags": [],
+     "expl": "sin punto de partida no hay comparación.",
+     "tipo": "mc",
+     "texto": "¿Qué es la línea de base?",
+     "opciones": [
+      {
+       "t": "Cómo estaba el servicio antes del proyecto, para poder comparar.",
+       "ok": true
+      },
+      {
+       "t": "El precio inicial del proveedor.",
+       "ok": false
+      },
+      {
+       "t": "La primera versión del modelo.",
+       "ok": false
+      }
+     ]
+    }
+   ],
+   "min": 5,
+   "objetivo": "definir indicadores para saber si un proyecto de IA mejoró un servicio.",
+   "arranque": {
+    "texto": "¿cómo sabés si un chatbot de trámites funcionó?",
+    "opciones": [
+     "Por cuántas conversaciones tuvo",
+     "Por si mejoró la atención",
+     "Por lo que dice el proveedor"
+    ]
+   },
+   "cierre": {
+    "texto": "¿cómo se llama la medición de cómo estaba el servicio antes del proyecto?",
+    "resp": "línea de base",
+    "nota": ""
+   },
+   "fuentes": [
+    "RIL-MAN"
+   ]
+  },
+  "M8.5a": {
+   "id": "M8.5a",
+   "titulo": "Casos para aprender",
+   "explicacion": [
+    {
+     "t": "El manual de RIL reúne casos que inspiran, con los datos que usan y su nivel de riesgo: (RIL, 2026a)",
+     "sub": [
+      "**Semáforos inteligentes (Rosario):** ajustan la sincronización según el tránsito, con sensores y cámaras. Las cámaras nuevas no se usan para multar. Riesgo medio.",
+      "**Turnos de salud:** anticipan qué turnos pueden perderse para reasignarlos, con historial de turnos sin datos que identifiquen a las personas. Riesgo medio.",
+      "**Ver la ciudad con lo que ya se tiene:** celulares en los camiones recolectores graban el recorrido y la IA detecta basura en la calle y luminarias apagadas. Riesgo medio.",
+      "**Monitoreo urbano** con cámaras de videovigilancia: riesgo alto."
+     ]
+    },
+    {
+     "t": "Rosario sancionó en 2025 la **Ordenanza 10.849** para usar IA con reglas: principios de transparencia y supervisión humana, un registro público de algoritmos, el derecho a pedir revisión humana, la identificación visible de los trámites que usan IA y la prohibición de la vigilancia masiva indiscriminada. (RIL, 2026a)"
+    },
+    {
+     "t": "En Uruguay, el Observatorio de IA en el Estado reúne decenas de iniciativas de organismos públicos. (Agesic, s. f.-a)"
+    },
+    {
+     "t": "Los casos de M3 (Países Bajos, Robodebt, SyRI) enseñan lo contrario: sistemas de alto riesgo sin evaluación, sin transparencia y sin revisión humana suficiente."
+    }
+   ],
+   "ejemplo": {
+    "F": "el equipo analiza el caso de los turnos de salud con los seis criterios de M8.1a: impacto, datos, integración, costo, riesgo y capacidad.",
+    "C": "la ordenanza de Rosario muestra derechos que la ciudadanía puede pedir: saber qué trámites usan IA y pedir una revisión humana."
+   },
+   "preguntas": [
+    {
+     "flags": [
+      "S"
+     ],
+     "expl": "el caso lo aclara como parte de su diseño. Fuente: RIL, 2026a.",
+     "tipo": "mc",
+     "texto": "En el caso de los semáforos inteligentes de Rosario, ¿para qué NO se usan las cámaras nuevas?",
+     "opciones": [
+      {
+       "t": "Para medir el tránsito.",
+       "ok": false
+      },
+      {
+       "t": "Para multar.",
+       "ok": true
+      },
+      {
+       "t": "Para ajustar la sincronización.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "también prohíbe la vigilancia masiva indiscriminada. Fuente: RIL, 2026a.",
+     "tipo": "mc",
+     "texto": "¿Qué establece la Ordenanza 10.849 de Rosario?",
+     "opciones": [
+      {
+       "t": "Un registro público de algoritmos y el derecho a pedir revisión humana, entre otras reglas.",
+       "ok": true
+      },
+      {
+       "t": "La prohibición total de la IA.",
+       "ok": false
+      },
+      {
+       "t": "La obligación de usar un proveedor único.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "el riesgo crece cuando hay datos sensibles o decisiones sobre personas. Fuente: RIL, 2026a.",
+     "tipo": "unir",
+     "texto": "Uní cada caso con su nivel de riesgo según el manual de RIL.",
+     "pares": [
+      [
+       "estacionamiento medido",
+       "bajo"
+      ],
+      [
+       "turnos de salud",
+       "medio"
+      ],
+      [
+       "monitoreo urbano con cámaras",
+       "alto"
+      ]
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "usa el historial de turnos sin datos que identifiquen a las personas. Fuente: RIL, 2026a.",
+     "tipo": "vf",
+     "texto": "Verdadero o falso: el caso de los turnos de salud usa datos que identifican a las personas.",
+     "ok": false
+    }
+   ],
+   "min": 6,
+   "objetivo": "analizar casos reales de IA en gobiernos de la región con los criterios del módulo.",
+   "arranque": {
+    "texto": "¿hay casos de IA en gobiernos locales de América Latina?",
+    "opciones": [
+     "Sí, varios",
+     "Muy pocos",
+     "Ninguno"
+    ]
+   },
+   "cierre": {
+    "texto": "¿qué ciudad sancionó la Ordenanza 10.849 sobre uso de IA?",
+    "resp": "Rosario",
+    "nota": ""
+   },
+   "fuentes": [
+    "RIL-MAN",
+    "OBS"
+   ]
   }
  },
  "misiones": {
@@ -11001,6 +12086,164 @@ window.CONTENIDO = {
     "OWASP",
     "CAR"
    ]
+  },
+  "M8-mision": {
+   "id": "M8-mision",
+   "tipo": "clasificar",
+   "titulo": "¿Cuánto control necesita?",
+   "insignia": "Control a medida",
+   "minimo": 9,
+   "consigna": "Cada tarjeta describe un uso de IA en un gobierno. Elegí su nivel de riesgo según la matriz del manual de RIL.",
+   "cierre": [
+    "Para llevarte",
+    "El riesgo depende de las consecuencias, no de la tecnología.",
+    "A mayor impacto sobre derechos, personas o recursos públicos, mayor supervisión humana."
+   ],
+   "cajas": [
+    {
+     "id": "bajo",
+     "t": "Riesgo bajo"
+    },
+    {
+     "id": "medio",
+     "t": "Riesgo medio"
+    },
+    {
+     "id": "alto",
+     "t": "Riesgo alto"
+    }
+   ],
+   "tarjetas": [
+    {
+     "id": "1",
+     "ruta": null,
+     "t": "Resumir un informe interno largo para una reunión",
+     "caja": "bajo",
+     "expl": "Control: herramientas habilitadas, sin datos personales y revisar antes de usar (RIL, 2026a)."
+    },
+    {
+     "id": "2",
+     "ruta": null,
+     "t": "Priorizar qué reclamos de alumbrado se atienden primero",
+     "caja": "medio",
+     "expl": "Control: fuentes trazables, probar errores y sesgos y validar con una persona antes de actuar (RIL, 2026a)."
+    },
+    {
+     "id": "3",
+     "ruta": null,
+     "t": "Decidir automáticamente quién recibe un subsidio",
+     "caja": "alto",
+     "expl": "Control: no resolver de forma automática; decisión humana, registro de evidencias, análisis legal y posibilidad de revocar (RIL, 2026a)."
+    },
+    {
+     "id": "4",
+     "ruta": null,
+     "t": "Traducir al inglés un folleto turístico",
+     "caja": "bajo",
+     "expl": "Es redactar o traducir sin datos personales (RIL, 2026a)."
+    },
+    {
+     "id": "5",
+     "ruta": null,
+     "t": "Elegir qué comercios se inspeccionan este mes",
+     "caja": "alto",
+     "expl": "Las inspecciones afectan a personas y recursos públicos (RIL, 2026a)."
+    },
+    {
+     "id": "6",
+     "ruta": null,
+     "t": "Clasificar expedientes para ordenar el trabajo interno de una oficina",
+     "caja": "medio",
+     "expl": "Ordena el trabajo interno; sería alto si definiera beneficios o sanciones (RIL, 2026a)."
+    },
+    {
+     "id": "7F",
+     "ruta": "F",
+     "t": "Redactar el borrador de un comunicado de prensa",
+     "caja": "bajo",
+     "expl": "Control: revisar antes de publicar y no cargar datos sensibles (RIL, 2026a)."
+    },
+    {
+     "id": "8F",
+     "ruta": "F",
+     "t": "Buscar antecedentes en expedientes anteriores para un caso nuevo",
+     "caja": "medio",
+     "expl": "Control: fuentes trazables y validación humana (RIL, 2026a)."
+    },
+    {
+     "id": "9F",
+     "ruta": "F",
+     "t": "Aplicar multas de tránsito a partir de lo que detectan las cámaras",
+     "caja": "alto",
+     "expl": "Son sanciones: decisión humana y posibilidad de revocar (RIL, 2026a)."
+    },
+    {
+     "id": "10F",
+     "ruta": "F",
+     "t": "Ordenar ideas para la agenda de un taller",
+     "caja": "bajo",
+     "expl": "Es organizar ideas, sin datos personales (RIL, 2026a)."
+    },
+    {
+     "id": "11F",
+     "ruta": "F",
+     "t": "Sugerir a qué área derivar cada reclamo, con revisión de una persona",
+     "caja": "medio",
+     "expl": "Ordena el trabajo; la persona valida antes de actuar (RIL, 2026a)."
+    },
+    {
+     "id": "12F",
+     "ruta": "F",
+     "t": "Detectar patrones en las cámaras de videovigilancia de la ciudad",
+     "caja": "alto",
+     "expl": "El manual lo ubica como caso de riesgo alto (RIL, 2026a)."
+    },
+    {
+     "id": "7C",
+     "ruta": "C",
+     "t": "Un municipio usa IA para resumir las actas del concejo",
+     "caja": "bajo",
+     "expl": "Es resumir información pública, con revisión (RIL, 2026a)."
+    },
+    {
+     "id": "8C",
+     "ruta": "C",
+     "t": "Un municipio anticipa qué turnos de salud se pueden perder, sin datos que identifiquen a las personas",
+     "caja": "medio",
+     "expl": "El manual lo ubica en riesgo medio (RIL, 2026a)."
+    },
+    {
+     "id": "9C",
+     "ruta": "C",
+     "t": "Un sistema decide si una familia accede a una vivienda social",
+     "caja": "alto",
+     "expl": "Es una decisión sobre derechos: decisión humana y posibilidad de revocar (RIL, 2026a)."
+    },
+    {
+     "id": "10C",
+     "ruta": "C",
+     "t": "Un municipio usa sensores para mostrar lugares libres de estacionamiento",
+     "caja": "bajo",
+     "expl": "El manual lo ubica en riesgo bajo (RIL, 2026a)."
+    },
+    {
+     "id": "11C",
+     "ruta": "C",
+     "t": "Un municipio prioriza qué calles se reparan primero según los reclamos",
+     "caja": "medio",
+     "expl": "Prioriza el trabajo; requiere fuentes trazables y validación (RIL, 2026a)."
+    },
+    {
+     "id": "12C",
+     "ruta": "C",
+     "t": "Un sistema define qué estudiantes reciben una beca",
+     "caja": "alto",
+     "expl": "Afecta derechos de las personas (RIL, 2026a)."
+    }
+   ],
+   "fuentes": [
+    "RIL-MAN"
+   ]
   }
  },
  "generado": "desde base-conocimiento/",
@@ -11356,6 +12599,26 @@ window.CONTENIDO = {
   "MCU": {
    "apa": "Agesic. (2026b, 8 de octubre). *Marco de ciberseguridad 5.0*.",
    "url": "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/comunicacion/publicaciones/marco-ciberseguridad-50"
+  },
+  "RIL-MAN": {
+   "apa": "RIL. (2026a). *Inteligencia artificial para gobernar. Manual para gobiernos locales de América Latina*.",
+   "url": "https://redinnovacionlocal.org/"
+  },
+  "RIL-MAPA": {
+   "apa": "RIL. (2026b). *Mapa de viabilidad de soluciones de IA* (Versión 2) [Material de trabajo].",
+   "url": "https://redinnovacionlocal.org/"
+  },
+  "MCC": {
+   "apa": "Procurement of AI Community. (2023). *Proposal for standard contractual clauses for the procurement of artificial intelligence (AI) by public organisations* (Versión de alto riesgo, borrador de septiembre de 2023). Comisión Europea, Public Buyers Community.",
+   "url": "https://public-buyers-community.ec.europa.eu/communities/procurement-ai/resources/eu-model-contractual-ai-clauses-pilot-procurements-ai"
+  },
+  "AIA": {
+   "apa": "Gobierno de Canadá. (s. f.). *Algorithmic impact assessment tool*. Canada.ca. Consultado el 1 de diciembre de 2026.",
+   "url": "https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/algorithmic-impact-assessment.html"
+  },
+  "UNESCO-EIA": {
+   "apa": "UNESCO. (2023, 28 de agosto). *Ethical impact assessment: A tool of the Recommendation on the Ethics of Artificial Intelligence*.",
+   "url": "https://www.unesco.org/en/articles/ethical-impact-assessment-tool-recommendation-ethics-artificial-intelligence"
   }
  }
 };
