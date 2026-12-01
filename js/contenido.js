@@ -103,7 +103,9 @@ window.CONTENIDO = {
     "M5.3b",
     "M5.4a",
     "M5.5a",
-    "M5.6a"
+    "M5.6a",
+    "M5.6b",
+    "M5.6c"
    ],
    "mision": "M5-mision"
   },
@@ -6639,22 +6641,22 @@ window.CONTENIDO = {
   },
   "M5.6a": {
    "id": "M5.6a",
-   "titulo": "Energía y ambiente",
+   "titulo": "Energía y emisiones",
    "explicacion": [
     {
-     "t": "Según la Agencia Internacional de Energía, los centros de datos consumieron alrededor de 415 TWh en 2024, cerca del **1,5 %** de la electricidad mundial. (International Energy Agency, 2025)"
+     "t": "Según la Agencia Internacional de Energía, los centros de datos consumieron alrededor de 415 TWh en 2024, cerca del **1,5 %** de la electricidad mundial. (International Energy Agency, 2025) En su actualización de 2026 estima 485 TWh en 2025 y proyecta unos 950 TWh en 2030: **casi el doble**, alrededor del 3 % de la demanda mundial. Los centros de datos dedicados a IA crecen más rápido: se triplican en ese período. (International Energy Agency, 2026)"
     },
     {
-     "t": "Proyecta que ese consumo **más que se duplique** hacia 2030, hasta unos 945 TWh, y que la IA sea el principal impulsor de ese crecimiento. (International Energy Agency, 2025)"
+     "t": "Las **emisiones** dependen de cómo se genera esa electricidad. Hoy los centros de datos explican unos 180 millones de toneladas de CO2 por la electricidad que usan, alrededor del 0,5 % de las emisiones por combustión del mundo. En el escenario base llegarían al 1 % en 2030. Es poco en el total, pero son de los pocos sectores cuyas emisiones crecen. (International Energy Agency, 2025)"
     },
     {
-     "t": "Estados Unidos, China y Europa concentraron alrededor del 85 % de ese consumo en 2024. (International Energy Agency, 2025)"
+     "t": "**Entrenar o usar.** Entrenar un modelo grande consume mucha energía de una vez, pero la Agencia dice que el consumo de la IA ya se inclinó claramente hacia la **inferencia**: el uso diario de los modelos ya implementados. (International Energy Agency, 2026)"
     },
     {
-     "t": "La eficiencia importa: en un escenario de alta eficiencia, la demanda de los centros de datos en 2035 sería un 20 % menor que en el escenario base. (International Energy Agency, 2025)"
+     "t": "Cada consulta es cada vez más eficiente: una consulta simple de texto consume hoy menos electricidad que tener un televisor prendido el mismo tiempo. Pero generar video, usar modelos de razonamiento o agentes puede consumir cientos o miles de veces más energía por pedido. Y como la IA es más barata, se usa más, así que el consumo total sigue subiendo. (International Energy Agency, 2026)"
     },
     {
-     "t": "Criterios para una IA más liviana: usar el modelo más chico que alcance para la tarea, no pedir respuestas más largas de lo necesario, procesar por lotes lo que no es urgente y preguntar a los proveedores por la eficiencia de sus centros de datos."
+     "t": "La IA también puede ayudar a reducir emisiones en otros sectores, pero la Agencia advierte que no es una solución mágica y no reemplaza a las políticas climáticas. (International Energy Agency, 2025)"
     },
     {
      "t": "La Estrategia Nacional de IA prevé articular la IA con las políticas ambientales y participar en estudios sobre sus riesgos ambientales en América Latina y el Caribe. (Agesic, 2024b, eje 2)",
@@ -6662,17 +6664,17 @@ window.CONTENIDO = {
     }
    ],
    "ejemplo": {
-    "F": "para clasificar reclamos en cinco categorías, un modelo chico puede alcanzar. Usar el modelo más grande gasta más energía y más dinero sin mejorar el resultado.",
-    "C": "pedirle a un asistente que \"responda en tres líneas\" ahorra tokens, tiempo y energía."
+    "F": "un asistente que responde consultas de texto gasta poca energía por pedido. Si el organismo empieza a generar videos o a usar agentes para cada trámite, el consumo por tarea puede multiplicarse por cientos.",
+    "C": "pedirle a un asistente un texto corto consume mucho menos que pedirle un video."
    },
    "preguntas": [
     {
      "flags": [
       "S"
      ],
-     "expl": "unos 415 TWh. Es poco en el total, pero crece rápido. Fuente: International Energy Agency, 2025.",
+     "expl": "unos 415 TWh. Es poco en el total, pero crece rápido: casi se duplicaría hacia 2030. Fuentes: International Energy Agency, 2025; International Energy Agency, 2026.",
      "tipo": "mc",
-     "texto": "¿Qué porcentaje de la electricidad mundial consumieron los centros de datos en 2024, según la IEA?",
+     "texto": "¿Qué porcentaje de la electricidad mundial consumieron los centros de datos en 2024, según la Agencia Internacional de Energía?",
      "opciones": [
       {
        "t": "Alrededor del 1,5 %.",
@@ -6690,54 +6692,45 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "de unos 415 TWh en 2024 a unos 945 TWh en 2030, con la IA como principal impulsor. Fuente: International Energy Agency, 2025.",
+     "expl": "el balance ya se inclinó claramente del entrenamiento hacia la inferencia. Fuente: International Energy Agency, 2026.",
+     "tipo": "mc",
+     "texto": "Según la Agencia, ¿dónde se concentra hoy el consumo de energía de la IA?",
+     "opciones": [
+      {
+       "t": "En el entrenamiento de los modelos.",
+       "ok": false
+      },
+      {
+       "t": "En la inferencia: el uso diario de los modelos.",
+       "ok": true
+      },
+      {
+       "t": "En los celulares de las personas.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "una imagen puede consumir unas diez veces más que un texto corto, y un video, cientos o miles de veces más. Fuente: International Energy Agency, 2026.",
+     "tipo": "orden",
+     "texto": "Ordená de menor a mayor consumo de energía por pedido.",
+     "items": [
+      "una consulta simple de texto",
+      "una imagen en alta resolución",
+      "un video"
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "la eficiencia abarata la IA y hace que se use más; el consumo total sigue creciendo. Fuente: International Energy Agency, 2026.",
      "tipo": "vf",
-     "texto": "Verdadero o falso: la IEA proyecta que el consumo de los centros de datos más que se duplique hacia 2030.",
-     "ok": true
-    },
-    {
-     "flags": [],
-     "expl": "un modelo más chico hace menos cálculos por respuesta.",
-     "tipo": "mc",
-     "texto": "¿Cuál de estos criterios ayuda a usar IA con menos energía?",
-     "opciones": [
-      {
-       "t": "Usar siempre el modelo más grande.",
-       "ok": false
-      },
-      {
-       "t": "Usar el modelo más chico que alcance para la tarea.",
-       "ok": true
-      },
-      {
-       "t": "Pedir respuestas largas.",
-       "ok": false
-      }
-     ]
-    },
-    {
-     "flags": [],
-     "expl": "la IA es el impulsor más importante, junto con otros servicios digitales. Fuente: International Energy Agency, 2025.",
-     "tipo": "mc",
-     "texto": "Según la IEA, ¿cuál es el principal impulsor del crecimiento del consumo de los centros de datos?",
-     "opciones": [
-      {
-       "t": "El correo electrónico.",
-       "ok": false
-      },
-      {
-       "t": "La IA.",
-       "ok": true
-      },
-      {
-       "t": "Los videojuegos.",
-       "ok": false
-      }
-     ]
+     "texto": "Verdadero o falso: como cada consulta es más eficiente, el consumo total de electricidad de la IA está bajando.",
+     "ok": false
     }
    ],
-   "min": 6,
-   "objetivo": "dar el orden de magnitud del consumo eléctrico de los centros de datos y nombrar criterios para una IA más eficiente.",
+   "min": 7,
+   "objetivo": "dar el orden de magnitud de la electricidad y las emisiones de los centros de datos, y explicar por qué hoy pesa más el uso que el entrenamiento.",
    "arranque": {
     "texto": "¿cuánto de la electricidad del mundo consumen los centros de datos?",
     "opciones": [
@@ -6746,14 +6739,254 @@ window.CONTENIDO = {
      "Más del 25 %"
     ]
    },
+   "esquema": "dos barras: entrenamiento (una vez, muy intenso) e inferencia (millones de veces por día). La segunda ya es la mayor.",
    "cierre": {
-    "texto": "¿cuántas veces proyecta la IEA que crezca el consumo de los centros de datos hacia 2030?",
-    "resp": "más del doble",
+    "texto": "¿cómo se llama el uso diario de un modelo ya entrenado, que hoy concentra el consumo de energía?",
+    "resp": "inferencia",
     "nota": ""
    },
    "fuentes": [
     "IEA",
+    "IEA-KQ",
     "ENIA"
+   ]
+  },
+  "M5.6b": {
+   "id": "M5.6b",
+   "titulo": "El agua de la IA",
+   "explicacion": [
+    {
+     "t": "Los centros de datos usan agua de tres maneras: **directamente**, para enfriar los servidores; **indirectamente**, en la generación de la electricidad que consumen; y en la **fabricación de los chips**, que necesita agua ultrapura. (International Energy Agency, 2025)"
+    },
+    {
+     "t": "La Agencia Internacional de Energía estima que los centros de datos consumen unos **560.000 millones de litros** de agua por año, y que podrían llegar a unos 1,2 billones de litros en 2030. Alrededor de dos tercios se asocian a la energía, un cuarto al enfriamiento y el resto a la fabricación de chips. (International Energy Agency, 2025)"
+    },
+    {
+     "t": "Para dar una escala: un centro de datos de 100 MW en Estados Unidos consume en promedio unos 2 millones de litros por día, como unos 6.500 hogares, y más del 60 % es consumo indirecto. (International Energy Agency, 2025)"
+    },
+    {
+     "t": "Hay una tensión: enfriar con aire usa más electricidad; enfriar con agua usa menos electricidad pero consume agua, en general de la red. (Lipstein, 2026) La guía del PNUMA recomienda mirar juntos dos indicadores: el **PUE** (cuánta energía total usa el centro por cada unidad que usan los equipos) y el **WUE** (litros de agua por kWh). (Programa de las Naciones Unidas para el Medio Ambiente, 2025)"
+    },
+    {
+     "t": "Qué ayuda: ubicar los centros de datos donde hay poco estrés hídrico, usar enfriamiento líquido directo o por inmersión, que reduce mucho el consumo directo, y usar electricidad renovable, porque la solar y la eólica usan una centésima parte del agua que las fuentes fósiles, o menos. (International Energy Agency, 2025)"
+    },
+    {
+     "t": "En el Reino Unido, una alianza de gobierno y proveedores (Kenny, s. f.) recomendó exigir a los centros de datos reportes obligatorios de energía, agua y emisiones, por ubicación y separando el agua potable de la no potable, porque hoy faltan datos confiables. (Kenny, s. f.)",
+     "ruta": "F"
+    }
+   ],
+   "ejemplo": {
+    "F": "al contratar un servicio de IA en la nube, se puede preguntar en qué región están los centros de datos, cuál es su WUE y qué tan estresada está el agua de esa zona.",
+    "C": "que un servicio use energía renovable también reduce su huella de agua, porque generar electricidad con combustibles fósiles usa mucha agua."
+   },
+   "preguntas": [
+    {
+     "flags": [
+      "S"
+     ],
+     "expl": "alrededor de dos tercios se asocian a la energía y la electricidad, un cuarto al enfriamiento y el resto a los chips. Fuente: International Energy Agency, 2025.",
+     "tipo": "mc",
+     "texto": "Según la Agencia Internacional de Energía, ¿a qué se asocia la mayor parte del agua que consumen los centros de datos?",
+     "opciones": [
+      {
+       "t": "Al enfriamiento directo de los servidores.",
+       "ok": false
+      },
+      {
+       "t": "A la producción de la energía que usan.",
+       "ok": true
+      },
+      {
+       "t": "A los baños y cocinas del personal.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "son las tres vías del agua de la IA. Fuente: International Energy Agency, 2025.",
+     "tipo": "unir",
+     "texto": "Uní cada uso del agua con su tipo.",
+     "pares": [
+      [
+       "enfriar los servidores",
+       "directo"
+      ],
+      [
+       "generar la electricidad que consume el centro",
+       "indirecto"
+      ],
+      [
+       "producir agua ultrapura para los chips",
+       "fabricación"
+      ]
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "enfriar con agua suele bajar el consumo eléctrico pero sube el de agua; por eso hay que mirar el PUE y el WUE juntos. Fuentes: Lipstein, 2026; Programa de las Naciones Unidas para el Medio Ambiente, 2025.",
+     "tipo": "vf",
+     "texto": "Verdadero o falso: enfriar con agua y ahorrar electricidad siempre van juntos.",
+     "ok": false
+    },
+    {
+     "flags": [],
+     "expl": "se expresa en litros por kWh. Fuente: Programa de las Naciones Unidas para el Medio Ambiente, 2025.",
+     "tipo": "mc",
+     "texto": "¿Qué mide el WUE?",
+     "opciones": [
+      {
+       "t": "Los litros de agua que usa un centro de datos por cada kWh de sus equipos.",
+       "ok": true
+      },
+      {
+       "t": "La velocidad de internet.",
+       "ok": false
+      },
+      {
+       "t": "La cantidad de servidores.",
+       "ok": false
+      }
+     ]
+    }
+   ],
+   "min": 6,
+   "objetivo": "explicar por qué la IA usa agua y qué preguntar sobre el agua de un centro de datos.",
+   "arranque": {
+    "texto": "¿la IA usa agua?",
+    "opciones": [
+     "Sí, mucha",
+     "Un poco",
+     "No, solo electricidad"
+    ]
+   },
+   "esquema": "tres gotas: enfriamiento (directa), electricidad (indirecta), chips (fabricación).",
+   "cierre": {
+    "texto": "¿qué indicador mide los litros de agua por kWh de un centro de datos?",
+    "resp": "WUE",
+    "nota": ""
+   },
+   "fuentes": [
+    "IEA",
+    "DS-GREEN",
+    "U4E",
+    "GDSA"
+   ]
+  },
+  "M5.6c": {
+   "id": "M5.6c",
+   "titulo": "Comprar IA más sustentable",
+   "explicacion": [
+    {
+     "t": "Las compras públicas son una palanca enorme: representan el 12 % del PIB en los países de la OCDE y hasta el 30 % en países en desarrollo. Pero, según el PNUMA, de los países con un marco legal de compras sustentables que informaron, solo seis (el 17 %) tenían criterios específicos para centros de datos. (Programa de las Naciones Unidas para el Medio Ambiente, 2025)"
+    },
+    {
+     "t": "**Primero, la pregunta de fondo:** la forma más efectiva de evitar el costo y la huella de la IA es no usarla cuando no hace falta. Hay que definir bien el problema antes de comprar. (Lipstein, 2026)"
+    },
+    {
+     "t": "**Elegir modelos del tamaño justo:** el tamaño de un modelo está muy ligado a su consumo de energía. Un informe de la UNESCO citado por la guía de Data & Society estima que modelos chicos y ajustados a una tarea pueden ahorrar hasta un 90 % de energía manteniendo buena precisión. (Lipstein, 2026)"
+    },
+    {
+     "t": "**Pedir información al proveedor:** energía por tarea o por token, emisiones de CO2 por tarea, PUE y WUE de sus centros de datos, y tamaño del modelo. No hay que aceptar afirmaciones vagas de \"sustentabilidad\": tienen que explicar su método o sus estándares. (Lipstein, 2026)"
+    },
+    {
+     "t": "**Fijar mínimos para alojar datos:** la guía del PNUMA recomienda, para 2025, centros de datos existentes con un PUE de 1,5 o menos, un WUE de 1,5 litros por kWh o menos y al menos un 50 % de energía renovable, con metas más exigentes cada dos años. (Programa de las Naciones Unidas para el Medio Ambiente, 2025)"
+    },
+    {
+     "t": "**Seguir después de firmar:** el contrato puede pedir reportes periódicos de energía y mejoras de eficiencia durante su vigencia. (Lipstein, 2026)"
+    },
+    {
+     "t": "Para Uruguay, estos criterios se suman a lo que ya pide una compra de nube: análisis de riesgos, protección de datos y procedimientos del TOCAF. (Agesic, 2022)",
+     "ruta": "F"
+    }
+   ],
+   "ejemplo": {
+    "F": "un pliego para un asistente de consultas incluye: \"Indique la energía estimada por consulta (kWh), las emisiones de CO2 por consulta, el PUE y el WUE de los centros de datos donde se ejecuta, y su plan para reducirlos.\"",
+    "C": "usar el asistente con pedidos cortos y evitar generar imágenes o videos que no necesitás también reduce el consumo."
+   },
+   "preguntas": [
+    {
+     "flags": [
+      "S"
+     ],
+     "expl": "antes de comprar, hay que definir bien el problema y ver si la IA es la herramienta adecuada. Fuente: Lipstein, 2026.",
+     "tipo": "mc",
+     "texto": "Según la guía de Data & Society, ¿cuál es la forma más efectiva de evitar el costo y la huella ambiental de la IA?",
+     "opciones": [
+      {
+       "t": "Comprar el modelo más grande.",
+       "ok": false
+      },
+      {
+       "t": "No usar IA cuando no hace falta.",
+       "ok": true
+      },
+      {
+       "t": "Usarla solo de noche.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "son métricas que los proveedores pueden medir o estimar. Fuente: Lipstein, 2026.",
+     "tipo": "mc",
+     "texto": "¿Qué información ambiental se le puede pedir a un proveedor de IA?",
+     "opciones": [
+      {
+       "t": "Energía por tarea, emisiones por tarea, PUE y WUE de sus centros de datos.",
+       "ok": true
+      },
+      {
+       "t": "Solo el precio.",
+       "ok": false
+      },
+      {
+       "t": "Nada, porque es secreto.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "y propone subir ese mínimo al 80 % en 2031. Fuente: Programa de las Naciones Unidas para el Medio Ambiente, 2025.",
+     "tipo": "vf",
+     "texto": "Verdadero o falso: la guía del PNUMA recomienda que, en 2025, los centros de datos que alojan datos públicos usen al menos un 50 % de energía renovable.",
+     "ok": true
+    },
+    {
+     "flags": [],
+     "expl": "el mayor ahorro se decide antes de comprar. Fuentes: Lipstein, 2026; Programa de las Naciones Unidas para el Medio Ambiente, 2025.",
+     "tipo": "orden",
+     "texto": "Ordená los pasos.",
+     "items": [
+      "definir el problema y ver si hace falta IA",
+      "elegir un modelo del tamaño justo",
+      "pedir datos ambientales al proveedor",
+      "exigir reportes en el contrato"
+     ]
+    }
+   ],
+   "min": 7,
+   "objetivo": "incluir criterios ambientales al comprar o contratar un servicio de IA.",
+   "arranque": {
+    "texto": "al comprar un servicio de IA, ¿se le puede preguntar al proveedor cuánta energía usa?",
+    "opciones": [
+     "Sí",
+     "No",
+     "No sé"
+    ]
+   },
+   "esquema": "cuatro pasos: ¿hace falta IA? → elegir el tamaño justo → pedir datos ambientales → exigir reportes en el contrato.",
+   "cierre": {
+    "texto": "¿qué tamaño de modelo conviene elegir para una tarea concreta?",
+    "resp": "el más chico que alcance",
+    "nota": ""
+   },
+   "fuentes": [
+    "U4E",
+    "DS-GREEN",
+    "NUBE"
    ]
   },
   "M6.1a": {
@@ -9756,6 +9989,22 @@ window.CONTENIDO = {
   "NUBEP": {
    "apa": "Agesic. (2023, 28 de marzo). *Principios generales de la Nube Pública en el Estado*.",
    "url": "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/comunicacion/publicaciones/principios-generales-nube-publica-estado"
+  },
+  "IEA-KQ": {
+   "apa": "International Energy Agency. (2026). *Key questions on energy and AI* (World Energy Outlook Special Report). IEA.",
+   "url": "https://www.iea.org/reports/key-questions-on-energy-and-ai"
+  },
+  "DS-GREEN": {
+   "apa": "Lipstein, H. (2026). *Greening AI in the public sector: An introductory handbook for procurement*. Data & Society; GovAI Coalition.",
+   "url": "https://datasociety.net/library/greening-ai-in-the-public-sector/"
+  },
+  "U4E": {
+   "apa": "Programa de las Naciones Unidas para el Medio Ambiente. (2025). *Sustainable procurement guidelines for data centres and servers*. United for Efficiency. https://wedocs.unep.org/20.500.11822/47717",
+   "url": "https://wedocs.unep.org/20.500.11822/47717"
+  },
+  "GDSA": {
+   "apa": "Kenny, R. (s. f.). *Water use in AI and data centres* [Informe]. Government Digital Sustainability Alliance, Planetary Impact Working Group. Copia en la base de conocimiento del proyecto; el enlace lleva a la página de la alianza.",
+   "url": "https://sustainableict.blog.gov.uk/welcome-to-the-government-digital-sustainability-alliance/"
   },
   "EUAI": {
    "apa": "Comisión Europea. (2026, 27 de noviembre). *AI Act*. Shaping Europe's digital future.",

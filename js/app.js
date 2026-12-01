@@ -32,7 +32,7 @@
     return esc(t || "").replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/(^|[^\w*])\*(?!\s)(.+?)\*(?!\w)/g, "$1<i>$2</i>")
       .replace(/`([^`]+)`/g, "<code>$1</code>").replace(/(https?:\/\/[^\s)]+)/g, '<a href="$1" target="_blank" rel="noopener">$1</a>');
   }
-  function may(t) { t = String(t || ""); return t.charAt(0).toUpperCase() + t.slice(1); }
+  function may(t) { return String(t || "").replace(/^([¿¡"«(\s]*)(\S)/, function (m, pre, c) { return pre + c.toUpperCase(); }); }
   function ico(id) { return '<svg aria-hidden="true"><use href="#i-' + id + '"/></svg>'; }
   function img(k, cls, alt) { var el = document.querySelector('#imagenes img[data-k="' + k + '"]'); return el ? '<img class="' + (cls || "") + '" src="' + el.getAttribute("src") + '" alt="' + esc(alt || "") + '">' : ""; }
   function barajar(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var x = a[i]; a[i] = a[j]; a[j] = x; } return a; }
@@ -376,7 +376,7 @@
       var p = pasos[i], h = '<div class="player">' + cab() + '<div class="paso">';
       if (p.tipo === "arranque") {
         h += "<h1>" + esc(L.titulo) + '</h1><p class="lead"><b>Al terminar podés:</b> ' + esc(L.objetivo) + "</p>" +
-          '<div class="caja"><p class="kicker">Para arrancar</p><p class="cuerpo" style="margin:0">' + md(L.arranque.texto) + "</p>" +
+          '<div class="caja"><p class="kicker">Para arrancar</p><p class="cuerpo" style="margin:0">' + md(may(L.arranque.texto)) + "</p>" +
           (L.arranque.opciones.length ? '<div class="btn-row" style="margin-top:12px">' + L.arranque.opciones.map(function (o) { return '<button class="pill arr" aria-pressed="' + (st.arranque === o) + '">' + esc(o) + "</button>"; }).join("") + '</div><p class="small muted" id="arr-nota">' + (st.arranque ? "Anotado. Al final vas a ver si cambió tu idea." : "No suma puntos: es para que actives lo que ya sabés.") + "</p>" : '<p class="small muted">Pensalo unos segundos antes de seguir.</p>') +
           "</div>" + boton("Empezar");
       } else if (p.tipo === "exp") {
