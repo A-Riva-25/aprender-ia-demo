@@ -225,7 +225,7 @@
       }
       return html;
     }).join("");
-    $app.innerHTML = '<div class="hero"><div><p class="kicker">Módulo ' + m.id + "</p><h1>" + esc(m.titulo) + '</h1><p class="lead">' + esc(m.bajada) + "</p></div>" + img(m.ilus, "ilu") + "</div>" +
+    $app.innerHTML = '<div class="hero"><div><p class="kicker">Módulo ' + m.id + "</p><h1" + (Math.max.apply(null, m.titulo.split(" ").map(function (w) { return w.length; })) > 12 ? ' class="largo"' : "") + ">" + esc(m.titulo) + '</h1><p class="lead">' + esc(m.bajada) + "</p></div>" + img(m.ilus, "ilu") + "</div>" +
       leyenda() + '<ol class="lista">' + filas + '</ol><p style="margin-top:20px"><a class="link" href="#/ruta">' + ico("volver") + "Volver a la ruta</a></p>";
   }
 

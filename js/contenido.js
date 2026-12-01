@@ -89,6 +89,25 @@ window.CONTENIDO = {
    "mision": "M4-mision"
   },
   {
+   "id": "M5",
+   "titulo": "Infraestructura, costos y soberanía",
+   "ilus": "orbitas-conexion",
+   "bajada": "Nube, modelos abiertos, costos, soberanía y energía.",
+   "mision_tras": "M5.2b",
+   "lecciones": [
+    "M5.1a",
+    "M5.2a",
+    "M5.2b",
+    "M5.2c",
+    "M5.3a",
+    "M5.3b",
+    "M5.4a",
+    "M5.5a",
+    "M5.6a"
+   ],
+   "mision": "M5-mision"
+  },
+  {
    "id": "M7.1",
    "titulo": "Que no te engañen: IA y ciberseguridad básica",
    "ilus": "faro",
@@ -1635,19 +1654,19 @@ window.CONTENIDO = {
      "t": "Sin contexto, la respuesta suena genérica, porque el modelo sigue los patrones más comunes de lo que leyó. Para romper el patrón, dale **contexto y restricciones**. (Mollick, 2024, cap. 3)"
     },
     {
-     "t": "Decirle **qué papel cumplir** le da una perspectiva: \"actuá como docente de adultos\" da otro resultado que \"actuá como payaso de circo\". No es magia, pero orienta el tono y el enfoque. (Mollick, 2024, cap. 3; Anthropic, s. f.-b)"
+     "t": "Decirle **qué papel cumplir** le da una perspectiva: \"actuá como docente de adultos\" da otro resultado que \"actuá como payaso de circo\". No es magia, pero orienta el tono y el enfoque. (Mollick, 2024, cap. 3; Anthropic, s. f.-c)"
     },
     {
-     "t": "Sé **claro y explícito**. Una prueba útil: mostrale tu instrucción a un colega que no sabe nada de la tarea. Si él no podría seguirla, el asistente tampoco. (Anthropic, s. f.-b)"
+     "t": "Sé **claro y explícito**. Una prueba útil: mostrale tu instrucción a un colega que no sabe nada de la tarea. Si él no podría seguirla, el asistente tampoco. (Anthropic, s. f.-c)"
     },
     {
-     "t": "Contale **para qué** lo necesitás: explicar el motivo ayuda a que entienda el objetivo. (Anthropic, s. f.-b)"
+     "t": "Contale **para qué** lo necesitás: explicar el motivo ayuda a que entienda el objetivo. (Anthropic, s. f.-c)"
     },
     {
-     "t": "Dale **ejemplos** de lo que querés. La guía de Anthropic recomienda de 3 a 5, relevantes y variados. (Anthropic, s. f.-b)"
+     "t": "Dale **ejemplos** de lo que querés. La guía de Anthropic recomienda de 3 a 5, relevantes y variados. (Anthropic, s. f.-c)"
     },
     {
-     "t": "Decí qué hacer, en lugar de qué no hacer. Y si el orden importa, poné los pasos numerados. (Anthropic, s. f.-b)"
+     "t": "Decí qué hacer, en lugar de qué no hacer. Y si el orden importa, poné los pasos numerados. (Anthropic, s. f.-c)"
     },
     {
      "t": "Una guía para empleados públicos propone esta estructura: contexto general, objetivo específico, elementos necesarios y formato requerido. (Asociación Española… Contratación Pública, 2024)"
@@ -1682,7 +1701,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "si una persona sin contexto no la entiende, el asistente tampoco. Fuente: Anthropic, s. f.-b.",
+     "expl": "si una persona sin contexto no la entiende, el asistente tampoco. Fuente: Anthropic, s. f.-c.",
      "tipo": "mc",
      "texto": "¿Qué prueba propone la guía de Anthropic para saber si una instrucción es clara?",
      "opciones": [
@@ -1702,7 +1721,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "cada parte orienta algo distinto: quién habla, cómo se entrega, qué límites tiene y para qué sirve. Fuentes: Anthropic, s. f.-b; Asociación Española… Contratación Pública, 2024.",
+     "expl": "cada parte orienta algo distinto: quién habla, cómo se entrega, qué límites tiene y para qué sirve. Fuentes: Anthropic, s. f.-c; Asociación Española… Contratación Pública, 2024.",
      "tipo": "unir",
      "texto": "Uní cada parte de la instrucción con un ejemplo.",
      "pares": [
@@ -1726,7 +1745,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "funciona mejor indicar lo que querés que lo que no querés. Fuente: Anthropic, s. f.-b.",
+     "expl": "funciona mejor indicar lo que querés que lo que no querés. Fuente: Anthropic, s. f.-c.",
      "tipo": "mc",
      "texto": "¿Cuál de estas instrucciones sigue mejor la recomendación de decir qué hacer?",
      "opciones": [
@@ -5625,6 +5644,1099 @@ window.CONTENIDO = {
     "UKSA"
    ]
   },
+  "M5.1a": {
+   "id": "M5.1a",
+   "titulo": "De qué está hecha la IA",
+   "explicacion": [
+    {
+     "t": "Un servicio de IA parece \"estar en internet\", pero corre en máquinas concretas: **servidores** dentro de **centros de datos**, con almacenamiento, redes y sistemas de refrigeración. (International Energy Agency, 2025)"
+    },
+    {
+     "t": "Los servidores tienen procesadores comunes (**CPU**) y aceleradores especializados, como las **GPU**, que hacen muchísimos cálculos en paralelo. Los servidores acelerados son los que más crecen por la IA. (International Energy Agency, 2025)"
+    },
+    {
+     "t": "En un centro de datos moderno, los servidores consumen en promedio alrededor del 60 % de la electricidad. La refrigeración va de un 7 % en los más eficientes a más de un 30 % en los menos eficientes. (International Energy Agency, 2025)"
+    },
+    {
+     "t": "La cadena completa tiene varios eslabones: chips, centros de datos, nube, modelos y aplicaciones. Cada eslabón tiene proveedores distintos, y depender de uno solo tiene costos."
+    },
+    {
+     "t": "Uruguay tiene un Centro Nacional de Supercomputación, **ClusterUY**, que funciona desde 2018, con más de 2.240 núcleos CPU y 100.352 núcleos GPU. Da soporte a proyectos de investigación y desarrollo de IA. (Agesic, 2024b)",
+     "ruta": "F"
+    },
+    {
+     "t": "La Estrategia Nacional de IA incluye una línea de **infraestructura**: redes de alta velocidad, almacenamiento y capacidad de procesamiento, y prevé una infraestructura centralizada para la IA accesible a todos los organismos del Estado. (Agesic, 2024b, eje 2)",
+     "ruta": "F"
+    }
+   ],
+   "ejemplo": {
+    "F": "un chatbot de atención en un organismo usa un modelo que corre en servidores con GPU, quizás en otro país. El organismo ve solo la aplicación, pero depende de toda la cadena.",
+    "C": "cuando le pedís a un asistente que te resuma un texto, el cálculo no lo hace tu celular: viaja a un centro de datos y vuelve."
+   },
+   "preguntas": [
+    {
+     "flags": [
+      "S"
+     ],
+     "expl": "la Agencia Internacional de Energía proyecta que el consumo de los servidores acelerados crezca un 30 % por año en su escenario base. Fuente: International Energy Agency, 2025.",
+     "tipo": "mc",
+     "texto": "¿Qué tipo de procesador crece más en los centros de datos por la IA?",
+     "opciones": [
+      {
+       "t": "Los procesadores comunes (CPU) de las computadoras de oficina.",
+       "ok": false
+      },
+      {
+       "t": "Los aceleradores, como las GPU.",
+       "ok": true
+      },
+      {
+       "t": "Los procesadores de los celulares.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "cada eslabón se apoya en el anterior.",
+     "tipo": "orden",
+     "texto": "Ordená la cadena de la IA, de lo más físico a lo que usa la persona.",
+     "items": [
+      "chips",
+      "centros de datos",
+      "nube",
+      "modelos",
+      "aplicaciones"
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "va de alrededor del 7 % en centros muy eficientes a más del 30 % en los menos eficientes. Fuente: International Energy Agency, 2025.",
+     "tipo": "vf",
+     "texto": "Verdadero o falso: en un centro de datos, la refrigeración siempre consume menos del 5 % de la electricidad.",
+     "ok": false
+    },
+    {
+     "flags": [
+      "F"
+     ],
+     "expl": "es una plataforma de computación de alto desempeño que apoya proyectos de investigación y de IA. Fuente: Agesic, 2024b.",
+     "tipo": "mc",
+     "texto": "¿Qué es ClusterUY?",
+     "opciones": [
+      {
+       "t": "El Centro Nacional de Supercomputación de Uruguay, que funciona desde 2018.",
+       "ok": true
+      },
+      {
+       "t": "Una empresa de nube extranjera.",
+       "ok": false
+      },
+      {
+       "t": "Un modelo de lenguaje uruguayo.",
+       "ok": false
+      }
+     ]
+    }
+   ],
+   "min": 6,
+   "objetivo": "nombrar las piezas físicas que hacen funcionar un servicio de IA y explicar por qué necesita hardware especializado.",
+   "arranque": {
+    "texto": "cuando le escribís a un asistente de IA, ¿dónde se hace el cálculo?",
+    "opciones": [
+     "En mi celular",
+     "En un centro de datos",
+     "No sé"
+    ]
+   },
+   "esquema": "cadena de cinco eslabones: chips → centros de datos → nube → modelos → aplicaciones.",
+   "cierre": {
+    "texto": "¿cómo se llaman los procesadores especializados que hacen muchos cálculos en paralelo?",
+    "resp": "GPU",
+    "nota": ""
+   },
+   "fuentes": [
+    "IEA",
+    "ENIA"
+   ]
+  },
+  "M5.2a": {
+   "id": "M5.2a",
+   "titulo": "Qué es la nube",
+   "explicacion": [
+    {
+     "t": "El Instituto Nacional de Estándares y Tecnología de Estados Unidos (Mell y Grance, 2011) define la nube como un modelo para acceder por la red, cuando se necesita, a un conjunto compartido de recursos de cómputo (redes, servidores, almacenamiento, aplicaciones) que se asignan y liberan rápido y con poco esfuerzo de gestión. (Mell y Grance, 2011)"
+    },
+    {
+     "t": "Tiene cinco características esenciales: (Mell y Grance, 2011)",
+     "sub": [
+      "**Autoservicio a demanda:** pedís capacidad sin hablar con nadie del proveedor.",
+      "**Acceso amplio por la red:** se usa desde celulares, laptops o computadoras.",
+      "**Recursos compartidos:** el proveedor atiende a muchos clientes con los mismos equipos, y en general no sabés en qué máquina exacta están tus datos, aunque a veces podés elegir el país o el centro de datos.",
+      "**Elasticidad rápida:** la capacidad crece o se achica según la demanda.",
+      "**Servicio medido:** el uso se mide, y normalmente se paga por lo que se usa."
+     ]
+    },
+    {
+     "t": "Agesic la describe como un modelo de prestación de servicios de negocio y tecnología a través de internet, con un catálogo de servicios estandarizados. (Agesic, 2022)"
+    }
+   ],
+   "ejemplo": {
+    "F": "en época de inscripciones, un portal recibe diez veces más visitas. Con elasticidad, la capacidad crece esas semanas y después vuelve a bajar.",
+    "C": "guardás las fotos del celular en un servicio de almacenamiento: no sabés en qué máquina están, pagás según el espacio que usás y las ves desde cualquier aparato."
+   },
+   "preguntas": [
+    {
+     "flags": [
+      "S"
+     ],
+     "expl": "es la elasticidad rápida. La nube puede ser paga y los datos pueden estar en otro país. Fuente: Mell y Grance, 2011.",
+     "tipo": "mc",
+     "texto": "¿Cuál de estas es una característica esencial de la nube según el NIST?",
+     "opciones": [
+      {
+       "t": "Que el servicio sea gratis.",
+       "ok": false
+      },
+      {
+       "t": "Que la capacidad crezca o se achique según la demanda.",
+       "ok": true
+      },
+      {
+       "t": "Que los datos estén siempre en el país del cliente.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "son tres de las cinco características. Fuente: Mell y Grance, 2011.",
+     "tipo": "unir",
+     "texto": "Uní cada característica con su ejemplo.",
+     "pares": [
+      [
+       "pedir más espacio desde una web sin llamar a nadie",
+       "autoservicio a demanda"
+      ],
+      [
+       "pagar según los gigas usados en el mes",
+       "servicio medido"
+      ],
+      [
+       "usarlo desde el celular o la laptop",
+       "acceso amplio por la red"
+      ]
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "es parte de la característica de recursos compartidos. Fuente: Mell y Grance, 2011.",
+     "tipo": "vf",
+     "texto": "Verdadero o falso: en la nube, el cliente en general no conoce la máquina exacta donde están sus datos, aunque a veces puede elegir el país o el centro de datos.",
+     "ok": true
+    },
+    {
+     "flags": [],
+     "expl": "pone a disposición un catálogo de servicios estandarizados. Fuente: Agesic, 2022.",
+     "tipo": "mc",
+     "texto": "¿Qué dice Agesic sobre la nube?",
+     "opciones": [
+      {
+       "t": "Que es un modelo de prestación de servicios de negocio y tecnología a través de internet.",
+       "ok": true
+      },
+      {
+       "t": "Que es un tipo de computadora.",
+       "ok": false
+      },
+      {
+       "t": "Que solo sirve para guardar fotos.",
+       "ok": false
+      }
+     ]
+    }
+   ],
+   "min": 5,
+   "objetivo": "explicar qué es la nube con las cinco características de la definición del NIST.",
+   "arranque": {
+    "texto": "\"la nube\" es…",
+    "opciones": [
+     "Un lugar en el cielo",
+     "Computadoras de otra organización que uso por internet",
+     "Un programa"
+    ]
+   },
+   "mito": "\"Lo que está en la nube no está en ningún lado.\" Está en centros de datos concretos, en algún país, bajo alguna ley.",
+   "cierre": {
+    "texto": "¿cómo se llama la característica de la nube que permite crecer o achicarse según la demanda?",
+    "resp": "elasticidad",
+    "nota": ""
+   },
+   "fuentes": [
+    "NIST",
+    "NUBE"
+   ]
+  },
+  "M5.2b": {
+   "id": "M5.2b",
+   "titulo": "IaaS, PaaS, SaaS y modelos por API",
+   "explicacion": [
+    {
+     "t": "El NIST define tres **modelos de servicio**, según cuánto controla el cliente: (Mell y Grance, 2011)",
+     "sub": [
+      "**IaaS (infraestructura como servicio):** el cliente alquila procesamiento, almacenamiento y redes, e instala lo que quiera, incluso el sistema operativo. Controla el sistema operativo y sus aplicaciones, pero no los equipos físicos.",
+      "**PaaS (plataforma como servicio):** el cliente sube sus propias aplicaciones a una plataforma que ofrece lenguajes, bibliotecas y herramientas del proveedor. No administra servidores ni sistema operativo.",
+      "**SaaS (software como servicio):** el cliente usa una aplicación del proveedor, desde el navegador o desde otro programa. Solo ajusta alguna configuración de usuario."
+     ]
+    },
+    {
+     "t": "El NIST aclara que en SaaS la aplicación se puede usar desde una interfaz de cliente liviano, como el navegador, o desde una **interfaz de programa**. (Mell y Grance, 2011)"
+    },
+    {
+     "t": "Por eso, un modelo de IA que se usa **por API** (un programa le manda texto y recibe la respuesta) funciona como un SaaS: el proveedor administra el modelo y los servidores, y el cliente solo lo usa y paga por uso. (Mell y Grance, 2011; Anthropic, s. f.-b)"
+    },
+    {
+     "t": "Cuanto más arriba, menos trabajo técnico y menos control: en IaaS el equipo propio hace casi todo; en SaaS, casi nada."
+    }
+   ],
+   "ejemplo": {
+    "F": "un organismo alquila servidores virtuales en la nube e instala ahí su sistema de expedientes (IaaS). Otro usa una suite de oficina en línea (SaaS).",
+    "C": "el correo web que usás es SaaS. Una app que le manda tus preguntas a un modelo de IA por API también usa un SaaS por detrás."
+   },
+   "preguntas": [
+    {
+     "flags": [
+      "S"
+     ],
+     "expl": "en IaaS el cliente controla el sistema operativo y lo que instala, pero no los equipos físicos. Fuente: Mell y Grance, 2011.",
+     "tipo": "mc",
+     "texto": "Un equipo alquila servidores virtuales, instala el sistema operativo y su base de datos. ¿Qué modelo de servicio es?",
+     "opciones": [
+      {
+       "t": "IaaS.",
+       "ok": true
+      },
+      {
+       "t": "PaaS.",
+       "ok": false
+      },
+      {
+       "t": "SaaS.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "el proveedor da la plataforma (lenguajes, bibliotecas, herramientas) y el cliente despliega su aplicación. Fuente: Mell y Grance, 2011.",
+     "tipo": "mc",
+     "texto": "¿En qué modelo el cliente sube su propia aplicación sin administrar servidores ni sistema operativo?",
+     "opciones": [
+      {
+       "t": "IaaS.",
+       "ok": false
+      },
+      {
+       "t": "PaaS.",
+       "ok": true
+      },
+      {
+       "t": "SaaS.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "también se puede usar desde una interfaz de programa, como una API. Fuente: Mell y Grance, 2011.",
+     "tipo": "vf",
+     "texto": "Verdadero o falso: según el NIST, un SaaS solo se puede usar desde el navegador.",
+     "ok": false
+    },
+    {
+     "flags": [],
+     "expl": "en cada peldaño el proveedor se hace cargo de más capas. Fuente: Mell y Grance, 2011.",
+     "tipo": "orden",
+     "texto": "Ordená de más control del cliente a menos control.",
+     "items": [
+      "IaaS",
+      "PaaS",
+      "SaaS"
+     ]
+    }
+   ],
+   "min": 7,
+   "objetivo": "distinguir los tres modelos de servicio de la nube y ubicar en ellos a un modelo de IA que se usa por API.",
+   "arranque": {
+    "texto": "si contratás un correo electrónico en la web, ¿quién administra los servidores?",
+    "opciones": [
+     "Yo",
+     "El proveedor",
+     "Nadie"
+    ]
+   },
+   "esquema": "escalera de tres peldaños, con lo que administra el cliente en cada uno: IaaS (sistema operativo y aplicaciones) → PaaS (sus aplicaciones) → SaaS (solo su configuración).",
+   "cierre": {
+    "texto": "¿qué modelo de servicio es una aplicación del proveedor que usás desde el navegador?",
+    "resp": "SaaS",
+    "nota": ""
+   },
+   "fuentes": [
+    "NIST",
+    "ANTH-PRE"
+   ]
+  },
+  "M5.2c": {
+   "id": "M5.2c",
+   "titulo": "Dónde están los datos",
+   "explicacion": [
+    {
+     "t": "El NIST define cuatro **modelos de despliegue**: (Mell y Grance, 2011)",
+     "sub": [
+      "**Privada:** para uso exclusivo de una sola organización; puede estar en sus instalaciones o fuera.",
+      "**Comunitaria:** para un grupo de organizaciones con intereses comunes (por ejemplo, requisitos de seguridad).",
+      "**Pública:** abierta al público general; está en las instalaciones del proveedor.",
+      "**Híbrida:** combina dos o más de las anteriores, conectadas para mover datos y aplicaciones."
+     ]
+    },
+    {
+     "t": "Usar la nube no es lo mismo que perder el control, pero sí importa **dónde** están los datos y los respaldos, y bajo qué ley."
+    },
+    {
+     "t": "Las entidades públicas pueden usar servicios de nube: no hay prohibición. Cambian los requisitos según el tipo de entidad y el lugar donde se presta el servicio. (Agesic, 2022)",
+     "ruta": "F"
+    },
+    {
+     "t": "En la Administración Central, el Decreto 92/014 pide que los sistemas estén en centros de datos seguros en territorio nacional, salvo los que no constituyan un riesgo. Por eso hay que hacer antes un **análisis de riesgos**, y se puede pedir una excepción a Agesic. (Agesic, 2022)",
+     "ruta": "F"
+    },
+    {
+     "t": "Si hay datos personales y el servicio o los respaldos están fuera del país, puede haber una **transferencia internacional de datos**. A un país adecuado no hace falta autorización especial; a uno no adecuado, hay que acreditar consentimiento, cláusulas contractuales u otras hipótesis de la ley, y hacer una evaluación de impacto. (Agesic, 2022; Ley N.º 18.331, 2008, art. 23)",
+     "ruta": "F"
+    },
+    {
+     "t": "La URCDP publica la lista de países adecuados, y la contratación sigue los procedimientos de compras públicas (TOCAF). (Agesic, 2022)",
+     "ruta": "F"
+    },
+    {
+     "t": "Cuando usás un servicio en línea, tus datos pueden guardarse en otro país. En Uruguay, la Ley 18.331 limita las transferencias de datos personales a países que no dan un nivel de protección adecuado. (Ley N.º 18.331, 2008, art. 23)",
+     "ruta": "C"
+    }
+   ],
+   "ejemplo": {
+    "F": "un organismo quiere usar un servicio de IA en la nube para clasificar reclamos con datos personales. Antes de contratar: análisis de riesgos, ver dónde están los servidores y respaldos, y si ese país es adecuado.",
+    "C": "antes de subir documentos con datos de tu familia a una app, mirá en sus términos dónde guarda los datos y quién los puede usar."
+   },
+   "preguntas": [
+    {
+     "flags": [
+      "S"
+     ],
+     "expl": "no hay prohibición; hay análisis de riesgos y reglas de protección de datos. Fuente: Agesic, 2022.",
+     "tipo": "mc",
+     "texto": "Según Agesic, ¿las entidades públicas pueden usar servicios de nube?",
+     "opciones": [
+      {
+       "t": "No, está prohibido.",
+       "ok": false
+      },
+      {
+       "t": "Sí, con requisitos que dependen del tipo de entidad y del lugar del servicio.",
+       "ok": true
+      },
+      {
+       "t": "Sí, sin ningún requisito.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "la cuarta es la comunitaria, para un grupo de organizaciones con intereses comunes. Fuente: Mell y Grance, 2011.",
+     "tipo": "unir",
+     "texto": "Uní cada modelo de despliegue con su definición.",
+     "pares": [
+      [
+       "uso exclusivo de una organización",
+       "privada"
+      ],
+      [
+       "abierta al público general",
+       "pública"
+      ],
+      [
+       "combinación de dos o más",
+       "híbrida"
+      ]
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "la URCDP lo señaló en su Dictamen 8/014, citado por Agesic. Fuente: Agesic, 2022.",
+     "tipo": "vf",
+     "texto": "Verdadero o falso: guardar respaldos de datos personales en un servidor fuera de Uruguay puede ser una transferencia internacional de datos.",
+     "ok": true
+    },
+    {
+     "flags": [
+      "F"
+     ],
+     "expl": "lo exige el Decreto 92/014; si hay riesgo, se puede pedir una excepción a Agesic. Fuente: Agesic, 2022.",
+     "tipo": "mc",
+     "texto": "¿Qué tiene que hacer una entidad de la Administración Central antes de alojar un sistema fuera del país?",
+     "opciones": [
+      {
+       "t": "Un análisis de riesgos de la información.",
+       "ok": true
+      },
+      {
+       "t": "Nada, si el proveedor es conocido.",
+       "ok": false
+      },
+      {
+       "t": "Pedir permiso a cada usuario.",
+       "ok": false
+      }
+     ]
+    }
+   ],
+   "min": 7,
+   "objetivo": "distinguir nube pública, privada, comunitaria e híbrida, y explicar qué pasa si los datos personales se guardan fuera del país.",
+   "arranque": {
+    "texto": "si un organismo guarda datos en una nube con servidores en otro país, ¿los datos salieron de Uruguay?",
+    "opciones": [
+     "Sí",
+     "No",
+     "Depende"
+    ]
+   },
+   "cierre": {
+    "texto": "¿cómo se llama el envío de datos personales a otro país?",
+    "resp": "transferencia internacional",
+    "nota": ""
+   },
+   "fuentes": [
+    "NIST",
+    "NUBE",
+    "LEY"
+   ]
+  },
+  "M5.3a": {
+   "id": "M5.3a",
+   "titulo": "Modelos abiertos y cerrados",
+   "explicacion": [
+    {
+     "t": "Un modelo **cerrado** (propietario) solo se usa a través del servicio de la empresa: no se puede descargar ni ver cómo está hecho."
+    },
+    {
+     "t": "Un modelo de **pesos abiertos** publica sus parámetros (los números que aprendió), así que se puede descargar y correr en servidores propios. Pero eso no alcanza para ser de código abierto. (Open Source Initiative, s. f.)"
+    },
+    {
+     "t": "La Open Source Initiative definió en 2024 qué es una IA de **código abierto**: tiene que permitir cuatro libertades, **usar, estudiar, modificar y compartir**, sin pedir permiso. (Open Source Initiative, 2024)"
+    },
+    {
+     "t": "Para eso exige tres componentes: información suficientemente detallada sobre los **datos** de entrenamiento, el **código** completo para entrenar y ejecutar el sistema, y los **parámetros** del modelo. (Open Source Initiative, 2024)"
+    },
+    {
+     "t": "Según sus preguntas frecuentes, modelos conocidos que publicaron sus pesos no cumplen la definición porque les faltan componentes o por sus condiciones legales. (Open Source Initiative, s. f.)"
+    },
+    {
+     "t": "Antes de usar un modelo abierto, leé su **licencia**: puede tener restricciones de uso."
+    }
+   ],
+   "ejemplo": {
+    "F": "un organismo con datos sensibles evalúa correr un modelo de pesos abiertos en servidores propios, para que los datos no salgan. Revisa antes la licencia.",
+    "C": "una app gratuita que usa un modelo cerrado por detrás no te deja ver cómo funciona el modelo."
+   },
+   "preguntas": [
+    {
+     "flags": [
+      "S"
+     ],
+     "expl": "la definición pide información de los datos, el código y los parámetros. Fuente: Open Source Initiative, 2024.",
+     "tipo": "mc",
+     "texto": "Un modelo publica sus pesos, pero no el código de entrenamiento ni información de los datos. ¿Cumple la definición de IA de código abierto de la OSI?",
+     "opciones": [
+      {
+       "t": "Sí, porque se puede descargar.",
+       "ok": false
+      },
+      {
+       "t": "No, le faltan componentes exigidos.",
+       "ok": true
+      },
+      {
+       "t": "Sí, si es gratis.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "la definición pide que se pueda hacer todo eso sin pedir permiso. Fuente: Open Source Initiative, 2024.",
+     "tipo": "mc",
+     "texto": "¿Cuáles son las cuatro libertades de la definición de la OSI?",
+     "opciones": [
+      {
+       "t": "Usar, estudiar, modificar y compartir.",
+       "ok": true
+      },
+      {
+       "t": "Descargar, vender, copiar y borrar.",
+       "ok": false
+      },
+      {
+       "t": "Leer, escribir, ejecutar y pagar.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "cada paso suma componentes disponibles. Fuentes: Open Source Initiative, 2024; Open Source Initiative, s. f..",
+     "tipo": "orden",
+     "texto": "Ordená de menos abierto a más abierto.",
+     "items": [
+      "modelo cerrado",
+      "pesos abiertos",
+      "código abierto"
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "al tener los parámetros, se puede ejecutar sin depender del servicio de la empresa, siempre que la licencia lo permita.",
+     "tipo": "vf",
+     "texto": "Verdadero o falso: un modelo de pesos abiertos se puede correr en servidores propios.",
+     "ok": true
+    }
+   ],
+   "min": 6,
+   "objetivo": "explicar la diferencia entre un modelo cerrado, uno de pesos abiertos y uno de código abierto.",
+   "arranque": {
+    "texto": "si un modelo se puede descargar gratis, ¿es de código abierto?",
+    "opciones": [
+     "Sí",
+     "No",
+     "Depende"
+    ]
+   },
+   "esquema": "tres cajas que se van abriendo: cerrado (solo servicio) → pesos abiertos (parámetros) → código abierto (datos, código y parámetros, con cuatro libertades).",
+   "mito": "\"Si se puede descargar, es código abierto.\"",
+   "cierre": {
+    "texto": "¿cómo se llaman los números que un modelo aprendió y que algunos publican?",
+    "resp": "pesos",
+    "nota": "(o parámetros)"
+   },
+   "fuentes": [
+    "OSI-FAQ",
+    "OSI"
+   ]
+  },
+  "M5.3b": {
+   "id": "M5.3b",
+   "titulo": "Modelos e idiomas",
+   "explicacion": [
+    {
+     "t": "Los modelos no leen palabras sino **tokens**: pedazos de texto (un carácter, parte de una palabra o una palabra entera). (OpenAI, s. f.)"
+    },
+    {
+     "t": "Un estudio presentado en NeurIPS 2023 tradujo el mismo texto a muchos idiomas y contó los tokens. El tokenizador de ChatGPT y GPT-4 usaba 1,6 veces más tokens en italiano que en inglés, y hasta 15 veces más en algunas lenguas. (Petrov et al., 2023)"
+    },
+    {
+     "t": "En un tokenizador más antiguo (GPT-2), el mismo texto en español necesitaba casi el doble de tokens que en inglés. (Petrov et al., 2023)"
+    },
+    {
+     "t": "Más tokens implica tres cosas: **más costo** (los servicios cobran por token), **más demora** y **menos texto** dentro de la ventana de contexto. (Petrov et al., 2023)"
+    },
+    {
+     "t": "**Latam-GPT** es un proyecto para tener un modelo de IA propio de América Latina, impulsado por el Centro Nacional de Inteligencia Artificial de Chile (CENIA), con apoyo de universidades, fundaciones y bibliotecas de la región, incluido Uruguay. Se lanzó en febrero de 2026. (Montevideo Portal, 2026)"
+    },
+    {
+     "t": "Un modelo entrenado con textos de la región puede representar mejor su historia, sus variantes del idioma y su cultura. Es una pregunta para evaluar en cada caso."
+    }
+   ],
+   "ejemplo": {
+    "F": "al comparar servicios de IA para resumir expedientes, probá con textos reales en español: el precio por token no dice cuántos tokens usa tu idioma.",
+    "C": "si un asistente \"se olvida\" del principio de un texto largo en español, puede ser porque el texto ocupó más tokens de los que entran en su ventana de contexto."
+   },
+   "preguntas": [
+    {
+     "flags": [
+      "S"
+     ],
+     "expl": "con el tokenizador de ChatGPT, el italiano usaba 1,6 veces más tokens que el inglés y algunas lenguas hasta 15 veces más. Fuente: Petrov et al., 2023.",
+     "tipo": "mc",
+     "texto": "Según Petrov y colegas (2023), ¿qué pasa con la cantidad de tokens del mismo texto en distintos idiomas?",
+     "opciones": [
+      {
+       "t": "Es siempre la misma.",
+       "ok": false
+      },
+      {
+       "t": "Varía mucho: en algunos idiomas puede ser varias veces mayor que en inglés.",
+       "ok": true
+      },
+      {
+       "t": "El inglés siempre usa más tokens.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "el estudio señala costo, demora y menos espacio en la ventana de contexto. Fuente: Petrov et al., 2023.",
+     "tipo": "mc",
+     "texto": "¿Cuál NO es una consecuencia de usar más tokens?",
+     "opciones": [
+      {
+       "t": "Más costo.",
+       "ok": false
+      },
+      {
+       "t": "Más demora.",
+       "ok": false
+      },
+      {
+       "t": "Respuestas siempre más precisas.",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "se lanzó en febrero de 2026 y Uruguay figura entre los países que lo apoyan. Fuente: Montevideo Portal, 2026.",
+     "tipo": "vf",
+     "texto": "Verdadero o falso: Latam-GPT es impulsado por el Centro Nacional de Inteligencia Artificial de Chile, con apoyo de instituciones de la región.",
+     "ok": true
+    },
+    {
+     "flags": [
+      "C"
+     ],
+     "expl": "más tokens por idioma significa menos texto dentro de la ventana de contexto. Fuente: Petrov et al., 2023.",
+     "tipo": "mc",
+     "texto": "Si un asistente \"se olvida\" del principio de un texto largo en español, ¿qué puede estar pasando?",
+     "opciones": [
+      {
+       "t": "Se rompió.",
+       "ok": false
+      },
+      {
+       "t": "El texto ocupó más tokens de los que entran en su ventana de contexto.",
+       "ok": true
+      },
+      {
+       "t": "No entiende español.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [
+      "F"
+     ],
+     "expl": "el mismo texto puede usar más o menos tokens según el idioma y el tokenizador. Fuente: Petrov et al., 2023.",
+     "tipo": "mc",
+     "texto": "Al comparar dos servicios de IA por su precio por token, ¿qué conviene hacer?",
+     "opciones": [
+      {
+       "t": "Probarlos con textos reales en español, porque cada idioma usa una cantidad distinta de tokens.",
+       "ok": true
+      },
+      {
+       "t": "Elegir siempre el precio por token más bajo.",
+       "ok": false
+      },
+      {
+       "t": "Probarlos solo en inglés.",
+       "ok": false
+      }
+     ]
+    }
+   ],
+   "min": 6,
+   "objetivo": "explicar por qué el idioma afecta el costo y la calidad de un modelo, y qué busca Latam-GPT.",
+   "arranque": {
+    "texto": "¿te cuesta lo mismo pedirle algo a un modelo de IA en español que en inglés?",
+    "opciones": [
+     "Sí",
+     "No",
+     "No sé"
+    ]
+   },
+   "cierre": {
+    "texto": "¿en qué unidades leen y cobran los modelos de lenguaje?",
+    "resp": "tokens",
+    "nota": ""
+   },
+   "fuentes": [
+    "OAI-TOK",
+    "PET",
+    "LGPT"
+   ]
+  },
+  "M5.4a": {
+   "id": "M5.4a",
+   "titulo": "Cómo se cobra la IA",
+   "explicacion": [
+    {
+     "t": "Hay tres formas comunes de pagar la IA: una **suscripción por usuario** (una herramienta de oficina con IA), el **cómputo por hora** (alquilar servidores con GPU en IaaS) y el **pago por tokens** (un modelo por API)."
+    },
+    {
+     "t": "En inglés, un token equivale más o menos a 4 caracteres, o a tres cuartos de una palabra. Otros idiomas tienen otra relación. (OpenAI, s. f.)"
+    },
+    {
+     "t": "Las API cobran por **millón de tokens**, con un precio para la entrada (lo que mandás) y otro, más alto, para la salida (lo que responde). Por ejemplo, un modelo de Anthropic cuesta USD 2 por millón de tokens de entrada y USD 10 por millón de salida (precios consultados en diciembre de 2026; cambian seguido). (Anthropic, s. f.-b)"
+    },
+    {
+     "t": "Hay descuentos: procesar por **lotes**, sin respuesta inmediata, cuesta la mitad, y reutilizar un texto que ya se mandó (**caché**) cuesta mucho menos. (Anthropic, s. f.-b)"
+    },
+    {
+     "t": "La tarifa no es todo el costo. El **costo total** suma la integración con los sistemas, la operación, la capacitación y lo que costaría cambiar de proveedor."
+    },
+    {
+     "t": "Agesic pide que los organismos conserven la capacidad de definir y controlar la gestión de sus activos de información (**autonomía digital**). Contratar un proveedor no le da derecho a usar esa información para sus fines. (Agesic, 2023) Pensar antes cómo salir de un proveedor es parte del costo.",
+     "ruta": "F"
+    }
+   ],
+   "ejemplo": {
+    "F": "un servicio clasifica 10.000 reclamos por mes; cada uno tiene unos 500 tokens de entrada y 50 de salida. Son 5 millones de tokens de entrada y 500.000 de salida: con los precios del ejemplo, unos USD 10 + USD 5 = USD 15 por mes. Si no necesitan respuesta inmediata, por lotes cuesta la mitad.",
+    "C": "muchas apps te ofrecen una suscripción mensual: pagás lo mismo uses mucho o poco. Una API cobra según lo que uses."
+   },
+   "preguntas": [
+    {
+     "flags": [
+      "S"
+     ],
+     "expl": "en el ejemplo de Anthropic, la salida cuesta cinco veces más que la entrada. Fuente: Anthropic, s. f.-b.",
+     "tipo": "mc",
+     "texto": "En las API de modelos de lenguaje, ¿qué suele costar más?",
+     "opciones": [
+      {
+       "t": "Los tokens de entrada.",
+       "ok": false
+      },
+      {
+       "t": "Los tokens de salida.",
+       "ok": true
+      },
+      {
+       "t": "Cuestan igual.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "son las tres formas más comunes.",
+     "tipo": "unir",
+     "texto": "Uní cada forma de pago con su ejemplo.",
+     "pares": [
+      [
+       "una herramienta de oficina con IA por mes",
+       "suscripción por usuario"
+      ],
+      [
+       "alquilar servidores con GPU",
+       "cómputo por hora"
+      ],
+      [
+       "un modelo por API",
+       "pago por tokens"
+      ]
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "2 × 2 = 4 dólares de entrada, más 1 × 10 = 10 dólares de salida: 14 dólares.",
+     "tipo": "mc",
+     "texto": "Un servicio usa 2 millones de tokens de entrada (USD 2 por millón) y 1 millón de salida (USD 10 por millón). ¿Cuánto cuesta?",
+     "opciones": [
+      {
+       "t": "USD 12.",
+       "ok": false
+      },
+      {
+       "t": "USD 14.",
+       "ok": true
+      },
+      {
+       "t": "USD 20.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "hay que sumar integración, operación, capacitación y el costo de cambiar de proveedor.",
+     "tipo": "vf",
+     "texto": "Verdadero o falso: la tarifa por token es todo el costo de un servicio de IA.",
+     "ok": false
+    }
+   ],
+   "min": 7,
+   "objetivo": "estimar el costo de un servicio de IA por API y nombrar los costos que no aparecen en la tarifa.",
+   "arranque": {
+    "texto": "¿qué suele costar más en un servicio de IA por API?",
+    "opciones": [
+     "Lo que le mandás",
+     "Lo que te responde",
+     "Cuestan igual"
+    ]
+   },
+   "esquema": "cuenta simple: tokens de entrada × precio de entrada + tokens de salida × precio de salida.",
+   "cierre": {
+    "texto": "¿cómo se llama la suma de todos los costos, no solo la tarifa?",
+    "resp": "costo total",
+    "nota": ""
+   },
+   "fuentes": [
+    "OAI-TOK",
+    "ANTH-PRE",
+    "NUBEP"
+   ]
+  },
+  "M5.5a": {
+   "id": "M5.5a",
+   "titulo": "Soberanía y autonomía",
+   "explicacion": [
+    {
+     "t": "La soberanía tecnológica tiene varias caras: **datos** (quién los controla y dónde están), **cómputo** (qué capacidad hay en el país), **modelos** (de quién dependen) y **talento** (quién sabe hacer y evaluar)."
+    },
+    {
+     "t": "La Estrategia Nacional de IA de Uruguay busca, entre otras cosas, fortalecer la soberanía del país, y vincula la infraestructura de redes, almacenamiento y procesamiento con la soberanía nacional en la materia. (Agesic, 2024b)"
+    },
+    {
+     "t": "La misma Estrategia propone acuerdos regionales e internacionales para acceder a centros y redes de computación de alto desempeño. (Agesic, 2024b, eje 2) Latam-GPT es un ejemplo de cooperación regional en modelos. (Montevideo Portal, 2026)"
+    },
+    {
+     "t": "Agesic fijó siete principios para la nube pública en el Estado: transparencia, seguridad y protección de datos por diseño, **autonomía digital**, determinación de responsabilidades, maximización de valor y generación de capacidades. (Agesic, 2023)"
+    },
+    {
+     "t": "No hay una respuesta única: un país chico no puede fabricar todos los eslabones. Se trata de equilibrar el acceso a la mejor tecnología con mantener el control de lo esencial."
+    },
+    {
+     "t": "Preguntas para cada contratación: ¿dónde quedan los datos y los respaldos? ¿Podemos llevarnos los datos si cambiamos de proveedor? ¿El proveedor puede usar nuestros datos para sus fines? ¿Quién en el equipo entiende lo que se compra? (Agesic, 2023; Agesic, 2022)",
+     "ruta": "F"
+    }
+   ],
+   "ejemplo": {
+    "F": "un organismo elige un servicio de IA en la nube y, en el contrato, asegura poder exportar sus datos en un formato abierto y que el proveedor no los use para entrenar.",
+    "C": "si todos tus documentos están en un solo servicio y no podés descargarlos, dependés de él."
+   },
+   "preguntas": [
+    {
+     "flags": [
+      "S"
+     ],
+     "expl": "contratar un proveedor de nube no le permite usar la información para sus fines. Fuente: Agesic, 2023.",
+     "tipo": "mc",
+     "texto": "¿Qué significa el principio de autonomía digital de Agesic?",
+     "opciones": [
+      {
+       "t": "Que el Estado fabrique sus propios chips.",
+       "ok": false
+      },
+      {
+       "t": "Que los organismos conserven la capacidad de definir y controlar la gestión de sus activos de información.",
+       "ok": true
+      },
+      {
+       "t": "Que no se use ningún proveedor extranjero.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "la cuarta cara es la de los modelos: de quién dependemos.",
+     "tipo": "unir",
+     "texto": "Uní cada cara de la soberanía con su pregunta.",
+     "pares": [
+      [
+       "¿dónde están y quién controla la información?",
+       "datos"
+      ],
+      [
+       "¿qué capacidad de procesamiento hay en el país?",
+       "cómputo"
+      ],
+      [
+       "¿quién sabe evaluar lo que se compra?",
+       "talento"
+      ]
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "es una de las acciones de la línea de infraestructura. Fuente: Agesic, 2024b, eje 2.",
+     "tipo": "vf",
+     "texto": "Verdadero o falso: la Estrategia Nacional de IA propone acuerdos regionales e internacionales para acceder a computación de alto desempeño.",
+     "ok": true
+    },
+    {
+     "flags": [],
+     "expl": "poder salir de un proveedor es parte de conservar el control de los activos de información. Fuente: Agesic, 2023.",
+     "tipo": "mc",
+     "texto": "¿Cuál de estas preguntas ayuda a cuidar la autonomía al contratar un servicio de IA?",
+     "opciones": [
+      {
+       "t": "¿Podemos llevarnos los datos si cambiamos de proveedor?",
+       "ok": true
+      },
+      {
+       "t": "¿El logo del proveedor es conocido?",
+       "ok": false
+      },
+      {
+       "t": "¿Tiene muchas funciones?",
+       "ok": false
+      }
+     ]
+    }
+   ],
+   "min": 6,
+   "objetivo": "explicar qué significa soberanía tecnológica en IA y qué decisiones la afectan.",
+   "arranque": {
+    "texto": "para un país chico, ¿qué es más importante en IA?",
+    "opciones": [
+     "Tener lo último",
+     "Mantener el control",
+     "Las dos cosas"
+    ]
+   },
+   "esquema": "cuatro caras de la soberanía: datos, cómputo, modelos, talento.",
+   "cierre": {
+    "texto": "¿cómo se llama el principio de Agesic que pide conservar el control de los activos de información?",
+    "resp": "autonomía digital",
+    "nota": ""
+   },
+   "fuentes": [
+    "ENIA",
+    "LGPT",
+    "NUBEP",
+    "NUBE"
+   ]
+  },
+  "M5.6a": {
+   "id": "M5.6a",
+   "titulo": "Energía y ambiente",
+   "explicacion": [
+    {
+     "t": "Según la Agencia Internacional de Energía, los centros de datos consumieron alrededor de 415 TWh en 2024, cerca del **1,5 %** de la electricidad mundial. (International Energy Agency, 2025)"
+    },
+    {
+     "t": "Proyecta que ese consumo **más que se duplique** hacia 2030, hasta unos 945 TWh, y que la IA sea el principal impulsor de ese crecimiento. (International Energy Agency, 2025)"
+    },
+    {
+     "t": "Estados Unidos, China y Europa concentraron alrededor del 85 % de ese consumo en 2024. (International Energy Agency, 2025)"
+    },
+    {
+     "t": "La eficiencia importa: en un escenario de alta eficiencia, la demanda de los centros de datos en 2035 sería un 20 % menor que en el escenario base. (International Energy Agency, 2025)"
+    },
+    {
+     "t": "Criterios para una IA más liviana: usar el modelo más chico que alcance para la tarea, no pedir respuestas más largas de lo necesario, procesar por lotes lo que no es urgente y preguntar a los proveedores por la eficiencia de sus centros de datos."
+    },
+    {
+     "t": "La Estrategia Nacional de IA prevé articular la IA con las políticas ambientales y participar en estudios sobre sus riesgos ambientales en América Latina y el Caribe. (Agesic, 2024b, eje 2)",
+     "ruta": "F"
+    }
+   ],
+   "ejemplo": {
+    "F": "para clasificar reclamos en cinco categorías, un modelo chico puede alcanzar. Usar el modelo más grande gasta más energía y más dinero sin mejorar el resultado.",
+    "C": "pedirle a un asistente que \"responda en tres líneas\" ahorra tokens, tiempo y energía."
+   },
+   "preguntas": [
+    {
+     "flags": [
+      "S"
+     ],
+     "expl": "unos 415 TWh. Es poco en el total, pero crece rápido. Fuente: International Energy Agency, 2025.",
+     "tipo": "mc",
+     "texto": "¿Qué porcentaje de la electricidad mundial consumieron los centros de datos en 2024, según la IEA?",
+     "opciones": [
+      {
+       "t": "Alrededor del 1,5 %.",
+       "ok": true
+      },
+      {
+       "t": "Alrededor del 10 %.",
+       "ok": false
+      },
+      {
+       "t": "Más del 25 %.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "de unos 415 TWh en 2024 a unos 945 TWh en 2030, con la IA como principal impulsor. Fuente: International Energy Agency, 2025.",
+     "tipo": "vf",
+     "texto": "Verdadero o falso: la IEA proyecta que el consumo de los centros de datos más que se duplique hacia 2030.",
+     "ok": true
+    },
+    {
+     "flags": [],
+     "expl": "un modelo más chico hace menos cálculos por respuesta.",
+     "tipo": "mc",
+     "texto": "¿Cuál de estos criterios ayuda a usar IA con menos energía?",
+     "opciones": [
+      {
+       "t": "Usar siempre el modelo más grande.",
+       "ok": false
+      },
+      {
+       "t": "Usar el modelo más chico que alcance para la tarea.",
+       "ok": true
+      },
+      {
+       "t": "Pedir respuestas largas.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "la IA es el impulsor más importante, junto con otros servicios digitales. Fuente: International Energy Agency, 2025.",
+     "tipo": "mc",
+     "texto": "Según la IEA, ¿cuál es el principal impulsor del crecimiento del consumo de los centros de datos?",
+     "opciones": [
+      {
+       "t": "El correo electrónico.",
+       "ok": false
+      },
+      {
+       "t": "La IA.",
+       "ok": true
+      },
+      {
+       "t": "Los videojuegos.",
+       "ok": false
+      }
+     ]
+    }
+   ],
+   "min": 6,
+   "objetivo": "dar el orden de magnitud del consumo eléctrico de los centros de datos y nombrar criterios para una IA más eficiente.",
+   "arranque": {
+    "texto": "¿cuánto de la electricidad del mundo consumen los centros de datos?",
+    "opciones": [
+     "Menos del 2 %",
+     "Alrededor del 10 %",
+     "Más del 25 %"
+    ]
+   },
+   "cierre": {
+    "texto": "¿cuántas veces proyecta la IEA que crezca el consumo de los centros de datos hacia 2030?",
+    "resp": "más del doble",
+    "nota": ""
+   },
+   "fuentes": [
+    "IEA",
+    "ENIA"
+   ]
+  },
   "M7.1a": {
    "id": "M7.1a",
    "titulo": "Phishing potenciado con IA",
@@ -6812,6 +7924,164 @@ window.CONTENIDO = {
     "UKDQ"
    ]
   },
+  "M5-mision": {
+   "id": "M5-mision",
+   "tipo": "clasificar",
+   "titulo": "¿Qué nube es?",
+   "insignia": "Nube a la vista",
+   "minimo": 9,
+   "consigna": "Cada tarjeta describe un servicio. Elegí qué modelo de servicio de la nube es.",
+   "cierre": [
+    "Para llevarte",
+    "Cuanto más arriba en la escalera (IaaS, PaaS, SaaS), menos trabajo técnico y menos control.",
+    "Elegir uno es decidir qué querés controlar."
+   ],
+   "cajas": [
+    {
+     "id": "iaas",
+     "t": "IaaS: infraestructura"
+    },
+    {
+     "id": "paas",
+     "t": "PaaS: plataforma"
+    },
+    {
+     "id": "saas",
+     "t": "SaaS: software"
+    }
+   ],
+   "tarjetas": [
+    {
+     "id": "1",
+     "ruta": null,
+     "t": "Un correo electrónico que se usa desde el navegador",
+     "caja": "saas",
+     "expl": "Usás una aplicación del proveedor y solo ajustás tu configuración (Mell y Grance, 2011)."
+    },
+    {
+     "id": "2",
+     "ruta": null,
+     "t": "Alquilar servidores virtuales e instalarles el sistema operativo",
+     "caja": "iaas",
+     "expl": "Controlás el sistema operativo y lo que instalás, no los equipos físicos (Mell y Grance, 2011)."
+    },
+    {
+     "id": "3",
+     "ruta": null,
+     "t": "Subir una aplicación propia a una plataforma que ya trae el lenguaje y la base de datos, sin administrar servidores",
+     "caja": "paas",
+     "expl": "Desplegás tu aplicación sobre las herramientas del proveedor (Mell y Grance, 2011)."
+    },
+    {
+     "id": "4",
+     "ruta": null,
+     "t": "Una app que le manda texto a un modelo de IA por API y recibe la respuesta",
+     "caja": "saas",
+     "expl": "El proveedor administra el modelo y los servidores; el programa lo usa por una interfaz de programa (Mell y Grance, 2011)."
+    },
+    {
+     "id": "5",
+     "ruta": null,
+     "t": "Alquilar por hora un servidor con GPU para entrenar un modelo propio",
+     "caja": "iaas",
+     "expl": "Es procesamiento alquilado donde instalás tu propio software (Mell y Grance, 2011)."
+    },
+    {
+     "id": "6",
+     "ruta": null,
+     "t": "Una planilla de cálculo en línea para trabajar en equipo",
+     "caja": "saas",
+     "expl": "Es una aplicación del proveedor que se usa desde el navegador (Mell y Grance, 2011)."
+    },
+    {
+     "id": "7F",
+     "ruta": "F",
+     "t": "Una suite de oficina en línea para todo el organismo",
+     "caja": "saas",
+     "expl": "El organismo usa la aplicación; el proveedor administra todo lo demás (Mell y Grance, 2011)."
+    },
+    {
+     "id": "8F",
+     "ruta": "F",
+     "t": "El equipo de TI alquila almacenamiento y máquinas virtuales para instalar el sistema de expedientes",
+     "caja": "iaas",
+     "expl": "TI controla el sistema operativo y las aplicaciones instaladas (Mell y Grance, 2011)."
+    },
+    {
+     "id": "9F",
+     "ruta": "F",
+     "t": "Los desarrolladores despliegan el portal de trámites en una plataforma que se encarga de servidores y sistema operativo",
+     "caja": "paas",
+     "expl": "Controlan su aplicación, no la infraestructura de abajo (Mell y Grance, 2011)."
+    },
+    {
+     "id": "10F",
+     "ruta": "F",
+     "t": "El sistema de reclamos le manda cada reclamo a un modelo de IA por API para clasificarlo",
+     "caja": "saas",
+     "expl": "Es un servicio del proveedor usado desde un programa (Mell y Grance, 2011)."
+    },
+    {
+     "id": "11F",
+     "ruta": "F",
+     "t": "Un servicio de firma electrónica en línea que los funcionarios usan desde el navegador",
+     "caja": "saas",
+     "expl": "Es una aplicación del proveedor lista para usar (Mell y Grance, 2011)."
+    },
+    {
+     "id": "12F",
+     "ruta": "F",
+     "t": "El equipo de datos sube sus propios programas de análisis a una plataforma con bibliotecas ya instaladas",
+     "caja": "paas",
+     "expl": "Usan lenguajes y bibliotecas del proveedor para correr su código (Mell y Grance, 2011)."
+    },
+    {
+     "id": "7C",
+     "ruta": "C",
+     "t": "Guardar las fotos del celular en un servicio de almacenamiento en línea",
+     "caja": "saas",
+     "expl": "Usás la aplicación del proveedor (Mell y Grance, 2011)."
+    },
+    {
+     "id": "8C",
+     "ruta": "C",
+     "t": "Un asistente de IA que usás desde la web",
+     "caja": "saas",
+     "expl": "Es una aplicación del proveedor; no administrás nada de abajo (Mell y Grance, 2011)."
+    },
+    {
+     "id": "9C",
+     "ruta": "C",
+     "t": "Una estudiante sube su app a una plataforma que la publica sin que tenga que configurar servidores",
+     "caja": "paas",
+     "expl": "Despliega su aplicación sobre las herramientas del proveedor (Mell y Grance, 2011)."
+    },
+    {
+     "id": "10C",
+     "ruta": "C",
+     "t": "Un programador alquila un servidor virtual e instala ahí todo lo que necesita",
+     "caja": "iaas",
+     "expl": "Controla el sistema operativo y lo instalado (Mell y Grance, 2011)."
+    },
+    {
+     "id": "11C",
+     "ruta": "C",
+     "t": "Un servicio de música en línea",
+     "caja": "saas",
+     "expl": "Es una aplicación del proveedor (Mell y Grance, 2011)."
+    },
+    {
+     "id": "12C",
+     "ruta": "C",
+     "t": "Un club alquila una máquina virtual para montar su propia página y su base de socios",
+     "caja": "iaas",
+     "expl": "Alquila infraestructura y se encarga del resto (Mell y Grance, 2011)."
+    }
+   ],
+   "fuentes": [
+    "NIST"
+   ]
+  },
   "M7.1-mision": {
    "id": "M7.1-mision",
    "tipo": "real-o-falso",
@@ -7109,7 +8379,7 @@ window.CONTENIDO = {
    "url": "https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government/artificial-intelligence-playbook-for-the-uk-government-html"
   },
   "ANTH": {
-   "apa": "Anthropic. (s. f.-b). *Prompting best practices* [Documentación]. Consultado el 30 de noviembre de 2026.",
+   "apa": "Anthropic. (s. f.-c). *Prompting best practices* [Documentación]. Consultado el 30 de noviembre de 2026.",
    "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices"
   },
   "KAL": {
@@ -7215,6 +8485,46 @@ window.CONTENIDO = {
   "UKSA": {
    "apa": "UK Statistics Authority. (2022, 19 de octubre). *Ethical considerations relating to the creation and use of synthetic data*.",
    "url": "https://uksa.statisticsauthority.gov.uk/publication/ethical-considerations-relating-to-the-creation-and-use-of-synthetic-data/pages/5"
+  },
+  "IEA": {
+   "apa": "International Energy Agency. (2025). *Energy and AI*. IEA.",
+   "url": "https://www.iea.org/reports/energy-and-ai"
+  },
+  "NIST": {
+   "apa": "Mell, P. y Grance, T. (2011). *The NIST definition of cloud computing* (Special Publication 800-145). National Institute of Standards and Technology. https://doi.org/10.6028/NIST.SP.800-145",
+   "url": "https://doi.org/10.6028/NIST.SP.800-145"
+  },
+  "NUBE": {
+   "apa": "Agesic. (2022). *El uso de la Nube en la Administración Pública* (Versión 0.1).",
+   "url": "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/sites/agencia-gobierno-electronico-sociedad-informacion-conocimiento/files/documentos/noticias/El%20uso%20de%20la%20Nube%20en%20la%20Administraci%C3%B3n%20P%C3%BAblica_1.pdf"
+  },
+  "ANTH-PRE": {
+   "apa": "Anthropic. (s. f.-b). *Pricing* [Documentación]. Consultado el 1 de diciembre de 2026.",
+   "url": "https://platform.claude.com/docs/en/about-claude/pricing"
+  },
+  "OSI-FAQ": {
+   "apa": "Open Source Initiative. (s. f.). *Answers to frequently asked questions* [Open Source AI Definition]. Consultado el 1 de diciembre de 2026.",
+   "url": "https://opensource.org/ai/faq"
+  },
+  "OSI": {
+   "apa": "Open Source Initiative. (2024). *The Open Source AI Definition – 1.0*.",
+   "url": "https://opensource.org/ai/open-source-ai-definition"
+  },
+  "OAI-TOK": {
+   "apa": "OpenAI. (s. f.). *Understanding and counting tokens* [Centro de ayuda]. Consultado el 1 de diciembre de 2026.",
+   "url": "https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them"
+  },
+  "PET": {
+   "apa": "Petrov, A., La Malfa, E., Torr, P. H. S. y Bibi, A. (2023). Language model tokenizers introduce unfairness between languages. En *Advances in Neural Information Processing Systems 36* (NeurIPS 2023).",
+   "url": "https://arxiv.org/abs/2305.15425"
+  },
+  "LGPT": {
+   "apa": "Montevideo Portal. (2026, 14 de febrero). *Latam-GPT, la inteligencia artificial que busca romper prejuicios sobre América Latina* [Nota de AFP].",
+   "url": "https://www.montevideo.com.uy/Ciencia-y-Tecnologia/Latam-GPT-la-inteligencia-artificial-que-busca-romper-prejuicios-sobre-America-Latina-uc953081"
+  },
+  "NUBEP": {
+   "apa": "Agesic. (2023, 28 de marzo). *Principios generales de la Nube Pública en el Estado*.",
+   "url": "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/comunicacion/publicaciones/principios-generales-nube-publica-estado"
   },
   "AG-PH": {
    "apa": "Agesic. (2026b, 25 de marzo). *¿Qué es el phishing y cómo prevenirlo?* Seguro te Conectás.",
