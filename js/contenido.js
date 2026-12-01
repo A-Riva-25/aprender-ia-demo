@@ -67,6 +67,28 @@ window.CONTENIDO = {
    "mision": "M3-mision"
   },
   {
+   "id": "M4",
+   "titulo": "Datos para la IA",
+   "ilus": "checklist-territorio",
+   "bajada": "Calidad, gobernanza, datos abiertos e interoperabilidad.",
+   "mision_tras": "M4.1b",
+   "lecciones": [
+    "M4.1a",
+    "M4.1b",
+    "M4.1c",
+    "M4.2a",
+    "M4.3a",
+    "M4.3b",
+    "M4.4a",
+    "M4.4b",
+    "M4.5a",
+    "M4.5b",
+    "M4.6a",
+    "M4.6b"
+   ],
+   "mision": "M4-mision"
+  },
+  {
    "id": "M7.1",
    "titulo": "Que no te engañen: IA y ciberseguridad básica",
    "ilus": "faro",
@@ -90,7 +112,7 @@ window.CONTENIDO = {
      "t": "\"Inteligencia artificial\" es una palabra paraguas. Pasa algo parecido con \"vehículo\": nombra a la vez una bici, un ómnibus y un cohete. Un chat como ChatGPT y el programa que evalúa créditos en un banco se llaman igual, pero funcionan, se usan y fallan de maneras muy distintas. (Narayanan y Kapoor, 2024, cap. 1)"
     },
     {
-     "t": "Uruguay adoptó la definición de la OCDE en su Estrategia Nacional de IA: un sistema de IA es un sistema basado en máquinas que, para objetivos explícitos o implícitos, **infiere**, a partir de los datos de entrada que recibe, cómo generar salidas como predicciones, contenidos, recomendaciones o decisiones, que pueden influir en entornos reales o virtuales. (Agesic, 2024; OCDE, 2024)"
+     "t": "Uruguay adoptó la definición de la OCDE en su Estrategia Nacional de IA: un sistema de IA es un sistema basado en máquinas que, para objetivos explícitos o implícitos, **infiere**, a partir de los datos de entrada que recibe, cómo generar salidas como predicciones, contenidos, recomendaciones o decisiones, que pueden influir en entornos reales o virtuales. (Agesic, 2024b; OCDE, 2024)"
     },
     {
      "t": "La palabra clave es **infiere**: el sistema no sigue una lista cerrada de instrucciones para cada caso, sino que saca una conclusión a partir de lo que recibe."
@@ -99,7 +121,7 @@ window.CONTENIDO = {
      "t": "La definición nombra cuatro tipos de salida: predicciones, contenidos, recomendaciones y decisiones."
     },
     {
-     "t": "Hay sistemas más autónomos que otros, y algunos siguen cambiando después de empezar a funcionar. (Agesic, 2024; OCDE, 2024)"
+     "t": "Hay sistemas más autónomos que otros, y algunos siguen cambiando después de empezar a funcionar. (Agesic, 2024b; OCDE, 2024)"
     }
    ],
    "ejemplo": {
@@ -111,7 +133,7 @@ window.CONTENIDO = {
      "flags": [
       "S"
      ],
-     "expl": "la definición de la OCDE, adoptada por la Estrategia Nacional de IA, pone el foco en inferir. Guardar o mostrar datos lo hace cualquier programa. Fuente: Agesic, 2024, \"Definiciones\".",
+     "expl": "la definición de la OCDE, adoptada por la Estrategia Nacional de IA, pone el foco en inferir. Guardar o mostrar datos lo hace cualquier programa. Fuente: Agesic, 2024b, \"Definiciones\".",
      "tipo": "mc",
      "texto": "Según la definición que usa Uruguay, ¿qué hace un sistema de IA con los datos que recibe?",
      "opciones": [
@@ -166,7 +188,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "la definición describe ese recorrido: a partir de la entrada, el sistema infiere y genera una salida que puede influir en el entorno. Fuente: Agesic, 2024.",
+     "expl": "la definición describe ese recorrido: a partir de la entrada, el sistema infiere y genera una salida que puede influir en el entorno. Fuente: Agesic, 2024b.",
      "tipo": "orden",
      "texto": "Ordená las partes de un sistema de IA.",
      "items": [
@@ -217,22 +239,22 @@ window.CONTENIDO = {
      "t": "En noviembre de 2022 se lanzó ChatGPT. Según se informó, dos meses después tenía más de cien millones de usuarios. (Narayanan y Kapoor, 2024, cap. 1)"
     },
     {
-     "t": "**En Uruguay:** en 2018 empezó a funcionar el Centro Nacional de Supercomputación (ClusterUY); en 2020 se aprobó la Estrategia de IA para el Gobierno Digital; en 2024 se lanzó el Observatorio de IA en el Estado y se aprobó la Estrategia Nacional de IA 2024–2030. (Agesic, 2024)"
+     "t": "**En Uruguay:** en 2018 empezó a funcionar el Centro Nacional de Supercomputación (ClusterUY); en 2020 se aprobó la Estrategia de IA para el Gobierno Digital; en 2024 se lanzó el Observatorio de IA en el Estado y se aprobó la Estrategia Nacional de IA 2024–2030. (Agesic, 2024b)"
     },
     {
      "t": "Hay una broma conocida: \"IA es todo lo que todavía no se logró\". Cuando algo empieza a funcionar bien, como el corrector ortográfico o el filtro de spam, deja de parecernos IA. (Narayanan y Kapoor, 2024, cap. 1)"
     }
    ],
    "ejemplo": {
-    "F": "la Estrategia de IA para el Gobierno Digital (2020) ya tenía nueve principios, entre ellos transparencia, privacidad por diseño y seguridad. (Agesic, 2024)",
-    "C": "desde 2022 el programa de Ceibal enseña cómo funciona la IA en primaria. En 2024 pasó a llamarse Pensamiento Computacional e Inteligencia Artificial y llegaba al 74 % del alumnado de 4.º a 6.º de escuelas públicas. (Agesic, 2024)"
+    "F": "la Estrategia de IA para el Gobierno Digital (2020) ya tenía nueve principios, entre ellos transparencia, privacidad por diseño y seguridad. (Agesic, 2024b)",
+    "C": "desde 2022 el programa de Ceibal enseña cómo funciona la IA en primaria. En 2024 pasó a llamarse Pensamiento Computacional e Inteligencia Artificial y llegaba al 74 % del alumnado de 4.º a 6.º de escuelas públicas. (Agesic, 2024b)"
    },
    "preguntas": [
     {
      "flags": [
       "S"
      ],
-     "expl": "ChatGPT salió en noviembre de 2022 y se volvió masivo en semanas. La Estrategia Nacional de IA de Uruguay es de 2024. Fuentes: Narayanan y Kapoor, 2024, cap. 1; Agesic, 2024.",
+     "expl": "ChatGPT salió en noviembre de 2022 y se volvió masivo en semanas. La Estrategia Nacional de IA de Uruguay es de 2024. Fuentes: Narayanan y Kapoor, 2024, cap. 1; Agesic, 2024b.",
      "tipo": "mc",
      "texto": "¿Qué pasó en noviembre de 2022?",
      "opciones": [
@@ -256,7 +278,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "2018, 2020 y 2024. Fuente: Agesic, 2024, \"Principales hitos\".",
+     "expl": "2018, 2020 y 2024. Fuente: Agesic, 2024b, \"Principales hitos\".",
      "tipo": "orden",
      "texto": "Ordená de más viejo a más nuevo.",
      "items": [
@@ -458,7 +480,7 @@ window.CONTENIDO = {
      "t": "Los tres ingredientes avanzaron juntos. Si falta uno, el avance se frena."
     },
     {
-     "t": "**En Uruguay:** ClusterUY tiene más de 2.240 núcleos de CPU y 100.352 núcleos de GPU, y da cómputo a proyectos de investigación en IA. (Agesic, 2024)"
+     "t": "**En Uruguay:** ClusterUY tiene más de 2.240 núcleos de CPU y 100.352 núcleos de GPU, y da cómputo a proyectos de investigación en IA. (Agesic, 2024b)"
     }
    ],
    "ejemplo": {
@@ -494,7 +516,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "funciona desde 2018 y combina miles de núcleos de CPU y GPU. Fuente: Agesic, 2024, \"Principales hitos\".",
+     "expl": "funciona desde 2018 y combina miles de núcleos de CPU y GPU. Fuente: Agesic, 2024b, \"Principales hitos\".",
      "tipo": "mc",
      "texto": "¿Para qué sirve ClusterUY?",
      "opciones": [
@@ -514,7 +536,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "un sistema que aprende de ejemplos sin ejemplos no tiene de dónde aprender. Por eso la Estrategia Nacional de IA incluye una línea entera sobre datos para la IA. Fuente: Agesic, 2024, línea 2.2.",
+     "expl": "un sistema que aprende de ejemplos sin ejemplos no tiene de dónde aprender. Por eso la Estrategia Nacional de IA incluye una línea entera sobre datos para la IA. Fuente: Agesic, 2024b, línea 2.2.",
      "tipo": "vf",
      "texto": "Verdadero o falso: con un buen algoritmo alcanza, aunque no haya datos.",
      "ok": false
@@ -909,7 +931,7 @@ window.CONTENIDO = {
      "t": "Hay IA que ayuda y no genera problemas, e IA que plantea dudas: o porque no funciona como se promete, o porque funciona demasiado bien en manos equivocadas. El reconocimiento facial, por ejemplo, puede ser muy preciso y aun así usarse para vigilar a manifestantes. (Narayanan y Kapoor, 2024, cap. 1)"
     },
     {
-     "t": "Uruguay tiene un **Observatorio de IA en el Estado** (2024), que incluyó un primer relevamiento de casos de uso de IA en organismos públicos y una guía de transparencia algorítmica. (Agesic, 2024) Su listado reúne decenas de iniciativas de organismos uruguayos. (Agesic, s. f.)",
+     "t": "Uruguay tiene un **Observatorio de IA en el Estado** (2024), que incluyó un primer relevamiento de casos de uso de IA en organismos públicos y una guía de transparencia algorítmica. (Agesic, 2024b) Su listado reúne decenas de iniciativas de organismos uruguayos. (Agesic, s. f.-a)",
      "ruta": "F"
     },
     {
@@ -919,7 +941,7 @@ window.CONTENIDO = {
       "AGESIC: un modelo lee la descripción de cada pedido que llega a su mesa de soporte interno y le asigna categoría y técnico responsable. Está en producción desde 2022.",
       "Intendencia de Montevideo: búsqueda de la reglamentación del Digesto sobre permisos de construcción.",
       "Gobiernos departamentales: un asistente que responde consultas sobre normativa interna de recursos humanos.",
-      "Ceibal: un sistema que asiste en la corrección de la prueba Acredita EBI de ANEP. (Agesic, s. f.)"
+      "Ceibal: un sistema que asiste en la corrección de la prueba Acredita EBI de ANEP. (Agesic, s. f.-a)"
      ]
     },
     {
@@ -931,7 +953,7 @@ window.CONTENIDO = {
      "ruta": "C"
     },
     {
-     "t": "En la educación pública uruguaya, Ceibal enseña cómo funciona la IA, su potencial y sus límites desde primaria. (Agesic, 2024)",
+     "t": "En la educación pública uruguaya, Ceibal enseña cómo funciona la IA, su potencial y sus límites desde primaria. (Agesic, 2024b)",
      "ruta": "C"
     },
     {
@@ -967,7 +989,7 @@ window.CONTENIDO = {
      "flags": [
       "F"
      ],
-     "expl": "se lanzó en 2024 como compromiso del Quinto Plan de Acción Nacional de Gobierno Abierto. Fuente: Agesic, 2024, \"Principales hitos\".",
+     "expl": "se lanzó en 2024 como compromiso del Quinto Plan de Acción Nacional de Gobierno Abierto. Fuente: Agesic, 2024b, \"Principales hitos\".",
      "tipo": "mc",
      "texto": "¿Qué incluyó en su etapa inicial el Observatorio de IA en el Estado?",
      "opciones": [
@@ -1281,7 +1303,7 @@ window.CONTENIDO = {
      "t": "La OCDE recomienda a los gobiernos preparar la transformación del trabajo con diálogo social, formación a lo largo de la vida y apoyo a quienes pierdan su empleo, para que los beneficios se repartan de forma amplia y justa. (OCDE, 2024, 2.4)"
     },
     {
-     "t": "La Estrategia Nacional de IA prevé un plan de formación integral para todas las personas del Estado involucradas, en todos los niveles. (Agesic, 2024, línea 2.4)"
+     "t": "La Estrategia Nacional de IA prevé un plan de formación integral para todas las personas del Estado involucradas, en todos los niveles. (Agesic, 2024b, línea 2.4)"
     }
    ],
    "ejemplo": {
@@ -2699,7 +2721,7 @@ window.CONTENIDO = {
    "titulo": "Transparencia y derechos de autor",
    "explicacion": [
     {
-     "t": "La Estrategia Nacional de IA de Uruguay pide que las personas estén informadas cuando interactúan con un sistema de IA y que entiendan cuándo un contenido fue generado o manipulado por IA. (Agesic, 2024)"
+     "t": "La Estrategia Nacional de IA de Uruguay pide que las personas estén informadas cuando interactúan con un sistema de IA y que entiendan cuándo un contenido fue generado o manipulado por IA. (Agesic, 2024b)"
     },
     {
      "t": "La recomendación de la OCDE incluye que las personas sepan cuándo interactúan con sistemas de IA, también en el trabajo. (OCDE, 2024, 1.3)"
@@ -2726,7 +2748,7 @@ window.CONTENIDO = {
      "flags": [
       "S"
      ],
-     "expl": "es parte del enfoque de la Estrategia frente a los contenidos generados por IA. Fuente: Agesic, 2024.",
+     "expl": "es parte del enfoque de la Estrategia frente a los contenidos generados por IA. Fuente: Agesic, 2024b.",
      "tipo": "mc",
      "texto": "¿Qué pide la Estrategia Nacional de IA de Uruguay sobre los contenidos generados por IA?",
      "opciones": [
@@ -2829,13 +2851,13 @@ window.CONTENIDO = {
      "t": "Si una empresa usa IA para elegir a quién contratar, se puede evitar postularse ahí. Cuando la usa un gobierno, las personas no tienen opción. (Narayanan y Kapoor, 2024, cap. 1)"
     },
     {
-     "t": "Por eso la vara es más alta: el Estado tiene que poder explicar sus decisiones, corregirlas y responder por ellas. La Estrategia Nacional de IA pide que la información sobre los sistemas permita a las personas afectadas impugnar los resultados. (Agesic, 2024, principio 6)"
+     "t": "Por eso la vara es más alta: el Estado tiene que poder explicar sus decisiones, corregirlas y responder por ellas. La Estrategia Nacional de IA pide que la información sobre los sistemas permita a las personas afectadas impugnar los resultados. (Agesic, 2024b, principio 6)"
     },
     {
      "t": "La recomendación de la OCDE pide dar a quienes resultan perjudicados por un sistema de IA información que les permita cuestionar el resultado. (OCDE, 2024, 1.3)"
     },
     {
-     "t": "La responsabilidad por lo que hace un sistema de IA en el Estado es del organismo que lo usa, no de la máquina. (Government Digital Service, 2025; Agesic, 2024, principio 7)"
+     "t": "La responsabilidad por lo que hace un sistema de IA en el Estado es del organismo que lo usa, no de la máquina. (Government Digital Service, 2025; Agesic, 2024b, principio 7)"
     }
    ],
    "ejemplo": {
@@ -2867,7 +2889,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "la información debe hacer inteligibles los resultados y habilitar la impugnación. Fuente: Agesic, 2024, principio 6.",
+     "expl": "la información debe hacer inteligibles los resultados y habilitar la impugnación. Fuente: Agesic, 2024b, principio 6.",
      "tipo": "mc",
      "texto": "¿Qué pide la Estrategia Nacional de IA sobre la información de los sistemas que usa el Estado?",
      "opciones": [
@@ -2887,7 +2909,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "la responsabilidad es del organismo y de quienes lo usan. Fuentes: Government Digital Service, 2025; Agesic, 2024, principio 7.",
+     "expl": "la responsabilidad es del organismo y de quienes lo usan. Fuentes: Government Digital Service, 2025; Agesic, 2024b, principio 7.",
      "tipo": "vf",
      "texto": "Verdadero o falso: si un sistema de IA se equivoca en una decisión pública, la responsabilidad es del sistema.",
      "ok": false
@@ -3063,10 +3085,10 @@ window.CONTENIDO = {
      "t": "**Lo que se mide:** un sistema de salud quiso identificar a quién le serviría más un programa de cuidados y usó como objetivo el gasto en salud. Como históricamente se gastaba menos en pacientes negros con la misma necesidad, el sistema subestimó cuánto les serviría el programa. (Barocas et al., 2023)"
     },
     {
-     "t": "**Cómo se usa:** el sesgo también aparece cuando las personas confían de más en el sistema, incluso cuando se equivoca. La Estrategia Nacional de IA lo llama sesgo de automatización. (Agesic, 2024, principio 4)"
+     "t": "**Cómo se usa:** el sesgo también aparece cuando las personas confían de más en el sistema, incluso cuando se equivoca. La Estrategia Nacional de IA lo llama sesgo de automatización. (Agesic, 2024b, principio 4)"
     },
     {
-     "t": "La Estrategia pide equipos diversos e interdisciplinarios y datos de calidad para reducir sesgos, y atender a grupos en situación de vulnerabilidad: niñas, niños y adolescentes, personas mayores y personas con discapacidad, entre otros. (Agesic, 2024, principio 4)"
+     "t": "La Estrategia pide equipos diversos e interdisciplinarios y datos de calidad para reducir sesgos, y atender a grupos en situación de vulnerabilidad: niñas, niños y adolescentes, personas mayores y personas con discapacidad, entre otros. (Agesic, 2024b, principio 4)"
     }
    ],
    "ejemplo": {
@@ -3118,14 +3140,14 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "la Estrategia Nacional de IA lo incluye dentro del principio de equidad y no discriminación. Fuente: Agesic, 2024, principio 4.",
+     "expl": "la Estrategia Nacional de IA lo incluye dentro del principio de equidad y no discriminación. Fuente: Agesic, 2024b, principio 4.",
      "tipo": "vf",
      "texto": "Verdadero o falso: el sesgo de automatización es la tendencia a confiar de más en un sistema, incluso cuando se equivoca.",
      "ok": true
     },
     {
      "flags": [],
-     "expl": "el sesgo puede entrar en cualquier etapa: en los datos, en el objetivo o en el uso. Fuentes: Barocas et al., 2023; Agesic, 2024.",
+     "expl": "el sesgo puede entrar en cualquier etapa: en los datos, en el objetivo o en el uso. Fuentes: Barocas et al., 2023; Agesic, 2024b.",
      "tipo": "unir",
      "texto": "Uní cada fuente de sesgo con su ejemplo.",
      "pares": [
@@ -3407,7 +3429,7 @@ window.CONTENIDO = {
      "t": "Transparentar no implica necesariamente publicar el código: se trata de explicar las características del sistema y de sus datos. Las recomendaciones proponen documentar, entre otras cosas, los datos usados y su origen, el grado de automatización, si interviene una persona antes de decidir, la trazabilidad de las decisiones y la gestión de riesgos para los derechos humanos. (Agesic y UAIP, 2024)"
     },
     {
-     "t": "La Estrategia Nacional de IA agrega que, en el sector público, la transparencia incluye garantizar el acceso a la información pública (Ley 18.381). (Agesic, 2024, principio 6)"
+     "t": "La Estrategia Nacional de IA agrega que, en el sector público, la transparencia incluye garantizar el acceso a la información pública (Ley 18.381). (Agesic, 2024b, principio 6)"
     },
     {
      "t": "En el caso SyRI, la falta de transparencia fue central: ni las personas ni el tribunal podían saber qué datos llevaban a marcar a alguien como de riesgo. (Rechtbank Den Haag, 2020)"
@@ -3462,7 +3484,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "los organismos que usan IA deben garantizar el acceso a la información respectiva según la Ley 18.381. Fuente: Agesic, 2024, principio 6.",
+     "expl": "los organismos que usan IA deben garantizar el acceso a la información respectiva según la Ley 18.381. Fuente: Agesic, 2024b, principio 6.",
      "tipo": "vf",
      "texto": "Verdadero o falso: según la Estrategia Nacional de IA, en el sector público la transparencia incluye el acceso a la información pública.",
      "ok": true
@@ -3638,7 +3660,7 @@ window.CONTENIDO = {
    "titulo": "Datos personales al diseñar un sistema de IA",
    "explicacion": [
     {
-     "t": "La Estrategia Nacional de IA incorpora los principios de la Ley 18.331 como propios: legalidad, veracidad, finalidad, previo consentimiento informado, seguridad, reserva y responsabilidad. (Agesic, 2024, principio 5; Ley N.º 18.331, 2008, art. 5)"
+     "t": "La Estrategia Nacional de IA incorpora los principios de la Ley 18.331 como propios: legalidad, veracidad, finalidad, previo consentimiento informado, seguridad, reserva y responsabilidad. (Agesic, 2024b, principio 5; Ley N.º 18.331, 2008, art. 5)"
     },
     {
      "t": "**Finalidad:** los datos no pueden usarse para fines distintos o incompatibles con los que motivaron su recolección. Entrenar un sistema con datos recogidos para otra cosa exige revisar si es compatible. (Ley N.º 18.331, 2008, art. 8)"
@@ -3653,7 +3675,7 @@ window.CONTENIDO = {
      "t": "En el caso SyRI, el tribunal se apoyó justamente en los principios de transparencia, limitación de la finalidad y minimización de datos. (Rechtbank Den Haag, 2020)"
     },
     {
-     "t": "La Estrategia pide además cumplir las obligaciones formales (como inscribir las bases de datos y notificar vulneraciones de seguridad) y seguir los lineamientos de la URCDP. (Agesic, 2024, principio 5)"
+     "t": "La Estrategia pide además cumplir las obligaciones formales (como inscribir las bases de datos y notificar vulneraciones de seguridad) y seguir los lineamientos de la URCDP. (Agesic, 2024b, principio 5)"
     }
    ],
    "ejemplo": {
@@ -3769,7 +3791,7 @@ window.CONTENIDO = {
      "t": "**Declaración de Montevideo (2024):** en la Segunda Cumbre Ministerial sobre la Ética de la IA, realizada en Uruguay y organizada por AGESIC, UNESCO y CAF, los países participantes acordaron consolidar un enfoque regional de gobernanza de la IA, con cinco líneas: gobernanza y regulación; talento y futuro del trabajo; protección de grupos en situación de vulnerabilidad; ambiente y cambio climático; e infraestructura. (Presidencia de la República, 2024)"
     },
     {
-     "t": "Antes, en 2023, especialistas reunidos en Montevideo habían firmado otra declaración sobre IA y derechos humanos en América Latina. (Agesic, 2024)"
+     "t": "Antes, en 2023, especialistas reunidos en Montevideo habían firmado otra declaración sobre IA y derechos humanos en América Latina. (Agesic, 2024b)"
     }
    ],
    "ejemplo": {},
@@ -3877,22 +3899,22 @@ window.CONTENIDO = {
    "titulo": "Los principios de Uruguay",
    "explicacion": [
     {
-     "t": "La Estrategia Nacional de IA 2024–2030 tiene diez principios rectores, basados en las recomendaciones de la UNESCO y la OCDE. (Agesic, 2024)"
+     "t": "La Estrategia Nacional de IA 2024–2030 tiene diez principios rectores, basados en las recomendaciones de la UNESCO y la OCDE. (Agesic, 2024b)"
     },
     {
-     "t": "Son: IA para el bienestar de las personas y el desarrollo sostenible; fortalecimiento de la democracia; respeto de la dignidad y los derechos humanos; equidad y no discriminación; protección y privacidad de los datos personales; transparencia y explicabilidad; responsabilidad y rendición de cuentas; fiabilidad y seguridad; innovación responsable y segura; y múltiples partes interesadas. (Agesic, 2024)"
+     "t": "Son: IA para el bienestar de las personas y el desarrollo sostenible; fortalecimiento de la democracia; respeto de la dignidad y los derechos humanos; equidad y no discriminación; protección y privacidad de los datos personales; transparencia y explicabilidad; responsabilidad y rendición de cuentas; fiabilidad y seguridad; innovación responsable y segura; y múltiples partes interesadas. (Agesic, 2024b)"
     },
     {
-     "t": "**Equidad:** atender los impactos diferenciados en grupos en situación de vulnerabilidad y evitar que se reproduzcan estereotipos y sesgos. (Agesic, 2024, principio 4)"
+     "t": "**Equidad:** atender los impactos diferenciados en grupos en situación de vulnerabilidad y evitar que se reproduzcan estereotipos y sesgos. (Agesic, 2024b, principio 4)"
     },
     {
-     "t": "**Transparencia:** informar a las personas cuando se usa IA y permitir que entiendan e impugnen los resultados. (Agesic, 2024, principio 6)"
+     "t": "**Transparencia:** informar a las personas cuando se usa IA y permitir que entiendan e impugnen los resultados. (Agesic, 2024b, principio 6)"
     },
     {
-     "t": "**Responsabilidad:** definir responsables, asegurar que los sistemas sean auditables y que los procesos de supervisión sean visibles para el público. (Agesic, 2024, principio 7)"
+     "t": "**Responsabilidad:** definir responsables, asegurar que los sistemas sean auditables y que los procesos de supervisión sean visibles para el público. (Agesic, 2024b, principio 7)"
     },
     {
-     "t": "**Múltiples partes interesadas:** la gobernanza de la IA se construye con el Estado, la academia, el sector privado y la sociedad civil. (Agesic, 2024, principio 10)"
+     "t": "**Múltiples partes interesadas:** la gobernanza de la IA se construye con el Estado, la academia, el sector privado y la sociedad civil. (Agesic, 2024b, principio 10)"
     }
    ],
    "ejemplo": {
@@ -3904,7 +3926,7 @@ window.CONTENIDO = {
      "flags": [
       "S"
      ],
-     "expl": "Uruguay adoptó ambas recomendaciones y basó en ellas sus principios. Fuente: Agesic, 2024.",
+     "expl": "Uruguay adoptó ambas recomendaciones y basó en ellas sus principios. Fuente: Agesic, 2024b.",
      "tipo": "mc",
      "texto": "¿En qué se basan los principios de la Estrategia Nacional de IA de Uruguay?",
      "opciones": [
@@ -3924,7 +3946,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "pide definir responsables y asegurar que los sistemas sean auditables. Fuente: Agesic, 2024, principio 7.",
+     "expl": "pide definir responsables y asegurar que los sistemas sean auditables. Fuente: Agesic, 2024b, principio 7.",
      "tipo": "mc",
      "texto": "¿Cuál de estos es uno de los diez principios rectores?",
      "opciones": [
@@ -3944,14 +3966,14 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "la información debe hacer inteligibles los resultados y habilitar la impugnación. Fuente: Agesic, 2024, principio 6.",
+     "expl": "la información debe hacer inteligibles los resultados y habilitar la impugnación. Fuente: Agesic, 2024b, principio 6.",
      "tipo": "vf",
      "texto": "Verdadero o falso: el principio de transparencia de la Estrategia incluye permitir que las personas impugnen los resultados.",
      "ok": true
     },
     {
      "flags": [],
-     "expl": "cada principio orienta un aspecto distinto del diseño y el uso. Fuente: Agesic, 2024.",
+     "expl": "cada principio orienta un aspecto distinto del diseño y el uso. Fuente: Agesic, 2024b.",
      "tipo": "unir",
      "texto": "Uní cada principio con su idea.",
      "pares": [
@@ -4002,7 +4024,7 @@ window.CONTENIDO = {
      "t": "**Persona al mando:** alguien supervisa la actividad general del sistema, incluido su impacto económico, social, legal y ético, y decide cuándo y cómo usarlo. Incluye decidir no usarlo en una situación, fijar márgenes de criterio humano y poder anular una decisión del sistema. (Grupo de Expertos de Alto Nivel sobre IA, 2019)"
     },
     {
-     "t": "La supervisión tiene que ser real. Mollick describe cómo, con una IA muy buena, las personas tienden a \"dormirse al volante\" y aceptar todo. (Mollick, 2024, cap. 6) Y la Estrategia Nacional de IA advierte sobre el sesgo de automatización. (Agesic, 2024, principio 4)"
+     "t": "La supervisión tiene que ser real. Mollick describe cómo, con una IA muy buena, las personas tienden a \"dormirse al volante\" y aceptar todo. (Mollick, 2024, cap. 6) Y la Estrategia Nacional de IA advierte sobre el sesgo de automatización. (Agesic, 2024b, principio 4)"
     }
    ],
    "ejemplo": {
@@ -4074,7 +4096,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "aceptar todo sin revisar es \"dormirse al volante\". Fuentes: Mollick, 2024, cap. 6; Agesic, 2024, principio 4.",
+     "expl": "aceptar todo sin revisar es \"dormirse al volante\". Fuentes: Mollick, 2024, cap. 6; Agesic, 2024b, principio 4.",
      "tipo": "vf",
      "texto": "Verdadero o falso: si una persona acepta todas las recomendaciones del sistema sin revisarlas, hay supervisión humana real.",
      "ok": false
@@ -4223,6 +4245,1386 @@ window.CONTENIDO = {
     "HLEG"
    ]
   },
+  "M4.1a": {
+   "id": "M4.1a",
+   "titulo": "Los datos como activo público",
+   "explicacion": [
+    {
+     "t": "Un sistema que aprende de ejemplos no tiene de dónde aprender si no hay datos. Lo vimos en M1: datos, cómputo y algoritmos. (Mollick, 2024, cap. 1)"
+    },
+    {
+     "t": "La Estrategia Nacional de Datos de Uruguay trata a los datos como **activos** que hay que gestionar, y busca instalar una cultura del valor del dato. (Agesic, 2024a)"
+    },
+    {
+     "t": "La mayor parte de los datos del Estado son **registros administrativos**: los que se generan al hacer trámites, pagar prestaciones, inscribir nacimientos o dar permisos."
+    },
+    {
+     "t": "Hay datos **estructurados** (filas y columnas, como una planilla de beneficiarios) y **no estructurados** (textos de expedientes, fotos, audios). Los modelos de lenguaje permiten aprovechar mucho mejor los segundos. (Mollick, 2024, cap. 1)"
+    },
+    {
+     "t": "El primer principio de la Estrategia es que la gestión de datos se haga en beneficio de las personas, con respeto de su dignidad y sus derechos en todo el ciclo de vida de los datos. (Agesic, 2024a)"
+    }
+   ],
+   "ejemplo": {
+    "F": "los expedientes de tu oficina, en papel o en PDF escaneado, son datos no estructurados. Mientras no estén digitalizados y ordenados, ningún sistema puede aprender de ellos.",
+    "C": "cada vez que hacés un trámite en línea dejás datos estructurados (tu cédula, la fecha, el tipo de trámite) y a veces no estructurados (una nota que escribiste)."
+   },
+   "preguntas": [
+    {
+     "flags": [
+      "S"
+     ],
+     "expl": "el principio de valor del dato busca una cultura que reconozca a los datos como activos. Fuente: Agesic, 2024a.",
+     "tipo": "mc",
+     "texto": "¿Cómo trata la Estrategia Nacional de Datos a los datos del Estado?",
+     "opciones": [
+      {
+       "t": "Como un subproducto sin valor.",
+       "ok": false
+      },
+      {
+       "t": "Como activos que hay que gestionar.",
+       "ok": true
+      },
+      {
+       "t": "Como propiedad de cada funcionario.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "son la fuente principal de datos del Estado.",
+     "tipo": "mc",
+     "texto": "¿Qué son los registros administrativos?",
+     "opciones": [
+      {
+       "t": "Los datos que se generan al hacer trámites, pagar prestaciones o dar permisos.",
+       "ok": true
+      },
+      {
+       "t": "Las encuestas de opinión.",
+       "ok": false
+      },
+      {
+       "t": "Los datos que publican las redes sociales.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "los estructurados tienen filas y columnas; los no estructurados son textos, imágenes o audios. Fuente: Mollick, 2024, cap. 1.",
+     "tipo": "unir",
+     "texto": "Uní cada dato con su tipo.",
+     "pares": [
+      [
+       "una planilla con cédula, fecha y monto",
+       "estructurado"
+      ],
+      [
+       "el texto de un expediente",
+       "no estructurado"
+      ],
+      [
+       "la grabación de una llamada",
+       "no estructurado"
+      ]
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "es el primer principio: centrado en las personas, con respeto de su dignidad y derechos. Fuente: Agesic, 2024a.",
+     "tipo": "vf",
+     "texto": "Verdadero o falso: según la Estrategia Nacional de Datos, la gestión de datos tiene que hacerse en beneficio de las personas.",
+     "ok": true
+    }
+   ],
+   "min": 6,
+   "objetivo": "explicar por qué los datos del Estado son un activo que hay que gestionar y qué tipos de datos maneja un organismo.",
+   "arranque": {
+    "texto": "si tuvieras que decir cuál es el recurso más valioso de tu organismo para usar IA, ¿qué dirías?",
+    "opciones": [
+     "Las personas",
+     "Los datos",
+     "La tecnología"
+    ]
+   },
+   "cierre": {
+    "texto": "completá: \"Sin ______, un sistema que aprende de ejemplos no tiene de dónde aprender.\"",
+    "resp": "datos",
+    "nota": ""
+   },
+   "fuentes": [
+    "MOL",
+    "ENDAT"
+   ]
+  },
+  "M4.1b": {
+   "id": "M4.1b",
+   "titulo": "Las seis dimensiones de la calidad",
+   "explicacion": [
+    {
+     "t": "El marco de calidad de datos del gobierno británico propone seis dimensiones, tomadas de la asociación profesional DAMA. No son una lista cerrada, pero sirven de guía. (Government Data Quality Hub, 2020)"
+    },
+    {
+     "t": "**Completitud:** que estén todos los registros y los valores esenciales. **Unicidad:** que no haya registros duplicados. (Government Data Quality Hub, 2020)"
+    },
+    {
+     "t": "**Consistencia:** que los valores no se contradigan con otros que describen lo mismo. **Actualidad:** que los datos reflejen el período que dicen representar. (Government Data Quality Hub, 2020)"
+    },
+    {
+     "t": "**Validez:** que los datos estén en el rango y el formato esperados. **Exactitud:** que los datos coincidan con la realidad. (Government Data Quality Hub, 2020)"
+    },
+    {
+     "t": "La calidad depende del uso: es poco probable que un conjunto de datos sirva igual para todos los fines. (Government Data Quality Hub, 2020) La Estrategia Nacional de Datos lo dice igual: la calidad depende no solo del dato sino del uso. (Agesic, 2024a)"
+    }
+   ],
+   "ejemplo": {
+    "F": "en una planilla de beneficiarios, una persona aparece dos veces (unicidad), otra no tiene fecha de nacimiento (completitud) y otra tiene \"32/13/1990\" como fecha (validez).",
+    "C": "la agenda de tu celular tiene contactos repetidos, números viejos que ya no existen y algunos sin nombre."
+   },
+   "preguntas": [
+    {
+     "flags": [
+      "S"
+     ],
+     "expl": "la unicidad mide que no haya duplicados. Fuente: Government Data Quality Hub, 2020.",
+     "tipo": "mc",
+     "texto": "Una persona figura dos veces en el padrón de un programa. ¿Qué dimensión falla?",
+     "opciones": [
+      {
+       "t": "Validez.",
+       "ok": false
+      },
+      {
+       "t": "Unicidad.",
+       "ok": true
+      },
+      {
+       "t": "Actualidad.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "son cuatro de las seis dimensiones del marco. Fuente: Government Data Quality Hub, 2020.",
+     "tipo": "unir",
+     "texto": "Uní cada dimensión con su definición.",
+     "pares": [
+      [
+       "completitud",
+       "que estén todos los registros y valores esenciales"
+      ],
+      [
+       "validez",
+       "que los datos estén en el rango y formato esperados"
+      ],
+      [
+       "exactitud",
+       "que los datos coincidan con la realidad"
+      ],
+      [
+       "actualidad",
+       "que reflejen el período que representan"
+      ]
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "la calidad depende del uso; un dato puede ser suficiente para un fin y no para otro. Fuentes: Government Data Quality Hub, 2020; Agesic, 2024a.",
+     "tipo": "vf",
+     "texto": "Verdadero o falso: un conjunto de datos de buena calidad sirve igual para cualquier uso.",
+     "ok": false
+    },
+    {
+     "flags": [],
+     "expl": "dos valores que describen lo mismo se contradicen. Fuente: Government Data Quality Hub, 2020.",
+     "tipo": "mc",
+     "texto": "En un registro, la ciudad dice \"Salto\" y el departamento dice \"Rivera\". ¿Qué dimensión falla?",
+     "opciones": [
+      {
+       "t": "Consistencia.",
+       "ok": true
+      },
+      {
+       "t": "Unicidad.",
+       "ok": false
+      },
+      {
+       "t": "Completitud.",
+       "ok": false
+      }
+     ]
+    }
+   ],
+   "min": 7,
+   "objetivo": "evaluar un conjunto de datos con seis dimensiones de calidad.",
+   "arranque": {
+    "texto": "¿cómo sabés si una planilla tiene buenos datos? Pensá un criterio antes de seguir.",
+    "opciones": []
+   },
+   "esquema": "seis tarjetas con ícono: completitud, unicidad, consistencia, actualidad, validez y exactitud.",
+   "cierre": {
+    "texto": "nombrá tres de las seis dimensiones de la calidad",
+    "resp": "completitud, unicidad y validez",
+    "nota": "por ejemplo"
+   },
+   "fuentes": [
+    "UKDQ",
+    "ENDAT"
+   ]
+  },
+  "M4.1c": {
+   "id": "M4.1c",
+   "titulo": "Datos sucios, resultados sucios",
+   "explicacion": [
+    {
+     "t": "Un modelo aprende de lo que le damos, con errores incluidos. Hubo estudios que dijeron detectar COVID-19 en radiografías, pero las imágenes \"con COVID\" eran de adultos y las \"sin COVID\" eran de niños: el sistema aprendió a distinguir edades. (Narayanan y Kapoor, 2024, cap. 1)"
+    },
+    {
+     "t": "Los datos también arrastran decisiones pasadas: usar arrestos en lugar de delitos introduce las distorsiones de cómo se vigiló. (Barocas et al., 2023)"
+    },
+    {
+     "t": "Hasta los modelos de lenguaje reflejan sus datos: cuando se le pidió a ChatGPT un número al azar entre 1 y 100, respondió \"42\" el 10 % de las veces, probablemente porque ese número es muy frecuente en internet por una novela de ciencia ficción. (Mollick, 2024, cap. 5)"
+    },
+    {
+     "t": "Para saber si un conjunto de datos sirve, hacen falta **metadatos**: información sobre los datos (qué contienen, de dónde vienen, cuándo se actualizaron, qué significa cada columna). El marco británico pide documentarlos y mantenerlos al día. (Government Data Quality Hub, 2020)"
+    },
+    {
+     "t": "La Estrategia Nacional de Datos prevé un repositorio único, nacional y público de metadatos sobre los datos del Estado. (Agesic, 2024a)"
+    }
+   ],
+   "ejemplo": {
+    "F": "recibís una planilla con una columna \"estado\" que tiene valores 1, 2 y 3. Sin un diccionario de datos que diga qué significa cada número, no se puede usar con seguridad.",
+    "C": "una app de clima usa datos de una estación que dejó de funcionar hace meses. La app sigue mostrando números, pero ya no reflejan la realidad."
+   },
+   "preguntas": [
+    {
+     "flags": [
+      "S"
+     ],
+     "expl": "los datos tenían un atajo y el modelo lo aprendió. Fuente: Narayanan y Kapoor, 2024, cap. 1.",
+     "tipo": "mc",
+     "texto": "En los estudios de radiografías de COVID, ¿qué aprendió en realidad el sistema?",
+     "opciones": [
+      {
+       "t": "A detectar la enfermedad.",
+       "ok": false
+      },
+      {
+       "t": "A distinguir radiografías de adultos y de niños.",
+       "ok": true
+      },
+      {
+       "t": "A leer el nombre del hospital.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "sin metadatos es difícil saber si un conjunto de datos sirve para un uso. Fuente: Government Data Quality Hub, 2020.",
+     "tipo": "mc",
+     "texto": "¿Qué son los metadatos?",
+     "opciones": [
+      {
+       "t": "Información sobre los datos: qué contienen, de dónde vienen y cuándo se actualizaron.",
+       "ok": true
+      },
+      {
+       "t": "Datos muy grandes.",
+       "ok": false
+      },
+      {
+       "t": "Datos borrados.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "el ejemplo del número 42 muestra que lo que es frecuente en los datos de entrenamiento aparece en las respuestas. Fuente: Mollick, 2024, cap. 5.",
+     "tipo": "vf",
+     "texto": "Verdadero o falso: un modelo de lenguaje no refleja los sesgos de sus datos porque genera texto nuevo.",
+     "ok": false
+    },
+    {
+     "flags": [
+      "F"
+     ],
+     "expl": "es una de las acciones del eje de gobernanza. Fuente: Agesic, 2024a.",
+     "tipo": "mc",
+     "texto": "¿Qué prevé la Estrategia Nacional de Datos sobre los metadatos del Estado?",
+     "opciones": [
+      {
+       "t": "Eliminarlos.",
+       "ok": false
+      },
+      {
+       "t": "Un repositorio único, nacional y público de metadatos.",
+       "ok": true
+      },
+      {
+       "t": "Que cada funcionario guarde los suyos.",
+       "ok": false
+      }
+     ]
+    }
+   ],
+   "min": 6,
+   "objetivo": "explicar cómo los problemas de los datos se trasladan a los resultados de la IA y por qué importan los metadatos.",
+   "arranque": {
+    "texto": "si un sistema aprende de datos con errores, ¿qué esperás de sus resultados?",
+    "opciones": []
+   },
+   "cierre": {
+    "texto": "¿cómo se llama la información que describe a los datos?",
+    "resp": "metadatos",
+    "nota": ""
+   },
+   "fuentes": [
+    "ASO",
+    "FAIR",
+    "MOL",
+    "UKDQ",
+    "ENDAT"
+   ]
+  },
+  "M4.2a": {
+   "id": "M4.2a",
+   "titulo": "Gobernanza de datos",
+   "explicacion": [
+    {
+     "t": "**Gobernanza de datos** es el conjunto de reglas, roles y procesos que definen quién decide sobre los datos, cómo se cuidan y cómo se usan."
+    },
+    {
+     "t": "La Estrategia Nacional de Datos propone instituir un **Comité Interno de Datos** en cada entidad pública, con las áreas de transparencia, protección de datos, seguridad de la información, datos abiertos y dirección de datos. (Agesic, 2024a)"
+    },
+    {
+     "t": "También propone designar una **directora o director de datos** en el sector público y crear un mecanismo de coordinación nacional entre comités. (Agesic, 2024a)"
+    },
+    {
+     "t": "Otras herramientas: un modelo de gobernanza con roles y responsabilidades, identificar los **datos maestros** y sus responsables, estándares para datos de referencia y el repositorio nacional de metadatos. (Agesic, 2024a)"
+    },
+    {
+     "t": "La Estrategia tiene siete principios: centrado en las personas; valor del dato; calidad; disponibilidad, intercambio y apertura; privacidad y seguridad; innovación responsable; y múltiples partes interesadas. (Agesic, 2024a)"
+    }
+   ],
+   "ejemplo": {
+    "F": "antes de entrenar un modelo con datos de tu organismo, el comité de datos define quién es el responsable de esa base, si los datos son de buena calidad y si se pueden usar para ese fin.",
+    "C": "cuando un organismo dice que tiene un \"comité de datos\", podés preguntar quién lo integra y qué decide."
+   },
+   "preguntas": [
+    {
+     "flags": [
+      "S"
+     ],
+     "expl": "el comité reúne a transparencia, protección de datos, seguridad, datos abiertos y dirección de datos. Fuente: Agesic, 2024a.",
+     "tipo": "mc",
+     "texto": "¿Qué propone la Estrategia Nacional de Datos para cada entidad pública?",
+     "opciones": [
+      {
+       "t": "Comprar un sistema de IA.",
+       "ok": false
+      },
+      {
+       "t": "Instituir un Comité Interno de Datos.",
+       "ok": true
+      },
+      {
+       "t": "Publicar todos sus datos sin revisar.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "la calidad, que depende del dato y de su uso, es uno de los siete principios. Fuente: Agesic, 2024a.",
+     "tipo": "mc",
+     "texto": "¿Cuál de estos es uno de los siete principios de la Estrategia Nacional de Datos?",
+     "opciones": [
+      {
+       "t": "Calidad.",
+       "ok": true
+      },
+      {
+       "t": "Velocidad.",
+       "ok": false
+      },
+      {
+       "t": "Exclusividad.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "es el conjunto de reglas, roles y procesos sobre los datos.",
+     "tipo": "vf",
+     "texto": "Verdadero o falso: la gobernanza de datos define quién decide sobre los datos, cómo se cuidan y cómo se usan.",
+     "ok": true
+    },
+    {
+     "flags": [
+      "F"
+     ],
+     "expl": "la Estrategia propone identificarlos y asignarles responsables. Fuente: Agesic, 2024a.",
+     "tipo": "mc",
+     "texto": "¿Qué son los datos maestros?",
+     "opciones": [
+      {
+       "t": "Los datos que solo ven los directores.",
+       "ok": false
+      },
+      {
+       "t": "Datos centrales que usan muchos sistemas (personas, empresas, direcciones) y que necesitan un responsable claro.",
+       "ok": true
+      },
+      {
+       "t": "Los datos más antiguos.",
+       "ok": false
+      }
+     ]
+    }
+   ],
+   "min": 7,
+   "objetivo": "explicar qué es la gobernanza de datos y qué roles y herramientas propone la Estrategia Nacional de Datos.",
+   "arranque": {
+    "texto": "en tu organismo, ¿sabés quién es responsable de cada base de datos?",
+    "opciones": [
+     "Sí",
+     "No",
+     "Más o menos"
+    ]
+   },
+   "esquema": "un organigrama simple: comité interno de datos en el centro, con transparencia, protección de datos, seguridad, datos abiertos y dirección de datos alrededor.",
+   "cierre": {
+    "texto": "¿qué órgano propone la Estrategia en cada entidad pública para gobernar sus datos?",
+    "resp": "un Comité Interno de Datos",
+    "nota": ""
+   },
+   "fuentes": [
+    "ENDAT"
+   ]
+  },
+  "M4.3a": {
+   "id": "M4.3a",
+   "titulo": "Dónde viven los datos",
+   "explicacion": [
+    {
+     "t": "**Planillas:** sirven para trabajar con pocos datos, pero se duplican, se desactualizan y es difícil controlar quién cambió qué."
+    },
+    {
+     "t": "**Base de datos relacional:** organiza los datos en tablas de filas y columnas relacionadas entre sí. Se consulta con **SQL**, el lenguaje estándar para estos sistemas. (IBM, s. f.-b)"
+    },
+    {
+     "t": "**Almacén de datos** (*data warehouse*): reúne, limpia y prepara datos de muchas fuentes para análisis e informes. Funciona mejor con datos estructurados. (IBM, s. f.-a)"
+    },
+    {
+     "t": "**Lago de datos** (*data lake*): guarda grandes volúmenes de datos crudos, en su formato original y a bajo costo. Se usa para aprendizaje automático y ciencia de datos, pero si no se ordena puede convertirse en un \"pantano de datos\". (IBM, s. f.-a)"
+    },
+    {
+     "t": "Una opción intermedia, el *lakehouse*, combina el almacenamiento flexible del lago con el análisis rápido del almacén. (IBM, s. f.-a)"
+    },
+    {
+     "t": "Estas definiciones vienen de una empresa del sector: sirven como referencia general, no como norma."
+    }
+   ],
+   "ejemplo": {
+    "F": "los trámites diarios se registran en una base relacional; cada noche, los datos pasan a un almacén donde la dirección arma sus informes.",
+    "C": "tu banco guarda tus movimientos en una base de datos; los informes que ve la gerencia salen de un almacén de datos."
+   },
+   "preguntas": [
+    {
+     "flags": [
+      "S"
+     ],
+     "expl": "con SQL se piden datos a una base relacional. Fuente: IBM, s. f.-b.",
+     "tipo": "mc",
+     "texto": "¿Qué es SQL?",
+     "opciones": [
+      {
+       "t": "Un modelo de IA.",
+       "ok": false
+      },
+      {
+       "t": "El lenguaje estándar para consultar bases de datos relacionales.",
+       "ok": true
+      },
+      {
+       "t": "Un tipo de planilla.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "cada uno responde a una necesidad distinta. Fuentes: IBM, s. f.-b; IBM, s. f.-a.",
+     "tipo": "unir",
+     "texto": "Uní cada lugar con su uso.",
+     "pares": [
+      [
+       "base relacional",
+       "registrar las operaciones diarias en tablas relacionadas"
+      ],
+      [
+       "almacén de datos",
+       "reunir datos limpios para análisis e informes"
+      ],
+      [
+       "lago de datos",
+       "guardar grandes volúmenes de datos crudos de todo tipo"
+      ]
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "sin gobernanza ni metadatos, los datos crudos se vuelven difíciles de usar. Fuente: IBM, s. f.-a.",
+     "tipo": "vf",
+     "texto": "Verdadero o falso: un lago de datos desordenado puede convertirse en un \"pantano de datos\".",
+     "ok": true
+    },
+    {
+     "flags": [],
+     "expl": "varias copias de la misma planilla terminan teniendo datos distintos.",
+     "tipo": "mc",
+     "texto": "¿Qué problema típico tienen las planillas cuando muchas personas las usan?",
+     "opciones": [
+      {
+       "t": "Se duplican y se desactualizan.",
+       "ok": true
+      },
+      {
+       "t": "No se pueden imprimir.",
+       "ok": false
+      },
+      {
+       "t": "Son ilegales.",
+       "ok": false
+      }
+     ]
+    }
+   ],
+   "min": 7,
+   "objetivo": "distinguir una planilla, una base de datos relacional, un almacén de datos y un lago de datos.",
+   "arranque": {
+    "texto": "¿dónde están hoy los datos con los que trabajás?",
+    "opciones": [
+     "En planillas",
+     "En un sistema",
+     "En papel",
+     "No sé"
+    ]
+   },
+   "esquema": "cuatro cajas de izquierda a derecha: planilla, base relacional, almacén (datos limpios para informes) y lago (datos crudos de todo tipo).",
+   "cierre": {
+    "texto": "¿cómo se llama el lenguaje estándar para consultar bases de datos relacionales?",
+    "resp": "SQL",
+    "nota": ""
+   },
+   "fuentes": [
+    "IBM-RDB",
+    "IBM-DW"
+   ]
+  },
+  "M4.3b": {
+   "id": "M4.3b",
+   "titulo": "Bases vectoriales: buscar por significado",
+   "explicacion": [
+    {
+     "t": "Un **embedding** es una representación numérica de un dato: convierte textos o imágenes en listas de números que un modelo puede procesar. (IBM, s. f.-c)"
+    },
+    {
+     "t": "Textos con significados parecidos quedan con números parecidos. Eso permite la **búsqueda semántica**: encontrar resultados relacionados por su significado, no solo por las palabras exactas. (IBM, s. f.-c)"
+    },
+    {
+     "t": "Una **base de datos vectorial** guarda, gestiona e indexa esos embeddings para buscarlos rápido. (IBM, s. f.-c)"
+    },
+    {
+     "t": "Se usa en la **generación aumentada por recuperación** (RAG): el asistente primero busca en documentos propios de la organización y después responde apoyado en ellos, lo que ayuda a reducir las alucinaciones. (IBM, s. f.-c) Se profundiza en M12."
+    },
+    {
+     "t": "Esta definición viene de una empresa del sector: sirve como referencia general."
+    }
+   ],
+   "ejemplo": {
+    "F": "un asistente de normativa municipal busca en el Digesto los artículos más parecidos a la consulta y responde citándolos.",
+    "C": "buscás en una app de recetas \"algo rápido sin horno\" y te aparecen recetas de sartén aunque no usen esas palabras."
+   },
+   "preguntas": [
+    {
+     "flags": [
+      "S"
+     ],
+     "expl": "convierte el contenido en números, y contenidos parecidos quedan con números parecidos. Fuente: IBM, s. f.-c.",
+     "tipo": "mc",
+     "texto": "¿Qué es un embedding?",
+     "opciones": [
+      {
+       "t": "Un archivo comprimido.",
+       "ok": false
+      },
+      {
+       "t": "Una representación numérica de un texto o una imagen que un modelo puede procesar.",
+       "ok": true
+      },
+      {
+       "t": "Una contraseña.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "es la ventaja principal frente a la búsqueda por palabras clave. Fuente: IBM, s. f.-c.",
+     "tipo": "mc",
+     "texto": "¿Qué permite la búsqueda semántica?",
+     "opciones": [
+      {
+       "t": "Encontrar resultados relacionados por su significado, no solo por las palabras exactas.",
+       "ok": true
+      },
+      {
+       "t": "Buscar solo por fecha.",
+       "ok": false
+      },
+      {
+       "t": "Buscar solo en inglés.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "así se ancla la respuesta en información de la organización. Fuente: IBM, s. f.-c.",
+     "tipo": "vf",
+     "texto": "Verdadero o falso: en la generación aumentada por recuperación, el asistente busca primero en documentos propios y después responde apoyado en ellos.",
+     "ok": true
+    },
+    {
+     "flags": [],
+     "expl": "es la pieza que permite la búsqueda por significado. Fuente: IBM, s. f.-c.",
+     "tipo": "mc",
+     "texto": "¿Para qué sirve una base de datos vectorial?",
+     "opciones": [
+      {
+       "t": "Para hacer planillas de sueldos.",
+       "ok": false
+      },
+      {
+       "t": "Para guardar e indexar embeddings y buscarlos rápido.",
+       "ok": true
+      },
+      {
+       "t": "Para guardar contraseñas.",
+       "ok": false
+      }
+     ]
+    }
+   ],
+   "min": 6,
+   "objetivo": "explicar qué es un embedding y para qué sirve una base de datos vectorial en un sistema de IA generativa.",
+   "arranque": {
+    "texto": "si buscás \"licencia por maternidad\" en un buscador interno, ¿te gustaría que también encuentre documentos que dicen \"permiso por nacimiento\"?",
+    "opciones": []
+   },
+   "cierre": {
+    "texto": "¿cómo se llama la búsqueda por significado en lugar de por palabras exactas?",
+    "resp": "búsqueda semántica",
+    "nota": ""
+   },
+   "fuentes": [
+    "IBM-VDB"
+   ]
+  },
+  "M4.4a": {
+   "id": "M4.4a",
+   "titulo": "Datos abiertos",
+   "explicacion": [
+    {
+     "t": "Los **datos abiertos** son datos que cualquiera puede acceder, usar y compartir. La Carta Internacional de Datos Abiertos (2015) dice que permiten comparar, combinar y seguir las conexiones entre distintos conjuntos de datos. (Carta Internacional de Datos Abiertos, 2015)"
+    },
+    {
+     "t": "La Carta tiene seis principios: abiertos por defecto; oportunos y exhaustivos; accesibles y utilizables; comparables e interoperables; para mejorar la gobernanza y la participación ciudadana; y para el desarrollo incluyente y la innovación. (Carta Internacional de Datos Abiertos, 2015)"
+    },
+    {
+     "t": "La Estrategia Nacional de Datos pide que los datos estén disponibles, sean interoperables y se publiquen en formato abierto por defecto. (Agesic, 2024a)"
+    },
+    {
+     "t": "En Uruguay, el Decreto 54/017 fija las directrices técnicas para publicar datos abiertos e incluye la Licencia de Datos Abiertos Uruguay. (Decreto N.º 54/017, 2017)"
+    },
+    {
+     "t": "El mismo decreto dice que, si la información incluye datos personales, hay que **disociarlos** según los criterios de la Unidad Reguladora y de Control de Datos Personales. (Decreto N.º 54/017, 2017)"
+    },
+    {
+     "t": "El Catálogo Nacional de Datos Abiertos (catalogodatos.gub.uy) supera los 2.600 conjuntos de datos, publicados por más de 70 organizaciones. (Agesic, 2026a)"
+    }
+   ],
+   "ejemplo": {
+    "F": "tu organismo publica en el catálogo la lista de llamados a licitación en formato abierto, con su licencia y sus metadatos.",
+    "C": "una persona arma un mapa de las ferias vecinales de su ciudad con datos del catálogo nacional."
+   },
+   "preguntas": [
+    {
+     "flags": [
+      "S"
+     ],
+     "expl": "los seis principios empiezan por la apertura por defecto. Fuente: Carta Internacional de Datos Abiertos, 2015.",
+     "tipo": "mc",
+     "texto": "¿Cuál es el primer principio de la Carta Internacional de Datos Abiertos?",
+     "opciones": [
+      {
+       "t": "Abiertos por defecto.",
+       "ok": true
+      },
+      {
+       "t": "Solo para especialistas.",
+       "ok": false
+      },
+      {
+       "t": "Pagos por uso.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "los datos abiertos no pueden exponer datos personales. Fuente: Decreto N.º 54/017, 2017.",
+     "tipo": "mc",
+     "texto": "¿Qué dice el Decreto 54/017 sobre los datos personales en los datos abiertos?",
+     "opciones": [
+      {
+       "t": "Que se publican completos.",
+       "ok": false
+      },
+      {
+       "t": "Que hay que disociarlos según los criterios de la URCDP.",
+       "ok": true
+      },
+      {
+       "t": "Que no importan.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "según Agesic, en marzo de 2026 superaba los 2.600 conjuntos de más de 70 organizaciones. Fuente: Agesic, 2026a.",
+     "tipo": "vf",
+     "texto": "Verdadero o falso: el Catálogo Nacional de Datos Abiertos tiene más de 2.600 conjuntos de datos.",
+     "ok": true
+    },
+    {
+     "flags": [],
+     "expl": "un acuerdo internacional, una estrategia nacional y una norma con directrices técnicas. Fuentes: Carta Internacional de Datos Abiertos, 2015; Agesic, 2024a; Decreto N.º 54/017, 2017.",
+     "tipo": "orden",
+     "texto": "Ordená de más general a más específico.",
+     "items": [
+      "Carta Internacional de Datos Abiertos",
+      "Estrategia Nacional de Datos",
+      "Decreto 54/017"
+     ]
+    }
+   ],
+   "min": 7,
+   "objetivo": "explicar qué son los datos abiertos, sus principios y cómo funcionan en Uruguay.",
+   "arranque": {
+    "texto": "¿alguna vez usaste datos que publica el Estado?",
+    "opciones": [
+     "Sí",
+     "No",
+     "No sé"
+    ]
+   },
+   "cierre": {
+    "texto": "¿cuál es la dirección del Catálogo Nacional de Datos Abiertos?",
+    "resp": "catalogodatos.gub.uy",
+    "nota": ""
+   },
+   "fuentes": [
+    "ODC",
+    "ENDAT",
+    "D54",
+    "CAT"
+   ]
+  },
+  "M4.4b": {
+   "id": "M4.4b",
+   "titulo": "Anonimizar no es tan fácil",
+   "explicacion": [
+    {
+     "t": "Quitar los datos que identifican directamente a alguien (nombre, cédula) no siempre alcanza: la combinación de otros datos puede identificar a una persona."
+    },
+    {
+     "t": "Un estudio publicado en 2019 en *Nature Communications* estimó que el 99,98 % de las personas de Estados Unidos podría ser reidentificada en cualquier conjunto de datos \"anonimizado\" usando 15 características, como edad, género y estado civil. (Brogan, 2019)"
+    },
+    {
+     "t": "Los autores concluyeron que los métodos habituales de anonimización dejan a las personas en riesgo, y que publicar solo una parte de los datos tampoco protege. (Brogan, 2019)"
+    },
+    {
+     "t": "Por eso la normativa uruguaya habla de **disociar** los datos personales antes de publicarlos, según criterios de la URCDP. (Decreto N.º 54/017, 2017) Y la Ley 18.331 exige proteger la seguridad y confidencialidad de los datos. (Ley N.º 18.331, 2008, art. 10)"
+    },
+    {
+     "t": "Antes de publicar o compartir una base \"anonimizada\", conviene preguntar: ¿qué combinación de columnas podría identificar a alguien? ¿Hay personas con características únicas en un territorio chico?"
+    }
+   ],
+   "ejemplo": {
+    "F": "una base de beneficiarios sin nombres incluye localidad, edad exacta y cantidad de hijos. En una localidad de 300 habitantes, eso puede identificar a una familia.",
+    "C": "una app publica \"datos anónimos\" de recorridos en bicicleta. Como el recorrido empieza y termina siempre en la misma casa, se puede saber quién es."
+   },
+   "preguntas": [
+    {
+     "flags": [
+      "S"
+     ],
+     "expl": "el estudio estimó que casi todas las personas podrían ser reidentificadas en un conjunto \"anonimizado\". Fuente: Brogan, 2019.",
+     "tipo": "mc",
+     "texto": "Según el estudio de 2019, ¿qué porcentaje de personas podría reidentificarse con 15 características?",
+     "opciones": [
+      {
+       "t": "Alrededor del 10 %.",
+       "ok": false
+      },
+      {
+       "t": "Alrededor del 50 %.",
+       "ok": false
+      },
+      {
+       "t": "El 99,98 %.",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "los datos incompletos o muestreados no evitan la reidentificación. Fuente: Brogan, 2019.",
+     "tipo": "mc",
+     "texto": "¿Qué concluyeron los autores sobre publicar solo una parte de los datos?",
+     "opciones": [
+      {
+       "t": "Que tampoco protege.",
+       "ok": true
+      },
+      {
+       "t": "Que resuelve el problema.",
+       "ok": false
+      },
+      {
+       "t": "Que es ilegal.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "la combinación de otras características puede identificar a una persona. Fuente: Brogan, 2019.",
+     "tipo": "vf",
+     "texto": "Verdadero o falso: quitar nombres y cédulas garantiza que una base sea anónima.",
+     "ok": false
+    },
+    {
+     "flags": [
+      "F"
+     ],
+     "expl": "el decreto de datos abiertos exige disociar los datos personales. Fuente: Decreto N.º 54/017, 2017.",
+     "tipo": "mc",
+     "texto": "Vas a publicar una base sin nombres, con localidad, edad exacta y cantidad de hijos. ¿Qué hacés primero?",
+     "opciones": [
+      {
+       "t": "La publico: ya no tiene nombres.",
+       "ok": false
+      },
+      {
+       "t": "Reviso si alguna combinación de columnas identifica a alguien y la disocio según los criterios de la URCDP.",
+       "ok": true
+      },
+      {
+       "t": "Le agrego más columnas para que sea más útil.",
+       "ok": false
+      }
+     ]
+    }
+   ],
+   "min": 6,
+   "objetivo": "explicar por qué quitar el nombre de una base no alcanza para proteger a las personas.",
+   "arranque": {
+    "texto": "si a una base le sacás nombres y cédulas, ¿alguien podría igual saber quién es quién?",
+    "opciones": [
+     "Sí",
+     "No",
+     "No sé"
+    ]
+   },
+   "mito": "\"Sin nombre y sin cédula, ya es anónimo.\"",
+   "cierre": {
+    "texto": "¿cómo se llama identificar a una persona en una base que se suponía anónima?",
+    "resp": "reidentificación",
+    "nota": ""
+   },
+   "fuentes": [
+    "IMP",
+    "D54",
+    "LEY"
+   ]
+  },
+  "M4.5a": {
+   "id": "M4.5a",
+   "titulo": "Interoperabilidad: cuatro niveles",
+   "explicacion": [
+    {
+     "t": "La **interoperabilidad** es la capacidad de distintas organizaciones y sistemas de intercambiar información y usarla. El Marco Europeo de Interoperabilidad la organiza en cuatro niveles. (Interoperable Europe, s. f.)"
+    },
+    {
+     "t": "**Jurídico:** que organizaciones con distintos marcos legales y políticas puedan trabajar juntas. (Interoperable Europe, s. f.)"
+    },
+    {
+     "t": "**Organizativo:** que las administraciones alineen sus procesos, responsabilidades y expectativas. (Interoperable Europe, s. f.)"
+    },
+    {
+     "t": "**Semántico:** que el formato y el significado de los datos se preserven y se entiendan igual en ambas puntas. (Interoperable Europe, s. f.)"
+    },
+    {
+     "t": "**Técnico:** las aplicaciones e infraestructuras que conectan los sistemas. (Interoperable Europe, s. f.)"
+    },
+    {
+     "t": "La conexión técnica es solo una parte: si un organismo llama \"domicilio\" a una cosa y otro a otra, los datos viajan pero no se entienden."
+    }
+   ],
+   "ejemplo": {
+    "F": "dos organismos acuerdan intercambiar datos de prestaciones. Firman un acuerdo (jurídico), definen quién hace qué (organizativo), acuerdan qué significa cada campo (semántico) y conectan sus sistemas (técnico).",
+    "C": "pedís un certificado y el organismo lo obtiene directamente de otro, sin que lleves papeles. Detrás hubo acuerdos en los cuatro niveles."
+   },
+   "preguntas": [
+    {
+     "flags": [
+      "S"
+     ],
+     "expl": "el nivel semántico preserva el formato y el significado de los datos intercambiados. Fuente: Interoperable Europe, s. f..",
+     "tipo": "mc",
+     "texto": "¿Qué nivel de interoperabilidad asegura que los datos se entiendan igual en ambas puntas?",
+     "opciones": [
+      {
+       "t": "Técnico.",
+       "ok": false
+      },
+      {
+       "t": "Semántico.",
+       "ok": true
+      },
+      {
+       "t": "Jurídico.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "los cuatro niveles se complementan. Fuente: Interoperable Europe, s. f..",
+     "tipo": "unir",
+     "texto": "Uní cada nivel con su descripción.",
+     "pares": [
+      [
+       "jurídico",
+       "organizaciones con distintos marcos legales pueden trabajar juntas"
+      ],
+      [
+       "organizativo",
+       "se alinean procesos y responsabilidades"
+      ],
+      [
+       "técnico",
+       "aplicaciones e infraestructuras que conectan los sistemas"
+      ]
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "también hacen falta acuerdos jurídicos, organizativos y sobre el significado de los datos. Fuente: Interoperable Europe, s. f..",
+     "tipo": "vf",
+     "texto": "Verdadero o falso: alcanza con conectar técnicamente dos sistemas para que compartan datos útiles.",
+     "ok": false
+    },
+    {
+     "flags": [],
+     "expl": "van de las reglas y los acuerdos a la conexión técnica. Fuente: Interoperable Europe, s. f..",
+     "tipo": "orden",
+     "texto": "Ordená los cuatro niveles como los presenta el marco europeo.",
+     "items": [
+      "jurídico",
+      "organizativo",
+      "semántico",
+      "técnico"
+     ]
+    }
+   ],
+   "min": 6,
+   "objetivo": "explicar qué es la interoperabilidad y sus cuatro niveles.",
+   "arranque": {
+    "texto": "si dos organismos usan sistemas distintos, ¿alcanza con conectarlos por internet para que compartan datos?",
+    "opciones": [
+     "Sí",
+     "No",
+     "No sé"
+    ]
+   },
+   "esquema": "cuatro escalones: jurídico, organizativo, semántico, técnico.",
+   "cierre": {
+    "texto": "nombrá los cuatro niveles de la interoperabilidad",
+    "resp": "jurídico, organizativo, semántico y técnico",
+    "nota": ""
+   },
+   "fuentes": [
+    "EIF"
+   ]
+  },
+  "M4.5b": {
+   "id": "M4.5b",
+   "titulo": "La Plataforma de Interoperabilidad y el \"una sola vez\"",
+   "explicacion": [
+    {
+     "t": "En Uruguay, toda entidad pública tiene el deber de intercambiar la información pública que tiene con otra entidad pública que se la pida. (Decreto N.º 178/013, 2013, art. 2)"
+    },
+    {
+     "t": "La información privada se intercambia solo si su titular dio su consentimiento libre, previo, expreso e informado, en los términos de la Ley 18.331. (Decreto N.º 178/013, 2013, art. 3)"
+    },
+    {
+     "t": "El principio de finalidad del decreto pide procurar que las personas no tengan que proporcionar información que ya está en poder de otra entidad pública. (Decreto N.º 178/013, 2013, art. 4) Es la idea de \"una sola vez\"."
+    },
+    {
+     "t": "La **Plataforma de Interoperabilidad (Agesic, s. f.-b)** de Agesic busca simplificar la integración entre los organismos del Estado. Ofrece servicios para que un organismo consulte a otro y para que publique novedades a las que otros se suscriben, con control de acceso y gestión de metadatos. (Agesic, s. f.-b)"
+    },
+    {
+     "t": "Para la IA esto importa: datos que circulan de forma segura y documentada entre organismos son la base de servicios proactivos y de sistemas que necesitan información de varias fuentes."
+    }
+   ],
+   "ejemplo": {
+    "F": "para otorgar un beneficio, tu organismo consulta por la PDI si la persona está registrada en otro organismo, en lugar de pedirle que traiga un certificado.",
+    "C": "al hacer un trámite en línea, el sistema ya conoce tu domicilio registrado en otro organismo y no te lo vuelve a pedir."
+   },
+   "preguntas": [
+    {
+     "flags": [
+      "S"
+     ],
+     "expl": "es la base del principio \"una sola vez\". Fuente: Decreto N.º 178/013, 2013, art. 4.",
+     "tipo": "mc",
+     "texto": "¿Qué dice el principio de finalidad del Decreto 178/013?",
+     "opciones": [
+      {
+       "t": "Que cada organismo debe pedir todos los datos de nuevo.",
+       "ok": false
+      },
+      {
+       "t": "Que se procure evitar que las personas den información que ya tiene otra entidad pública.",
+       "ok": true
+      },
+      {
+       "t": "Que los datos solo se usan una vez y se borran.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "el decreto remite a la Ley 18.331. Fuente: Decreto N.º 178/013, 2013, art. 3.",
+     "tipo": "mc",
+     "texto": "¿Cuándo se puede intercambiar información privada entre entidades públicas?",
+     "opciones": [
+      {
+       "t": "Cuando su titular dio un consentimiento libre, previo, expreso e informado.",
+       "ok": true
+      },
+      {
+       "t": "Siempre.",
+       "ok": false
+      },
+      {
+       "t": "Nunca.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "es parte de la Plataforma de Gobierno Digital de Agesic. Fuente: Agesic, s. f.-b.",
+     "tipo": "vf",
+     "texto": "Verdadero o falso: la Plataforma de Interoperabilidad busca simplificar la integración entre los organismos del Estado.",
+     "ok": true
+    },
+    {
+     "flags": [
+      "F"
+     ],
+     "expl": "toda entidad pública debe intercambiar información pública con otra que se la pida. Fuente: Decreto N.º 178/013, 2013, art. 2.",
+     "tipo": "mc",
+     "texto": "Tu organismo necesita un dato que tiene otro organismo. ¿Qué corresponde primero?",
+     "opciones": [
+      {
+       "t": "Pedírselo a la persona en cada trámite.",
+       "ok": false
+      },
+      {
+       "t": "Solicitarlo a la otra entidad pública, que tiene el deber de intercambiar la información pública.",
+       "ok": true
+      },
+      {
+       "t": "Copiarlo de una planilla que circula por correo.",
+       "ok": false
+      }
+     ]
+    }
+   ],
+   "min": 6,
+   "objetivo": "explicar qué es la PDI de Uruguay y el principio de no pedirle a las personas información que el Estado ya tiene.",
+   "arranque": {
+    "texto": "¿alguna vez te pidieron en un trámite un dato o un certificado que otro organismo del Estado ya tenía?",
+    "opciones": [
+     "Sí",
+     "No",
+     "No me acuerdo"
+    ]
+   },
+   "cierre": {
+    "texto": "completá el principio: \"Las personas no deberían dar al Estado la misma información más de ______.\"",
+    "resp": "una vez",
+    "nota": ""
+   },
+   "fuentes": [
+    "D178",
+    "PDI"
+   ]
+  },
+  "M4.6a": {
+   "id": "M4.6a",
+   "titulo": "Datos para entrenar: etiquetas y representatividad",
+   "explicacion": [
+    {
+     "t": "Muchos sistemas aprenden con **datos etiquetados**: ejemplos anotados con la respuesta correcta, como fotos con el nombre de quien aparece. Esta forma de IA fue, por eso, terreno de organizaciones con mucho volumen de datos. (Mollick, 2024, cap. 1)"
+    },
+    {
+     "t": "Etiquetar lleva trabajo humano y criterio: quien etiqueta decide qué es \"correcto\", y esas decisiones quedan en el modelo."
+    },
+    {
+     "t": "Los datos tienen que **representar a la población atendida**. La Estrategia Nacional de Datos incluye la representatividad dentro del principio de calidad. (Agesic, 2024a)"
+    },
+    {
+     "t": "También importa qué se elige como objetivo: si se usa algo parecido pero no igual a lo que interesa (los arrestos en lugar de los delitos, el gasto en lugar de la necesidad de salud), el sistema aprende lo equivocado. (Barocas et al., 2023)"
+    },
+    {
+     "t": "Un modelo entrenado con datos de un grupo puede funcionar peor con otro: por eso conviene medir el desempeño por grupo, como vimos en M3."
+    }
+   ],
+   "ejemplo": {
+    "F": "un clasificador de reclamos aprendió de reclamos escritos en lenguaje formal. Cuando una persona escribe con abreviaturas o errores, lo clasifica mal. Hay que incluir ejemplos de todo tipo de escritura.",
+    "C": "un sistema de reconocimiento de voz entrenado sobre todo con voces de un país entiende peor otros acentos."
+   },
+   "preguntas": [
+    {
+     "flags": [
+      "S"
+     ],
+     "expl": "son la base del aprendizaje supervisado. Fuente: Mollick, 2024, cap. 1.",
+     "tipo": "mc",
+     "texto": "¿Qué son los datos etiquetados?",
+     "opciones": [
+      {
+       "t": "Datos con un precio.",
+       "ok": false
+      },
+      {
+       "t": "Ejemplos anotados con la respuesta correcta para que un sistema aprenda.",
+       "ok": true
+      },
+      {
+       "t": "Datos secretos.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "la calidad incluye la integridad y la representatividad de los datos. Fuente: Agesic, 2024a.",
+     "tipo": "mc",
+     "texto": "¿Dónde incluye la representatividad la Estrategia Nacional de Datos?",
+     "opciones": [
+      {
+       "t": "Dentro del principio de calidad.",
+       "ok": true
+      },
+      {
+       "t": "En el principio de innovación.",
+       "ok": false
+      },
+      {
+       "t": "No la menciona.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "las decisiones de etiquetado definen qué considera \"correcto\" el modelo.",
+     "tipo": "vf",
+     "texto": "Verdadero o falso: quien etiqueta los datos no influye en lo que aprende el modelo.",
+     "ok": false
+    },
+    {
+     "flags": [
+      "F"
+     ],
+     "expl": "los datos tienen que representar a toda la población atendida. Fuente: Agesic, 2024a.",
+     "tipo": "mc",
+     "texto": "Un modelo de tu organismo se entrenó solo con datos de Montevideo. ¿Qué conviene hacer antes de usarlo en todo el país?",
+     "opciones": [
+      {
+       "t": "Usarlo igual.",
+       "ok": false
+      },
+      {
+       "t": "Medir su desempeño con datos de otros departamentos y, si falla, sumar ejemplos representativos.",
+       "ok": true
+      },
+      {
+       "t": "Prohibir su uso en el interior.",
+       "ok": false
+      }
+     ]
+    }
+   ],
+   "min": 7,
+   "objetivo": "explicar qué son los datos etiquetados y por qué los datos de entrenamiento tienen que representar a la población atendida.",
+   "arranque": {
+    "texto": "si entrenás un sistema de atención con consultas de Montevideo, ¿va a funcionar igual de bien en el interior?",
+    "opciones": []
+   },
+   "cierre": {
+    "texto": "¿cómo se llaman los ejemplos anotados con la respuesta correcta?",
+    "resp": "datos etiquetados",
+    "nota": ""
+   },
+   "fuentes": [
+    "MOL",
+    "ENDAT",
+    "FAIR"
+   ]
+  },
+  "M4.6b": {
+   "id": "M4.6b",
+   "titulo": "Datos sintéticos",
+   "explicacion": [
+    {
+     "t": "Los **datos sintéticos** son datos generados artificialmente que imitan las características de datos reales. Sirven para probar sistemas, capacitar o compartir información sin exponer los datos originales."
+    },
+    {
+     "t": "Para generarlos hacen falta datos reales, y cuanto más se parecen a los originales, más útiles son, pero también más riesgo tienen. (UK Statistics Authority, 2022)"
+    },
+    {
+     "t": "La autoridad estadística británica advierte que los datos sintéticos no se pueden suponer completamente libres de riesgo: los que reproducen con mucha fidelidad a los originales pueden coincidir con información de personas reales, en parte por casualidad. (UK Statistics Authority, 2022)"
+    },
+    {
+     "t": "Por eso recomienda documentar los métodos, indicar cuán representativos son, probar los riesgos con ataques simulados y revisar la divulgación antes de distribuirlos o usarlos. (UK Statistics Authority, 2022)"
+    },
+    {
+     "t": "Los datos sensibles (salud, ubicación, características protegidas) exigen todavía más cuidado. (UK Statistics Authority, 2022)"
+    }
+   ],
+   "ejemplo": {
+    "F": "para que un proveedor pruebe un sistema de turnos, tu organismo le entrega datos sintéticos en lugar de los datos reales de los pacientes, después de revisar que no reproduzcan casos reales.",
+    "C": "una universidad publica datos sintéticos de una encuesta para que estudiantes practiquen análisis sin acceder a respuestas reales."
+   },
+   "preguntas": [
+    {
+     "flags": [
+      "S"
+     ],
+     "expl": "los muy parecidos a los originales pueden coincidir con información de personas reales. Fuente: UK Statistics Authority, 2022.",
+     "tipo": "mc",
+     "texto": "¿Qué advierte la autoridad estadística británica sobre los datos sintéticos?",
+     "opciones": [
+      {
+       "t": "Que siempre son seguros.",
+       "ok": false
+      },
+      {
+       "t": "Que no se pueden suponer completamente libres de riesgo.",
+       "ok": true
+      },
+      {
+       "t": "Que están prohibidos.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "hay un equilibrio entre utilidad y privacidad. Fuente: UK Statistics Authority, 2022.",
+     "tipo": "mc",
+     "texto": "¿Qué pasa cuanto más se parecen los datos sintéticos a los originales?",
+     "opciones": [
+      {
+       "t": "Son más útiles, pero también tienen más riesgo.",
+       "ok": true
+      },
+      {
+       "t": "Son menos útiles y más seguros.",
+       "ok": false
+      },
+      {
+       "t": "No cambia nada.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "flags": [],
+     "expl": "la recomendación es revisar la divulgación antes de distribuirlos o usarlos. Fuente: UK Statistics Authority, 2022.",
+     "tipo": "vf",
+     "texto": "Verdadero o falso: antes de distribuir datos sintéticos, conviene revisar si pueden revelar información de personas reales.",
+     "ok": true
+    },
+    {
+     "flags": [],
+     "expl": "imitan las características de los datos reales sin ser los registros de personas concretas.",
+     "tipo": "mc",
+     "texto": "¿Para qué pueden servir los datos sintéticos en un organismo?",
+     "opciones": [
+      {
+       "t": "Para reemplazar los registros oficiales.",
+       "ok": false
+      },
+      {
+       "t": "Para probar sistemas o capacitar sin exponer los datos reales.",
+       "ok": true
+      },
+      {
+       "t": "Para tomar decisiones sobre personas concretas.",
+       "ok": false
+      }
+     ]
+    }
+   ],
+   "min": 6,
+   "objetivo": "explicar qué son los datos sintéticos, para qué sirven y por qué no están libres de riesgo.",
+   "arranque": {
+    "texto": "si un organismo genera datos \"falsos\" que imitan a los reales, ¿ya no hay riesgo para la privacidad?",
+    "opciones": [
+     "Sí",
+     "No",
+     "No sé"
+    ]
+   },
+   "mito": "\"Si son sintéticos, no son datos personales.\" Depende de cuánto se parezcan a los reales.",
+   "cierre": {
+    "texto": "completá: \"Los datos sintéticos no están completamente libres de ______.\"",
+    "resp": "riesgo",
+    "nota": ""
+   },
+   "fuentes": [
+    "UKSA"
+   ]
+  },
   "M7.1a": {
    "id": "M7.1a",
    "titulo": "Phishing potenciado con IA",
@@ -4233,7 +5635,7 @@ window.CONTENIDO = {
       "por SMS (*smishing*);",
       "por llamada (*vishing*);",
       "dirigido a una persona en particular (*spear phishing*);",
-      "con códigos QR (*quishing*). (Agesic, 2026)"
+      "con códigos QR (*quishing*). (Agesic, 2026b)"
      ]
     },
     {
@@ -4245,11 +5647,11 @@ window.CONTENIDO = {
       "la **urgencia** (\"tu cuenta se bloquea hoy\");",
       "un **remitente** que no coincide;",
       "**enlaces o archivos** inesperados;",
-      "un **pedido de datos** o de dinero. (Agesic, 2026; Ministerio del Interior, 2026a)"
+      "un **pedido de datos** o de dinero. (Agesic, 2026b; Ministerio del Interior, 2026a)"
      ]
     },
     {
-     "t": "\"Nadie debe pedirte que reveles contraseñas, PIN, códigos de seguridad de la tarjeta de crédito.\" (Agesic, 2026)"
+     "t": "\"Nadie debe pedirte que reveles contraseñas, PIN, códigos de seguridad de la tarjeta de crédito.\" (Agesic, 2026b)"
     },
     {
      "t": "El *whaling* apunta a personas con cargos altos o se hace pasar por ellas, y a veces empieza con una llamada para ganar confianza. Busca transferencias, credenciales o información financiera. (CERTuy, 2020)"
@@ -4284,7 +5686,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "la urgencia y el pedido de datos o dinero son las señales que más se repiten. El logo y la buena redacción se copian fácil. Fuentes: Agesic, 2026; Ministerio del Interior, 2026a.",
+     "expl": "la urgencia y el pedido de datos o dinero son las señales que más se repiten. El logo y la buena redacción se copian fácil. Fuentes: Agesic, 2026b; Ministerio del Interior, 2026a.",
      "tipo": "mc",
      "texto": "¿Cuál de estas señales sigue siendo útil para detectar phishing?",
      "opciones": [
@@ -4304,7 +5706,7 @@ window.CONTENIDO = {
     },
     {
      "flags": [],
-     "expl": "\"Nadie debe pedirte que reveles contraseñas, PIN, códigos de seguridad de la tarjeta de crédito\". Fuente: Agesic, 2026.",
+     "expl": "\"Nadie debe pedirte que reveles contraseñas, PIN, códigos de seguridad de la tarjeta de crédito\". Fuente: Agesic, 2026b.",
      "tipo": "vf",
      "texto": "Verdadero o falso: si alguien de \"soporte técnico\" te pide tu contraseña para ayudarte, es razonable dársela.",
      "ok": false
@@ -4485,7 +5887,7 @@ window.CONTENIDO = {
      "t": "La consigna de la campaña de Interpol, a la que se sumó Uruguay, resume el hábito: **\"Espera. Verifica. No caigas en la trampa\"**. (Ministerio del Interior, 2026a)"
     },
     {
-     "t": "**Segundo canal:** cortá la llamada o no respondas el mensaje. Contactá a la persona o la institución por un medio que ya conocías: su número agendado, el teléfono oficial del banco, el sitio web escrito a mano. (Ministerio del Interior, 2026a; FBI, 2024; Agesic, 2026)"
+     "t": "**Segundo canal:** cortá la llamada o no respondas el mensaje. Contactá a la persona o la institución por un medio que ya conocías: su número agendado, el teléfono oficial del banco, el sitio web escrito a mano. (Ministerio del Interior, 2026a; FBI, 2024; Agesic, 2026b)"
     },
     {
      "t": "**Palabra clave:** acordá con tu familia una palabra o frase secreta para confirmar identidades en una emergencia. (Ministerio del Interior, 2026a; FBI, 2024)"
@@ -4597,7 +5999,7 @@ window.CONTENIDO = {
      "t": "**Actuá rápido y sin vergüenza:** a cualquiera le puede pasar, y el tiempo importa."
     },
     {
-     "t": "**Si diste una contraseña:** cambiala en el servicio que imitaron y activá el doble factor de autenticación. Avisá a la organización que suplantaron. (Agesic, 2026)"
+     "t": "**Si diste una contraseña:** cambiala en el servicio que imitaron y activá el doble factor de autenticación. Avisá a la organización que suplantaron. (Agesic, 2026b)"
     },
     {
      "t": "**Si pagaste:** comunicate con tu banco lo antes posible. (Ministerio del Interior, 2026a)"
@@ -4632,7 +6034,7 @@ window.CONTENIDO = {
      "flags": [
       "S"
      ],
-     "expl": "es la primera recomendación de AGESIC si fuiste víctima de phishing. Fuente: Agesic, 2026.",
+     "expl": "es la primera recomendación de AGESIC si fuiste víctima de phishing. Fuente: Agesic, 2026b.",
      "tipo": "mc",
      "texto": "Pusiste tu contraseña en un sitio falso. ¿Qué hacés primero?",
      "opciones": [
@@ -4842,7 +6244,7 @@ window.CONTENIDO = {
      "ruta": "F",
      "t": "Un sistema que sugiere a qué oficina derivar un expediente según su texto",
      "caja": "clasifica",
-     "expl": "Infiere el tema a partir del texto y recomienda (Agesic, 2024, definición)."
+     "expl": "Infiere el tema a partir del texto y recomienda (Agesic, 2024b, definición)."
     },
     {
      "id": "13F",
@@ -4967,7 +6369,7 @@ window.CONTENIDO = {
      "ruta": null,
      "t": "Una contraseña o un código de verificación, \"para que el asistente configure la cuenta\"",
      "caja": "no",
-     "expl": "Nadie debe pedirte contraseñas ni códigos, tampoco una herramienta (Agesic, 2026, M7.1)."
+     "expl": "Nadie debe pedirte contraseñas ni códigos, tampoco una herramienta (Agesic, 2026b, M7.1)."
     },
     {
      "id": "6",
@@ -5132,7 +6534,7 @@ window.CONTENIDO = {
      "ruta": null,
      "t": "Un equipo acepta todas las recomendaciones del sistema sin revisarlas porque \"casi nunca se equivoca\"",
      "caja": "supervision",
-     "expl": "Es \"dormirse al volante\": la supervisión deja de ser real (Mollick, 2024, cap. 6; Agesic, 2024, principio 4)."
+     "expl": "Es \"dormirse al volante\": la supervisión deja de ser real (Mollick, 2024, cap. 6; Agesic, 2024b, principio 4)."
     },
     {
      "id": "6",
@@ -5174,14 +6576,14 @@ window.CONTENIDO = {
      "ruta": "F",
      "t": "Nadie en el organismo sabe quién es responsable del sistema ni cómo se audita",
      "caja": "supervision",
-     "expl": "La Estrategia pide definir responsables y sistemas auditables (Agesic, 2024, principio 7)."
+     "expl": "La Estrategia pide definir responsables y sistemas auditables (Agesic, 2024b, principio 7)."
     },
     {
      "id": "12F",
      "ruta": "F",
      "t": "Un chat de atención responde como si fuera una persona y nunca avisa que es automático",
      "caja": "transparencia",
-     "expl": "Las personas tienen derecho a saber cuándo interactúan con IA (OCDE, 2024, 1.3; Agesic, 2024, principio 6)."
+     "expl": "Las personas tienen derecho a saber cuándo interactúan con IA (OCDE, 2024, 1.3; Agesic, 2024b, principio 6)."
     },
     {
      "id": "7C",
@@ -5240,6 +6642,176 @@ window.CONTENIDO = {
     "UNESCO"
    ]
   },
+  "M4-mision": {
+   "id": "M4-mision",
+   "tipo": "clasificar",
+   "titulo": "Detective de datos",
+   "insignia": "Detective de datos",
+   "minimo": 9,
+   "consigna": "Cada tarjeta describe un problema en un conjunto de datos. Elegí qué dimensión de la calidad falla.",
+   "cierre": [
+    "Para llevarte",
+    "Un mismo problema puede tocar varias dimensiones.\nAntes de usar datos para IA, revisá las seis y pensá para qué los vas a usar.",
+    "La calidad depende del uso."
+   ],
+   "cajas": [
+    {
+     "id": "completitud",
+     "t": "Completitud"
+    },
+    {
+     "id": "unicidad",
+     "t": "Unicidad"
+    },
+    {
+     "id": "consistencia",
+     "t": "Consistencia"
+    },
+    {
+     "id": "actualidad",
+     "t": "Actualidad"
+    },
+    {
+     "id": "validez",
+     "t": "Validez"
+    },
+    {
+     "id": "exactitud",
+     "t": "Exactitud"
+    }
+   ],
+   "tarjetas": [
+    {
+     "id": "1",
+     "ruta": null,
+     "t": "La misma persona aparece dos veces en el padrón, una con tilde en el apellido y otra sin tilde",
+     "caja": "unicidad",
+     "expl": "Es un registro duplicado: la unicidad mide que haya un solo registro por persona (Government Data Quality Hub, 2020)."
+    },
+    {
+     "id": "2",
+     "ruta": null,
+     "t": "En la columna \"fecha de nacimiento\" hay un registro con \"32/13/1990\"",
+     "caja": "validez",
+     "expl": "El valor no está en el formato ni en el rango esperados (Government Data Quality Hub, 2020)."
+    },
+    {
+     "id": "3",
+     "ruta": null,
+     "t": "A un tercio de los registros le falta el teléfono, que es obligatorio para el servicio",
+     "caja": "completitud",
+     "expl": "Faltan valores esenciales para el uso previsto (Government Data Quality Hub, 2020)."
+    },
+    {
+     "id": "4",
+     "ruta": null,
+     "t": "Un registro dice que la persona vive en la ciudad de Salto y en el departamento de Rivera",
+     "caja": "consistencia",
+     "expl": "Dos valores sobre lo mismo se contradicen (Government Data Quality Hub, 2020)."
+    },
+    {
+     "id": "5",
+     "ruta": null,
+     "t": "El listado de farmacias de turno es del año pasado",
+     "caja": "actualidad",
+     "expl": "Los datos no reflejan el período que dicen representar (Government Data Quality Hub, 2020)."
+    },
+    {
+     "id": "6",
+     "ruta": null,
+     "t": "La dirección registrada de un comercio es correcta en el formato, pero el comercio se mudó hace años y nadie la actualizó",
+     "caja": "exactitud",
+     "expl": "El dato no coincide con la realidad, aunque su formato sea válido (Government Data Quality Hub, 2020)."
+    },
+    {
+     "id": "7F",
+     "ruta": "F",
+     "t": "El padrón de un programa tiene 1.200 beneficiarios, pero el sistema de pagos registra 1.250 pagos del mismo mes, sin registros repetidos",
+     "caja": "consistencia",
+     "expl": "Dos fuentes que deberían coincidir se contradicen. Hay que revisar cuál está bien (Government Data Quality Hub, 2020)."
+    },
+    {
+     "id": "8F",
+     "ruta": "F",
+     "t": "En la columna \"monto\" aparecen valores negativos para prestaciones que solo pueden ser positivas",
+     "caja": "validez",
+     "expl": "Los valores están fuera del rango esperado (Government Data Quality Hub, 2020)."
+    },
+    {
+     "id": "9F",
+     "ruta": "F",
+     "t": "Un expediente figura dos veces porque se ingresó por mesa de entrada y por correo electrónico",
+     "caja": "unicidad",
+     "expl": "El mismo trámite quedó duplicado (Government Data Quality Hub, 2020)."
+    },
+    {
+     "id": "10F",
+     "ruta": "F",
+     "t": "Los reclamos de los últimos tres meses todavía no se cargaron en la base",
+     "caja": "actualidad",
+     "expl": "Hay un atraso entre lo que pasa y lo que muestran los datos (Government Data Quality Hub, 2020)."
+    },
+    {
+     "id": "11F",
+     "ruta": "F",
+     "t": "La planilla de inspecciones no registra el resultado de la mitad de las visitas",
+     "caja": "completitud",
+     "expl": "Falta un dato esencial en muchos registros (Government Data Quality Hub, 2020)."
+    },
+    {
+     "id": "12F",
+     "ruta": "F",
+     "t": "Una persona figura como \"fallecida\" por un error de carga, aunque está viva",
+     "caja": "exactitud",
+     "expl": "El dato no coincide con la realidad, con consecuencias graves para sus derechos (Government Data Quality Hub, 2020)."
+    },
+    {
+     "id": "7C",
+     "ruta": "C",
+     "t": "Tu agenda tiene tres veces el contacto de tu dentista",
+     "caja": "unicidad",
+     "expl": "Son registros duplicados (Government Data Quality Hub, 2020)."
+    },
+    {
+     "id": "8C",
+     "ruta": "C",
+     "t": "En una app de gastos, una compra figura con fecha del año 2099",
+     "caja": "validez",
+     "expl": "El valor está fuera del rango esperado (Government Data Quality Hub, 2020)."
+    },
+    {
+     "id": "9C",
+     "ruta": "C",
+     "t": "Un formulario de inscripción guardó tu nombre, pero no tu correo, que era necesario para confirmar",
+     "caja": "completitud",
+     "expl": "Falta un valor esencial (Government Data Quality Hub, 2020)."
+    },
+    {
+     "id": "10C",
+     "ruta": "C",
+     "t": "La app del ómnibus muestra horarios que cambiaron hace dos meses",
+     "caja": "actualidad",
+     "expl": "Los datos no están al día (Government Data Quality Hub, 2020)."
+    },
+    {
+     "id": "11C",
+     "ruta": "C",
+     "t": "Tu perfil dice que vivís en Paysandú, pero tu dirección de entrega dice Montevideo y nunca te mudaste",
+     "caja": "consistencia",
+     "expl": "Dos datos sobre lo mismo se contradicen (Government Data Quality Hub, 2020)."
+    },
+    {
+     "id": "12C",
+     "ruta": "C",
+     "t": "El mapa marca una farmacia en una esquina donde nunca hubo una",
+     "caja": "exactitud",
+     "expl": "El dato no coincide con la realidad (Government Data Quality Hub, 2020)."
+    }
+   ],
+   "fuentes": [
+    "UKDQ"
+   ]
+  },
   "M7.1-mision": {
    "id": "M7.1-mision",
    "tipo": "real-o-falso",
@@ -5257,7 +6829,7 @@ window.CONTENIDO = {
       "Hacer lo que pide, porque parece legítimo",
       "Responder en el mismo canal para preguntar si es real"
      ],
-     "expl": "Urgencia, pago pequeño y enlace inesperado (Agesic, 2026; Ministerio del Interior, 2026a)."
+     "expl": "Urgencia, pago pequeño y enlace inesperado (Agesic, 2026b; Ministerio del Interior, 2026a)."
     },
     {
      "id": "2",
@@ -5281,7 +6853,7 @@ window.CONTENIDO = {
       "Denunciarlo como estafa",
       "Bloquear el contacto sin leer más"
      ],
-     "expl": "No pide datos, no apura y no trae enlace. Aun así, el hábito es ir directo a la fuente (Agesic, 2026)."
+     "expl": "No pide datos, no apura y no trae enlace. Aun así, el hábito es ir directo a la fuente (Agesic, 2026b)."
     },
     {
      "id": "4",
@@ -5317,7 +6889,7 @@ window.CONTENIDO = {
       "Hacer lo que pide, porque parece legítimo",
       "Responder en el mismo canal para preguntar si es real"
      ],
-     "expl": "\"Nadie debe pedirte que reveles contraseñas, PIN, códigos de seguridad\" (Agesic, 2026)."
+     "expl": "\"Nadie debe pedirte que reveles contraseñas, PIN, códigos de seguridad\" (Agesic, 2026b)."
     },
     {
      "id": "7F",
@@ -5329,7 +6901,7 @@ window.CONTENIDO = {
       "Hacer lo que pide, porque parece legítimo",
       "Responder en el mismo canal para preguntar si es real"
      ],
-     "expl": "Remitente que no coincide, urgencia y enlace. La buena redacción ya no prueba nada (FBI, 2024; Agesic, 2026)."
+     "expl": "Remitente que no coincide, urgencia y enlace. La buena redacción ya no prueba nada (FBI, 2024; Agesic, 2026b)."
     },
     {
      "id": "8F",
@@ -5485,7 +7057,7 @@ window.CONTENIDO = {
    "url": "https://press.princeton.edu/books/hardcover/9780691249131/ai-snake-oil"
   },
   "ENIA": {
-   "apa": "Agesic. (2024). *Estrategia Nacional de Inteligencia Artificial del Uruguay 2024–2030*.",
+   "apa": "Agesic. (2024b). *Estrategia Nacional de Inteligencia Artificial del Uruguay 2024–2030*.",
    "url": "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/comunicacion/publicaciones/estrategia-nacional-inteligencia-artificial-uruguay-2024-2030"
   },
   "OCDE": {
@@ -5517,7 +7089,7 @@ window.CONTENIDO = {
    "url": "https://oecd.ai/en/wonk/what-agentic-ai-is-and-does"
   },
   "OBS": {
-   "apa": "Agesic. (s. f.). *Inteligencia artificial en el Estado: casos de uso*. Consultado el 30 de noviembre de 2026.",
+   "apa": "Agesic. (s. f.-a). *Inteligencia artificial en el Estado: casos de uso*. Consultado el 30 de noviembre de 2026.",
    "url": "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/casos-de-uso-inteligencia-artificial"
   },
   "MOL": {
@@ -5592,8 +7164,60 @@ window.CONTENIDO = {
    "apa": "Presidencia de la República. (2024, 4 de octubre). *Declaración de Montevideo destaca el avance de Uruguay en el uso de inteligencia artificial*.",
    "url": "https://www.gub.uy/presidencia/comunicacion/noticias/declaracion-montevideo-destaca-avance-uruguay-uso-inteligencia-artificial"
   },
+  "ENDAT": {
+   "apa": "Agesic. (2024a). *Estrategia Nacional de Datos del Uruguay 2030*.",
+   "url": "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/comunicacion/publicaciones/estrategia-nacional-datos-del-uruguay-2030/principios-rectores"
+  },
+  "UKDQ": {
+   "apa": "Government Data Quality Hub. (2020). *The Government Data Quality Framework*. GOV.UK.",
+   "url": "https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework"
+  },
+  "IBM-RDB": {
+   "apa": "IBM. (s. f.-b). *What is a relational database?* Consultado el 1 de diciembre de 2026.",
+   "url": "https://www.ibm.com/think/topics/relational-databases"
+  },
+  "IBM-DW": {
+   "apa": "IBM. (s. f.-a). *Data warehouses vs. data lakes vs. data lakehouses*. Consultado el 1 de diciembre de 2026.",
+   "url": "https://www.ibm.com/think/topics/data-warehouse-vs-data-lake-vs-data-lakehouse"
+  },
+  "IBM-VDB": {
+   "apa": "IBM. (s. f.-c). *What is a vector database?* Consultado el 1 de diciembre de 2026.",
+   "url": "https://www.ibm.com/think/topics/vector-database"
+  },
+  "ODC": {
+   "apa": "*Carta Internacional de Datos Abiertos*. (2015). Open Data Charter.",
+   "url": "https://opendatacharter.org/wp-content/uploads/2025/09/Carta_Internacional_de_Datos_Abiertos2015.pdf"
+  },
+  "D54": {
+   "apa": "Decreto N.º 54/017. Reglamentación del art. 82 de la Ley 19.355 fijando las directrices técnicas para la publicación de datos abiertos. (2017, 20 de febrero). Texto actualizado en IMPO.",
+   "url": "https://www.impo.com.uy/bases/decretos/54-2017"
+  },
+  "CAT": {
+   "apa": "Agesic. (2026a, 10 de marzo). *El Catálogo Nacional de Datos Abiertos superó los 2.600 conjuntos publicados*.",
+   "url": "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/comunicacion/noticias/catalogo-nacional-datos-abiertos-supero-2600-conjuntos-publicados"
+  },
+  "IMP": {
+   "apa": "Brogan, C. (2019, 23 de julio). *Anonymising personal data \"not enough to protect privacy\", shows new study*. Imperial College London. Sobre Rocher, L., Hendrickx, J. M. y de Montjoye, Y.-A. (2019), *Nature Communications*.",
+   "url": "https://www.imperial.ac.uk/news/192112/anonymising-personal-data-enough-protect-privacy/"
+  },
+  "EIF": {
+   "apa": "Interoperable Europe. (s. f.). *3. Interoperability layers* [Marco Europeo de Interoperabilidad]. Comisión Europea. Consultado el 1 de diciembre de 2026.",
+   "url": "https://interoperable-europe.ec.europa.eu/collection/nifo-national-interoperability-framework-observatory/3-interoperability-layers"
+  },
+  "D178": {
+   "apa": "Decreto N.º 178/013. Reglamentación de los arts. 157 a 160 de la Ley 18.719 sobre intercambio de información entre entidades públicas. (2013). Texto actualizado en IMPO.",
+   "url": "https://www.impo.com.uy/bases/decretos/178-2013"
+  },
+  "PDI": {
+   "apa": "Agesic. (s. f.-b). *¿Qué es la Plataforma de Interoperabilidad?* Consultado el 1 de diciembre de 2026.",
+   "url": "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/que-es-la-plataforma-de-interoperabilidad"
+  },
+  "UKSA": {
+   "apa": "UK Statistics Authority. (2022, 19 de octubre). *Ethical considerations relating to the creation and use of synthetic data*.",
+   "url": "https://uksa.statisticsauthority.gov.uk/publication/ethical-considerations-relating-to-the-creation-and-use-of-synthetic-data/pages/5"
+  },
   "AG-PH": {
-   "apa": "Agesic. (2026, 25 de marzo). *¿Qué es el phishing y cómo prevenirlo?* Seguro te Conectás.",
+   "apa": "Agesic. (2026b, 25 de marzo). *¿Qué es el phishing y cómo prevenirlo?* Seguro te Conectás.",
    "url": "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/comunicacion/publicaciones/es-ataque-phishing"
   },
   "IC3": {
