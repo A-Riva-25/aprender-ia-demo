@@ -42,7 +42,7 @@ h1,h2,h3{text-wrap:balance}
 .tab:hover{background:var(--p-tinte);color:var(--text)}
 .tab[aria-current="page"]{background:var(--p);color:var(--bg)}
 .tab .cuenta{background:var(--amarillo);color:var(--text);border-radius:999px;padding:0 7px;font-size:14px;font-weight:700}
-@media (max-width:700px){.tabs{margin-left:0;width:100%;order:3}.tab{flex:1 0 auto;justify-content:center;padding:0 8px}.tab .n{display:none}.brand img{height:38px}.brand .nombre{font-size:24px}}
+@media (max-width:700px){.tabs{margin-left:0;width:100%;order:3}.tabs{gap:2px}.tab{flex:1 0 auto;justify-content:center;padding:0 6px;font-size:16px}.tab .n{display:none}.brand img{height:38px}.brand .nombre{font-size:24px}}
 
 /* Tipografía */
 .kicker{font-family:var(--cond);font-size:15px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--p);margin:0 0 10px}
@@ -87,8 +87,9 @@ mark.txt{background:linear-gradient(to bottom,transparent 30%,var(--amarillo) 30
 @media (max-width:520px){.accion{grid-template-columns:1fr}.accion .art{width:80px}}
 .grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.gridmods{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px}
-.gridauto{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.gridmods{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(290px,100%),1fr));gap:16px}
+.gridauto{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:16px}
+@media (max-width:380px){.tab{padding:0 4px;font-size:14.5px}.tab .cuenta{padding:0 5px;font-size:12px}}
 @media (max-width:760px){.grid2,.grid3{grid-template-columns:1fr}}
 section{padding:28px 0}
 .modcard{display:grid;grid-template-columns:110px 1fr;gap:18px;align-items:start;text-decoration:none;color:var(--text)}
@@ -230,6 +231,7 @@ select.respuesta:focus,input.respuesta:focus{border-color:var(--p);outline:none}
 .bib-uso{display:inline-flex;align-items:center;min-height:32px;padding:0 10px;border:1.5px solid var(--p);border-radius:999px;font-family:var(--cond);font-weight:600;font-size:15px;color:var(--p);text-decoration:none}
 .bib-uso:hover{background:var(--p);color:var(--bg)}
 @media (max-width:640px){.bib-filtros{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:340px){.tabs{padding:3px}.tab{padding:0 3px;font-size:13.5px}.modcard{grid-template-columns:72px minmax(0,1fr);gap:12px}.modcard .art{padding:8px}}
 </style>
 </head>
 <body>
@@ -279,6 +281,7 @@ select.respuesta:focus,input.respuesta:focus{border-color:var(--p);outline:none}
       <a class="tab" href="#/ruta" data-tab="ruta"><span class="n">2</span>Ruta</a>
       <a class="tab" href="#/repaso" data-tab="repaso"><span class="n">3</span>Repaso <span class="cuenta" id="cuenta-repaso" hidden></span></a>
       <a class="tab" href="#/progreso" data-tab="progreso"><span class="n">4</span>Progreso</a>
+      <a class="tab" href="#/fuentes" data-tab="fuentes"><span class="n">5</span>Fuentes</a>
     </nav>
   </div>
 </header>
