@@ -135,7 +135,7 @@
     var p = (location.hash || "#/").slice(2).split("/");
     if (!S.ruta && p[0] !== "bienvenida") return ir("#/bienvenida");
     semanaActual();
-    var v = { "bienvenida": vBienvenida, "inicio": vInicio, "ruta": vRuta, "modulo": vModulo, "leccion": vLeccion, "repaso": vRepaso, "mision": vMision, "progreso": vProgreso }[p[0]] || vInicio;
+    var v = { "bienvenida": vBienvenida, "inicio": vInicio, "ruta": vRuta, "modulo": vModulo, "leccion": vLeccion, "repaso": vRepaso, "mision": vMision, "progreso": vProgreso, "fuentes": vFuentes }[p[0]] || vInicio;
     var tab = { modulo: "ruta", leccion: "ruta", mision: "ruta" }[p[0]] || p[0] || "inicio";
     var arg = decodeURIComponent(p[1] || "");
     tema(p[0] === "modulo" ? C.modulos.filter(function (m) { return m.id === arg; })[0] : p[0] === "leccion" ? moduloDe(arg) : p[0] === "mision" ? moduloDeMision(arg) : null);
@@ -151,7 +151,7 @@
     if (!refs.length) return "";
     refs.sort(function (a, b) { return a.apa.localeCompare(b.apa, "es"); });
     return '<details class="fuentes"><summary>' + esc(titulo || "Fuentes de esta lección") + ico("mas") + '</summary><ul>' +
-      refs.map(function (r) { return '<li>' + md(r.apa) + ' <a href="' + esc(r.url) + '" target="_blank" rel="noopener">Ver fuente' + ico("flecha") + "</a></li>"; }).join("") + "</ul></details>";
+      refs.map(function (r) { return '<li>' + md(r.apa) + ' <a href="' + esc(r.url) + '" target="_blank" rel="noopener">Ver fuente' + ico("flecha") + "</a></li>"; }).join("") + '</ul><p class="small"><a href="#/fuentes">Ver toda la bibliografía' + ico("flecha") + "</a></p></details>";
   }
 
   /* ---------- Vistas ---------- */
@@ -240,7 +240,7 @@
       return html;
     }).join("");
     $app.innerHTML = '<div class="hero"><div><p class="kicker">Módulo ' + m.id + "</p><h1" + (Math.max.apply(null, m.titulo.split(" ").map(function (w) { return w.length; })) > 12 ? ' class="largo"' : "") + ">" + esc(m.titulo) + '</h1><p class="lead">' + esc(m.bajada) + "</p></div>" + img(m.ilus, "ilu") + "</div>" +
-      leyenda() + '<ol class="lista">' + filas + '</ol><p style="margin-top:20px"><a class="link" href="#/ruta">' + ico("volver") + "Volver a la ruta</a></p>";
+      leyenda() + '<ol class="lista">' + filas + '</ol><p style="margin-top:20px"><a class="link" href="#/ruta">' + ico("volver") + "Volver a la ruta</a> · <a class=\"link\" href=\"#/fuentes/" + m.id + "\">Fuentes de este módulo" + ico("flecha") + "</a></p>";
   }
 
   /* ---------- Preguntas (lección y repaso) ---------- */
@@ -570,6 +570,46 @@
   }
 
   /* ---------- Progreso ---------- */
+  /* ---------- Bibliografía ---------- */
+  function vFuentes(filtroMod) {
+    var R = C.referencias, codigos = Object.keys(R);
+    var tipos = []; codigos.forEach(function (c) { if (tipos.indexOf(R[c].tipo) < 0) tipos.push(R[c].tipo); });
+    var ORDEN = ["Estado uruguayo", "Normativa y sentencias", "Gobiernos y organismos internacionales", "Investigación y libros", "Sociedad civil y estándares", "Empresas", "Medios"];
+    tipos.sort(function (a, b) { return ORDEN.indexOf(a) - ORDEN.indexOf(b); });
+    var st = { q: "", tipo: "", mod: C.modulos.some(function (m) { return m.id === filtroMod; }) ? filtroMod : "" };
+    function modDeUso(u) { return C.lecciones[u] ? moduloDe(u) : moduloDeMision(u); }
+    function etiquetaUso(u) { return C.lecciones[u] ? u : "Misión " + modDeUso(u).id; }
+    function enlaceUso(u) { return (C.lecciones[u] ? "#/leccion/" : "#/mision/") + u; }
+    function sinTildes(s) { return s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase(); }
+    $app.innerHTML = '<div class="hero"><div><p class="kicker">Bibliografía</p><h1>Las <mark>fuentes</mark></h1><p class="lead">Todo lo que citan las lecciones y las misiones, con su referencia en formato APA y el enlace oficial. Las fuentes de empresas y de medios están señaladas: leelas sabiendo quién habla.</p></div>' + img("telescopio", "ilu") + "</div>" +
+      '<div class="bib-filtros"><label class="bib-campo"><span class="h3">Buscar</span><input id="bib-q" class="respuesta" type="search" autocomplete="off" placeholder="Autor, título u organismo"></label>' +
+      '<label class="bib-campo"><span class="h3">Módulo</span><select id="bib-mod" class="respuesta"><option value="">Todos los módulos</option>' + C.modulos.map(function (m) { return '<option value="' + m.id + '"' + (st.mod === m.id ? " selected" : "") + ">" + m.id + " · " + esc(m.titulo) + "</option>"; }).join("") + "</select></label></div>" +
+      '<div class="btn-row bib-tipos" role="group" aria-label="Tipo de fuente"><button type="button" class="pill" data-t="" aria-pressed="true">Todas</button>' + tipos.map(function (t) { return '<button type="button" class="pill" data-t="' + esc(t) + '" aria-pressed="false">' + esc(t) + "</button>"; }).join("") + "</div>" +
+      '<p class="small muted" id="bib-cuenta" role="status" aria-live="polite"></p><ul class="bib-lista" id="bib-lista"></ul>';
+    function pintarLista() {
+      var q = sinTildes(st.q.trim());
+      var lista = codigos.filter(function (c) {
+        var r = R[c];
+        if (st.tipo && r.tipo !== st.tipo) return false;
+        if (st.mod && !r.usos.some(function (u) { var m = modDeUso(u); return m && m.id === st.mod; })) return false;
+        return !q || sinTildes(r.apa + " " + r.corta + " " + r.tipo).indexOf(q) >= 0;
+      }).sort(function (a, b) { return R[a].apa.localeCompare(R[b].apa, "es"); });
+      document.getElementById("bib-cuenta").textContent = lista.length + (lista.length === 1 ? " fuente" : " fuentes");
+      document.getElementById("bib-lista").innerHTML = lista.length ? lista.map(function (c) {
+        var r = R[c];
+        return '<li class="card bib-item"><span class="bib-tipo">' + esc(r.tipo) + '</span><p class="bib-apa">' + md(r.apa) + "</p>" +
+          '<div class="bib-pie"><a class="link" href="' + esc(r.url) + '" target="_blank" rel="noopener">Ver fuente' + ico("flecha") + '</a><span class="small muted">Se usa en:</span><span class="bib-usos">' +
+          r.usos.map(function (u) { return '<a class="bib-uso" style="' + varsModulo(modDeUso(u)) + '" href="' + enlaceUso(u) + '">' + esc(etiquetaUso(u)) + "</a>"; }).join("") + "</span></div></li>";
+      }).join("") : '<li class="small">No hay fuentes con esos filtros. Probá con otra palabra o elegí "Todas".</li>';
+    }
+    document.getElementById("bib-q").oninput = function (e) { st.q = e.target.value; pintarLista(); };
+    document.getElementById("bib-mod").onchange = function (e) { st.mod = e.target.value; pintarLista(); };
+    $app.querySelectorAll(".bib-tipos .pill").forEach(function (b) {
+      b.onclick = function () { st.tipo = b.dataset.t; $app.querySelectorAll(".bib-tipos .pill").forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); }); pintarLista(); };
+    });
+    pintarLista();
+  }
+
   function vProgreso() {
     var cajas = [0, 0, 0, 0, 0]; Object.keys(S.items).forEach(function (k) { if (buscarItem(k)) cajas[S.items[k].caja]++; });
     var totalItems = C.modulos.reduce(function (a, m) { return a + m.lecciones.reduce(function (b, l) { return b + preguntasDe(l).length; }, 0); }, 0);

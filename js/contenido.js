@@ -12331,375 +12331,1033 @@ window.CONTENIDO = {
  "referencias": {
   "ASO": {
    "apa": "Narayanan, A. y Kapoor, S. (2024). *AI snake oil: What artificial intelligence can do, what it can't, and how to tell the difference*. Princeton University Press.",
-   "url": "https://press.princeton.edu/books/hardcover/9780691249131/ai-snake-oil"
+   "url": "https://press.princeton.edu/books/hardcover/9780691249131/ai-snake-oil",
+   "corta": "Narayanan y Kapoor, 2024",
+   "tipo": "Investigación y libros",
+   "usos": [
+    "M1.1a",
+    "M1.1b",
+    "M1.2a",
+    "M1.2b",
+    "M1.3b",
+    "M1.4b",
+    "M1.5a",
+    "M1.5b",
+    "M1.5c",
+    "M2.3a",
+    "M2.3c",
+    "M3.1a",
+    "M3.2b",
+    "M3.6b",
+    "M4.1c",
+    "M1-mision",
+    "M3-mision"
+   ]
   },
   "ENIA": {
    "apa": "Agesic. (2024d). *Estrategia Nacional de Inteligencia Artificial del Uruguay 2024–2030*.",
-   "url": "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/comunicacion/publicaciones/estrategia-nacional-inteligencia-artificial-uruguay-2024-2030"
+   "url": "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/comunicacion/publicaciones/estrategia-nacional-inteligencia-artificial-uruguay-2024-2030",
+   "corta": "Agesic, 2024d",
+   "tipo": "Estado uruguayo",
+   "usos": [
+    "M1.1a",
+    "M1.1b",
+    "M1.2b",
+    "M1.4b",
+    "M1.5c",
+    "M2.6a",
+    "M3.1a",
+    "M3.2a",
+    "M3.3a",
+    "M3.4a",
+    "M3.5a",
+    "M3.5b",
+    "M3.6a",
+    "M5.1a",
+    "M5.5a",
+    "M5.6a",
+    "M6.3a",
+    "M6.6b",
+    "M1-mision",
+    "M3-mision"
+   ]
   },
   "OCDE": {
    "apa": "OCDE. (2024). *Recommendation of the Council on Artificial Intelligence* (OECD/LEGAL/0449).",
-   "url": "https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0449"
+   "url": "https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0449",
+   "corta": "OCDE, 2024",
+   "tipo": "Gobiernos y organismos internacionales",
+   "usos": [
+    "M1.1a",
+    "M1.5c",
+    "M2.6a",
+    "M3.1a",
+    "M3.3a",
+    "M3.3b",
+    "M3.5a",
+    "M6.1a",
+    "M3-mision"
+   ]
   },
   "TUR": {
    "apa": "Turing, A. M. (1950). Computing machinery and intelligence. *Mind*, *59*(236), 433–460.",
-   "url": "https://doi.org/10.1093/mind/LIX.236.433"
+   "url": "https://doi.org/10.1093/mind/LIX.236.433",
+   "corta": "Turing, 1950",
+   "tipo": "Investigación y libros",
+   "usos": [
+    "M1.1b"
+   ]
   },
   "DART": {
    "apa": "Dartmouth College. (s. f.). *Artificial intelligence (AI) coined at Dartmouth*. Consultado el 30 de noviembre de 2026.",
-   "url": "https://home.dartmouth.edu/about/artificial-intelligence-ai-coined-dartmouth"
+   "url": "https://home.dartmouth.edu/about/artificial-intelligence-ai-coined-dartmouth",
+   "corta": "Dartmouth College, s. f.",
+   "tipo": "Investigación y libros",
+   "usos": [
+    "M1.1b"
+   ]
   },
   "AI100": {
    "apa": "One Hundred Year Study on Artificial Intelligence. (2016). *Artificial intelligence and life in 2030* (Apéndice I: A short history of AI). Stanford University.",
-   "url": "https://ai100.stanford.edu/2016-report/appendix-i-short-history-ai"
+   "url": "https://ai100.stanford.edu/2016-report/appendix-i-short-history-ai",
+   "corta": "One Hundred Year Study on AI, 2016",
+   "tipo": "Investigación y libros",
+   "usos": [
+    "M1.1b"
+   ]
   },
   "PRI": {
    "apa": "Prince, S. J. D. (2023). *Understanding deep learning*. MIT Press.",
-   "url": "https://udlbook.com"
+   "url": "https://udlbook.com",
+   "corta": "Prince, 2023",
+   "tipo": "Investigación y libros",
+   "usos": [
+    "M1.1b",
+    "M1.2a",
+    "M1.2b",
+    "M1.3a",
+    "M1.3b",
+    "M1.4a",
+    "M1.5a",
+    "M1.5b",
+    "M2.3a",
+    "M1-mision"
+   ]
   },
   "VAS": {
    "apa": "Vaswani, A., Shazeer, N., Parmar, N., Uszkoreit, J., Jones, L., Gomez, A. N., Kaiser, Ł. y Polosukhin, I. (2017). *Attention is all you need*. arXiv.",
-   "url": "https://arxiv.org/abs/1706.03762"
+   "url": "https://arxiv.org/abs/1706.03762",
+   "corta": "Vaswani et al., 2017",
+   "tipo": "Investigación y libros",
+   "usos": [
+    "M1.1b"
+   ]
   },
   "OCDE-AG": {
    "apa": "Rendtorff-Smith, S., Corruble, V., Rossi, F., Aranda, L. y Sugimoto, K. (2026, 3 de marzo). *Can we create a clear understanding of what agentic AI is and does?* OECD.AI.",
-   "url": "https://oecd.ai/en/wonk/what-agentic-ai-is-and-does"
+   "url": "https://oecd.ai/en/wonk/what-agentic-ai-is-and-does",
+   "corta": "Rendtorff-Smith et al., 2026",
+   "tipo": "Gobiernos y organismos internacionales",
+   "usos": [
+    "M1.3b"
+   ]
   },
   "OBS": {
    "apa": "Agesic. (s. f.-a). *Inteligencia artificial en el Estado: casos de uso*. Consultado el 30 de noviembre de 2026.",
-   "url": "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/casos-de-uso-inteligencia-artificial"
+   "url": "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/casos-de-uso-inteligencia-artificial",
+   "corta": "Agesic, s. f.-a",
+   "tipo": "Estado uruguayo",
+   "usos": [
+    "M1.4b",
+    "M8.5a"
+   ]
   },
   "MOL": {
    "apa": "Mollick, E. (2024). *Co-intelligence: Living and working with AI*. Portfolio.",
-   "url": "https://www.penguinrandomhouse.com/books/741805/co-intelligence-by-ethan-mollick"
+   "url": "https://www.penguinrandomhouse.com/books/741805/co-intelligence-by-ethan-mollick",
+   "corta": "Mollick, 2024",
+   "tipo": "Investigación y libros",
+   "usos": [
+    "M2.1a",
+    "M2.1b",
+    "M2.2a",
+    "M2.2b",
+    "M2.3a",
+    "M2.3c",
+    "M2.4b",
+    "M2.5a",
+    "M2.5b",
+    "M3.2a",
+    "M3.6a",
+    "M4.1a",
+    "M4.1c",
+    "M4.6a",
+    "M3-mision"
+   ]
   },
   "ANTH-CTX": {
    "apa": "Anthropic. (s. f.-a). *Context windows* [Documentación]. Consultado el 30 de noviembre de 2026.",
-   "url": "https://platform.claude.com/docs/en/build-with-claude/context-windows"
+   "url": "https://platform.claude.com/docs/en/build-with-claude/context-windows",
+   "corta": "Anthropic, s. f.-a",
+   "tipo": "Empresas",
+   "usos": [
+    "M2.1b"
+   ]
   },
   "GUIA-CP": {
    "apa": "Asociación Española para el Estudio, Promoción y Desarrollo del Marco de Competencias Profesionales en Contratación Pública. (2024). *Guía práctica para el uso de la IA generativa por empleados públicos*. Universidad Carlos III de Madrid.",
-   "url": "https://www.uc3m.es/uc3m/media/uc3m/doc/archivo/doc_guia_uso_ia-generativa_empleados_publicos/guia-ia-generativa-empleados-publicos.pdf"
+   "url": "https://www.uc3m.es/uc3m/media/uc3m/doc/archivo/doc_guia_uso_ia-generativa_empleados_publicos/guia-ia-generativa-empleados-publicos.pdf",
+   "corta": "Asociación Española… Contratación Pública, 2024",
+   "tipo": "Sociedad civil y estándares",
+   "usos": [
+    "M2.1b",
+    "M2.2a",
+    "M2.2b",
+    "M2.3a",
+    "M2.3b",
+    "M2.3c",
+    "M2.4a",
+    "M2.4b",
+    "M2.5b",
+    "M2.6a",
+    "M3.6b",
+    "M2-mision"
+   ]
   },
   "UKPB": {
    "apa": "Government Digital Service. (2025). *Artificial intelligence playbook for the UK Government*. GOV.UK.",
-   "url": "https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government/artificial-intelligence-playbook-for-the-uk-government-html"
+   "url": "https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government/artificial-intelligence-playbook-for-the-uk-government-html",
+   "corta": "Government Digital Service, 2025",
+   "tipo": "Gobiernos y organismos internacionales",
+   "usos": [
+    "M2.1b",
+    "M2.3c",
+    "M2.4b",
+    "M2.5b",
+    "M2.6a",
+    "M3.1a",
+    "M3.3b",
+    "M2-mision"
+   ]
   },
   "ANTH": {
    "apa": "Anthropic. (s. f.-c). *Prompting best practices* [Documentación]. Consultado el 30 de noviembre de 2026.",
-   "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices"
+   "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+   "corta": "Anthropic, s. f.-c",
+   "tipo": "Empresas",
+   "usos": [
+    "M2.2a"
+   ]
   },
   "KAL": {
    "apa": "Kalai, A. T., Nachum, O., Vempala, S. S. y Zhang, E. (2025). *Why language models hallucinate*. arXiv.",
-   "url": "https://arxiv.org/abs/2509.04664"
+   "url": "https://arxiv.org/abs/2509.04664",
+   "corta": "Kalai et al., 2025",
+   "tipo": "Investigación y libros",
+   "usos": [
+    "M2.3a"
+   ]
   },
   "WIN": {
    "apa": "Wineburg, S. y McGrew, S. (2017). *Lateral reading: Reading less and learning more when evaluating digital information* (Documento de trabajo n.º 2017.A1). Stanford History Education Group.",
-   "url": "https://ssrn.com/abstract=3048994"
+   "url": "https://ssrn.com/abstract=3048994",
+   "corta": "Wineburg y McGrew, 2017",
+   "tipo": "Investigación y libros",
+   "usos": [
+    "M2.3b"
+   ]
   },
   "LEY": {
    "apa": "Ley N.º 18.331. Ley de protección de datos personales. (2008, 11 de agosto). Texto actualizado en IMPO.",
-   "url": "https://www.impo.com.uy/bases/leyes/18331-2008"
+   "url": "https://www.impo.com.uy/bases/leyes/18331-2008",
+   "corta": "Ley N.º 18.331, 2008",
+   "tipo": "Normativa y sentencias",
+   "usos": [
+    "M2.4a",
+    "M3.3b",
+    "M3.4a",
+    "M4.4b",
+    "M5.2c",
+    "M6.3a",
+    "M2-mision",
+    "M3-mision"
+   ]
   },
   "USCO": {
    "apa": "U.S. Copyright Office. (2025). *Copyright and artificial intelligence, Part 2: Copyrightability*.",
-   "url": "https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-2-Copyrightability-Report.pdf"
+   "url": "https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-2-Copyrightability-Report.pdf",
+   "corta": "U.S. Copyright Office, 2025",
+   "tipo": "Gobiernos y organismos internacionales",
+   "usos": [
+    "M2.6a"
+   ]
   },
   "AMN": {
    "apa": "Amnistía Internacional. (2021). *Xenophobic machines: Discrimination through unregulated use of algorithms in the Dutch childcare benefits scandal* (EUR 35/4686/2021).",
-   "url": "https://www.amnesty.org/en/documents/eur35/4686/2021/en/"
+   "url": "https://www.amnesty.org/en/documents/eur35/4686/2021/en/",
+   "corta": "Amnistía Internacional, 2021",
+   "tipo": "Sociedad civil y estándares",
+   "usos": [
+    "M3.1b",
+    "M3.3b",
+    "M3-mision"
+   ]
   },
   "ROBO": {
    "apa": "Australian Prudential Regulation Authority. (2024). *Robodebt Royal Commission: Overview of final report*.",
-   "url": "https://www.apra.gov.au/sites/default/files/2024-02/Robodebt%20Royal%20Commision%20-%20Overview%20of%20Final%20Report.pdf"
+   "url": "https://www.apra.gov.au/sites/default/files/2024-02/Robodebt%20Royal%20Commision%20-%20Overview%20of%20Final%20Report.pdf",
+   "corta": "Australian Prudential Regulation Authority, 2024",
+   "tipo": "Gobiernos y organismos internacionales",
+   "usos": [
+    "M3.1b",
+    "M3.3b",
+    "M3-mision"
+   ]
   },
   "OFQ": {
    "apa": "Tes. (2020, 17 de agosto). In full: Ofqual's A-level and GCSE U-turn statement. *Tes*.",
-   "url": "https://tes.com/news/full-ofquals-level-and-gcse-u-turn-statement"
+   "url": "https://tes.com/news/full-ofquals-level-and-gcse-u-turn-statement",
+   "corta": "Tes, 2020",
+   "tipo": "Medios",
+   "usos": [
+    "M3.1b",
+    "M3-mision"
+   ]
   },
   "SYRI": {
    "apa": "Rechtbank Den Haag. (2020, 5 de febrero). *Sentencia C-09-550982-HA ZA 18-388* (ECLI:NL:RBDHA:2020:1878) [Versión en inglés].",
-   "url": "https://biodiritto.org/ocmultibinary/download/4589/53571/1/ee2ce5d6e636f8e1bf4a1295d9c47e86/file/ECLI_NL_RBDHA_2020_1878.pdf"
+   "url": "https://biodiritto.org/ocmultibinary/download/4589/53571/1/ee2ce5d6e636f8e1bf4a1295d9c47e86/file/ECLI_NL_RBDHA_2020_1878.pdf",
+   "corta": "Rechtbank Den Haag, 2020",
+   "tipo": "Normativa y sentencias",
+   "usos": [
+    "M3.1b",
+    "M3.3a",
+    "M3.4a",
+    "M3-mision"
+   ]
   },
   "FAIR": {
    "apa": "Barocas, S., Hardt, M. y Narayanan, A. (2023). *Fairness and machine learning: Limitations and opportunities*. MIT Press.",
-   "url": "https://fairmlbook.org/"
+   "url": "https://fairmlbook.org/",
+   "corta": "Barocas et al., 2023",
+   "tipo": "Investigación y libros",
+   "usos": [
+    "M3.2a",
+    "M3.2b",
+    "M3.2c",
+    "M3.6b",
+    "M4.1c",
+    "M4.6a",
+    "M3-mision"
+   ]
   },
   "UNESCO": {
    "apa": "UNESCO. (2022). *Recommendation on the ethics of artificial intelligence*.",
-   "url": "https://unesdoc.unesco.org/ark:/48223/pf0000381137"
+   "url": "https://unesdoc.unesco.org/ark:/48223/pf0000381137",
+   "corta": "UNESCO, 2022",
+   "tipo": "Gobiernos y organismos internacionales",
+   "usos": [
+    "M3.2c",
+    "M3.4a",
+    "M3.5a",
+    "M3.6b",
+    "M3-mision"
+   ]
   },
   "AGE-TA": {
    "apa": "Agesic y Unidad de Acceso a la Información Pública. (2024). *Recomendaciones sobre transparencia algorítmica*.",
-   "url": "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/comunicacion/publicaciones/recomendaciones-sobre-transparencia-algoritmica"
+   "url": "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/comunicacion/publicaciones/recomendaciones-sobre-transparencia-algoritmica",
+   "corta": "Agesic y UAIP, 2024",
+   "tipo": "Estado uruguayo",
+   "usos": [
+    "M3.3a",
+    "M6.3a",
+    "M6.6a"
+   ]
   },
   "HLEG": {
    "apa": "High-Level Expert Group on Artificial Intelligence. (2019). *Ethics guidelines for trustworthy AI*. Comisión Europea.",
-   "url": "https://digital-strategy.ec.europa.eu/en/library/ethics-guidelines-trustworthy-ai"
+   "url": "https://digital-strategy.ec.europa.eu/en/library/ethics-guidelines-trustworthy-ai",
+   "corta": "Grupo de Expertos de Alto Nivel sobre IA, 2019",
+   "tipo": "Gobiernos y organismos internacionales",
+   "usos": [
+    "M3.5a",
+    "M3.6a",
+    "M3.6b"
+   ]
   },
   "MVD24": {
    "apa": "Presidencia de la República. (2024, 4 de octubre). *Declaración de Montevideo destaca el avance de Uruguay en el uso de inteligencia artificial*.",
-   "url": "https://www.gub.uy/presidencia/comunicacion/noticias/declaracion-montevideo-destaca-avance-uruguay-uso-inteligencia-artificial"
+   "url": "https://www.gub.uy/presidencia/comunicacion/noticias/declaracion-montevideo-destaca-avance-uruguay-uso-inteligencia-artificial",
+   "corta": "Presidencia de la República, 2024",
+   "tipo": "Estado uruguayo",
+   "usos": [
+    "M3.5a"
+   ]
   },
   "ENDAT": {
    "apa": "Agesic. (2024c). *Estrategia Nacional de Datos del Uruguay 2030*.",
-   "url": "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/comunicacion/publicaciones/estrategia-nacional-datos-del-uruguay-2030/principios-rectores"
+   "url": "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/comunicacion/publicaciones/estrategia-nacional-datos-del-uruguay-2030/principios-rectores",
+   "corta": "Agesic, 2024c",
+   "tipo": "Estado uruguayo",
+   "usos": [
+    "M4.1a",
+    "M4.1b",
+    "M4.1c",
+    "M4.2a",
+    "M4.4a",
+    "M4.6a"
+   ]
   },
   "UKDQ": {
    "apa": "Government Data Quality Hub. (2020). *The Government Data Quality Framework*. GOV.UK.",
-   "url": "https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework"
+   "url": "https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework",
+   "corta": "Government Data Quality Hub, 2020",
+   "tipo": "Gobiernos y organismos internacionales",
+   "usos": [
+    "M4.1b",
+    "M4.1c",
+    "M4-mision"
+   ]
   },
   "IBM-RDB": {
    "apa": "IBM. (s. f.-b). *What is a relational database?* Consultado el 1 de diciembre de 2026.",
-   "url": "https://www.ibm.com/think/topics/relational-databases"
+   "url": "https://www.ibm.com/think/topics/relational-databases",
+   "corta": "IBM, s. f.-b",
+   "tipo": "Empresas",
+   "usos": [
+    "M4.3a"
+   ]
   },
   "IBM-DW": {
    "apa": "IBM. (s. f.-a). *Data warehouses vs. data lakes vs. data lakehouses*. Consultado el 1 de diciembre de 2026.",
-   "url": "https://www.ibm.com/think/topics/data-warehouse-vs-data-lake-vs-data-lakehouse"
+   "url": "https://www.ibm.com/think/topics/data-warehouse-vs-data-lake-vs-data-lakehouse",
+   "corta": "IBM, s. f.-a",
+   "tipo": "Empresas",
+   "usos": [
+    "M4.3a"
+   ]
   },
   "IBM-VDB": {
    "apa": "IBM. (s. f.-c). *What is a vector database?* Consultado el 1 de diciembre de 2026.",
-   "url": "https://www.ibm.com/think/topics/vector-database"
+   "url": "https://www.ibm.com/think/topics/vector-database",
+   "corta": "IBM, s. f.-c",
+   "tipo": "Empresas",
+   "usos": [
+    "M4.3b"
+   ]
   },
   "ODC": {
    "apa": "*Carta Internacional de Datos Abiertos*. (2015). Open Data Charter.",
-   "url": "https://opendatacharter.org/wp-content/uploads/2025/09/Carta_Internacional_de_Datos_Abiertos2015.pdf"
+   "url": "https://opendatacharter.org/wp-content/uploads/2025/09/Carta_Internacional_de_Datos_Abiertos2015.pdf",
+   "corta": "Carta Internacional de Datos Abiertos, 2015",
+   "tipo": "Sociedad civil y estándares",
+   "usos": [
+    "M4.4a"
+   ]
   },
   "D54": {
    "apa": "Decreto N.º 54/017. Reglamentación del art. 82 de la Ley 19.355 fijando las directrices técnicas para la publicación de datos abiertos. (2017, 20 de febrero). Texto actualizado en IMPO.",
-   "url": "https://www.impo.com.uy/bases/decretos/54-2017"
+   "url": "https://www.impo.com.uy/bases/decretos/54-2017",
+   "corta": "Decreto N.º 54/017, 2017",
+   "tipo": "Normativa y sentencias",
+   "usos": [
+    "M4.4a",
+    "M4.4b"
+   ]
   },
   "CAT": {
    "apa": "Agesic. (2026a, 10 de marzo). *El Catálogo Nacional de Datos Abiertos superó los 2.600 conjuntos publicados*.",
-   "url": "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/comunicacion/noticias/catalogo-nacional-datos-abiertos-supero-2600-conjuntos-publicados"
+   "url": "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/comunicacion/noticias/catalogo-nacional-datos-abiertos-supero-2600-conjuntos-publicados",
+   "corta": "Agesic, 2026a",
+   "tipo": "Estado uruguayo",
+   "usos": [
+    "M4.4a"
+   ]
   },
   "IMP": {
    "apa": "Brogan, C. (2019, 23 de julio). *Anonymising personal data \"not enough to protect privacy\", shows new study*. Imperial College London. Sobre Rocher, L., Hendrickx, J. M. y de Montjoye, Y.-A. (2019), *Nature Communications*.",
-   "url": "https://www.imperial.ac.uk/news/192112/anonymising-personal-data-enough-protect-privacy/"
+   "url": "https://www.imperial.ac.uk/news/192112/anonymising-personal-data-enough-protect-privacy/",
+   "corta": "Brogan, 2019",
+   "tipo": "Investigación y libros",
+   "usos": [
+    "M4.4b"
+   ]
   },
   "EIF": {
    "apa": "Interoperable Europe. (s. f.). *3. Interoperability layers* [Marco Europeo de Interoperabilidad]. Comisión Europea. Consultado el 1 de diciembre de 2026.",
-   "url": "https://interoperable-europe.ec.europa.eu/collection/nifo-national-interoperability-framework-observatory/3-interoperability-layers"
+   "url": "https://interoperable-europe.ec.europa.eu/collection/nifo-national-interoperability-framework-observatory/3-interoperability-layers",
+   "corta": "Interoperable Europe, s. f.",
+   "tipo": "Gobiernos y organismos internacionales",
+   "usos": [
+    "M4.5a"
+   ]
   },
   "D178": {
    "apa": "Decreto N.º 178/013. Reglamentación de los arts. 157 a 160 de la Ley 18.719 sobre intercambio de información entre entidades públicas. (2013). Texto actualizado en IMPO.",
-   "url": "https://www.impo.com.uy/bases/decretos/178-2013"
+   "url": "https://www.impo.com.uy/bases/decretos/178-2013",
+   "corta": "Decreto N.º 178/013, 2013",
+   "tipo": "Normativa y sentencias",
+   "usos": [
+    "M4.5b"
+   ]
   },
   "PDI": {
    "apa": "Agesic. (s. f.-b). *¿Qué es la Plataforma de Interoperabilidad?* Consultado el 1 de diciembre de 2026.",
-   "url": "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/que-es-la-plataforma-de-interoperabilidad"
+   "url": "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/que-es-la-plataforma-de-interoperabilidad",
+   "corta": "Agesic, s. f.-b",
+   "tipo": "Estado uruguayo",
+   "usos": [
+    "M4.5b"
+   ]
   },
   "UKSA": {
    "apa": "UK Statistics Authority. (2022, 19 de octubre). *Ethical considerations relating to the creation and use of synthetic data*.",
-   "url": "https://uksa.statisticsauthority.gov.uk/publication/ethical-considerations-relating-to-the-creation-and-use-of-synthetic-data/pages/5"
+   "url": "https://uksa.statisticsauthority.gov.uk/publication/ethical-considerations-relating-to-the-creation-and-use-of-synthetic-data/pages/5",
+   "corta": "UK Statistics Authority, 2022",
+   "tipo": "Gobiernos y organismos internacionales",
+   "usos": [
+    "M4.6b"
+   ]
   },
   "IEA": {
    "apa": "International Energy Agency. (2025). *Energy and AI*. IEA.",
-   "url": "https://www.iea.org/reports/energy-and-ai"
+   "url": "https://www.iea.org/reports/energy-and-ai",
+   "corta": "International Energy Agency, 2025",
+   "tipo": "Gobiernos y organismos internacionales",
+   "usos": [
+    "M5.1a",
+    "M5.6a",
+    "M5.6b"
+   ]
   },
   "NIST": {
    "apa": "Mell, P. y Grance, T. (2011). *The NIST definition of cloud computing* (Special Publication 800-145). National Institute of Standards and Technology. https://doi.org/10.6028/NIST.SP.800-145",
-   "url": "https://doi.org/10.6028/NIST.SP.800-145"
+   "url": "https://doi.org/10.6028/NIST.SP.800-145",
+   "corta": "Mell y Grance, 2011",
+   "tipo": "Gobiernos y organismos internacionales",
+   "usos": [
+    "M5.2a",
+    "M5.2b",
+    "M5.2c",
+    "M5-mision"
+   ]
   },
   "NUBE": {
    "apa": "Agesic. (2022). *El uso de la Nube en la Administración Pública* (Versión 0.1).",
-   "url": "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/sites/agencia-gobierno-electronico-sociedad-informacion-conocimiento/files/documentos/noticias/El%20uso%20de%20la%20Nube%20en%20la%20Administraci%C3%B3n%20P%C3%BAblica_1.pdf"
+   "url": "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/sites/agencia-gobierno-electronico-sociedad-informacion-conocimiento/files/documentos/noticias/El%20uso%20de%20la%20Nube%20en%20la%20Administraci%C3%B3n%20P%C3%BAblica_1.pdf",
+   "corta": "Agesic, 2022",
+   "tipo": "Estado uruguayo",
+   "usos": [
+    "M5.2a",
+    "M5.2c",
+    "M5.5a",
+    "M5.6c"
+   ]
   },
   "ANTH-PRE": {
    "apa": "Anthropic. (s. f.-b). *Pricing* [Documentación]. Consultado el 1 de diciembre de 2026.",
-   "url": "https://platform.claude.com/docs/en/about-claude/pricing"
+   "url": "https://platform.claude.com/docs/en/about-claude/pricing",
+   "corta": "Anthropic, s. f.-b",
+   "tipo": "Empresas",
+   "usos": [
+    "M5.2b",
+    "M5.4a"
+   ]
   },
   "OSI-FAQ": {
    "apa": "Open Source Initiative. (s. f.). *Answers to frequently asked questions* [Open Source AI Definition]. Consultado el 1 de diciembre de 2026.",
-   "url": "https://opensource.org/ai/faq"
+   "url": "https://opensource.org/ai/faq",
+   "corta": "Open Source Initiative, s. f.",
+   "tipo": "Sociedad civil y estándares",
+   "usos": [
+    "M5.3a"
+   ]
   },
   "OSI": {
    "apa": "Open Source Initiative. (2024). *The Open Source AI Definition – 1.0*.",
-   "url": "https://opensource.org/ai/open-source-ai-definition"
+   "url": "https://opensource.org/ai/open-source-ai-definition",
+   "corta": "Open Source Initiative, 2024",
+   "tipo": "Sociedad civil y estándares",
+   "usos": [
+    "M5.3a"
+   ]
   },
   "OAI-TOK": {
    "apa": "OpenAI. (s. f.). *Understanding and counting tokens* [Centro de ayuda]. Consultado el 1 de diciembre de 2026.",
-   "url": "https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them"
+   "url": "https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them",
+   "corta": "OpenAI, s. f.",
+   "tipo": "Empresas",
+   "usos": [
+    "M5.3b",
+    "M5.4a"
+   ]
   },
   "PET": {
    "apa": "Petrov, A., La Malfa, E., Torr, P. H. S. y Bibi, A. (2023). Language model tokenizers introduce unfairness between languages. En *Advances in Neural Information Processing Systems 36* (NeurIPS 2023).",
-   "url": "https://arxiv.org/abs/2305.15425"
+   "url": "https://arxiv.org/abs/2305.15425",
+   "corta": "Petrov et al., 2023",
+   "tipo": "Investigación y libros",
+   "usos": [
+    "M5.3b"
+   ]
   },
   "LGPT": {
    "apa": "Montevideo Portal. (2026, 14 de febrero). *Latam-GPT, la inteligencia artificial que busca romper prejuicios sobre América Latina* [Nota de AFP].",
-   "url": "https://www.montevideo.com.uy/Ciencia-y-Tecnologia/Latam-GPT-la-inteligencia-artificial-que-busca-romper-prejuicios-sobre-America-Latina-uc953081"
+   "url": "https://www.montevideo.com.uy/Ciencia-y-Tecnologia/Latam-GPT-la-inteligencia-artificial-que-busca-romper-prejuicios-sobre-America-Latina-uc953081",
+   "corta": "Montevideo Portal, 2026",
+   "tipo": "Medios",
+   "usos": [
+    "M5.3b",
+    "M5.5a"
+   ]
   },
   "NUBEP": {
    "apa": "Agesic. (2023, 28 de marzo). *Principios generales de la Nube Pública en el Estado*.",
-   "url": "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/comunicacion/publicaciones/principios-generales-nube-publica-estado"
+   "url": "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/comunicacion/publicaciones/principios-generales-nube-publica-estado",
+   "corta": "Agesic, 2023",
+   "tipo": "Estado uruguayo",
+   "usos": [
+    "M5.4a",
+    "M5.5a"
+   ]
   },
   "IEA-KQ": {
    "apa": "International Energy Agency. (2026). *Key questions on energy and AI* (World Energy Outlook Special Report). IEA.",
-   "url": "https://www.iea.org/reports/key-questions-on-energy-and-ai"
+   "url": "https://www.iea.org/reports/key-questions-on-energy-and-ai",
+   "corta": "International Energy Agency, 2026",
+   "tipo": "Gobiernos y organismos internacionales",
+   "usos": [
+    "M5.6a"
+   ]
   },
   "DS-GREEN": {
    "apa": "Lipstein, H. (2026). *Greening AI in the public sector: An introductory handbook for procurement*. Data & Society; GovAI Coalition.",
-   "url": "https://datasociety.net/library/greening-ai-in-the-public-sector/"
+   "url": "https://datasociety.net/library/greening-ai-in-the-public-sector/",
+   "corta": "Lipstein, 2026",
+   "tipo": "Investigación y libros",
+   "usos": [
+    "M5.6b",
+    "M5.6c",
+    "M8.1a"
+   ]
   },
   "U4E": {
    "apa": "Programa de las Naciones Unidas para el Medio Ambiente. (2025). *Sustainable procurement guidelines for data centres and servers*. United for Efficiency. https://wedocs.unep.org/20.500.11822/47717",
-   "url": "https://wedocs.unep.org/20.500.11822/47717"
+   "url": "https://wedocs.unep.org/20.500.11822/47717",
+   "corta": "Programa de las Naciones Unidas para el Medio Ambiente, 2025",
+   "tipo": "Gobiernos y organismos internacionales",
+   "usos": [
+    "M5.6b",
+    "M5.6c"
+   ]
   },
   "GDSA": {
    "apa": "Kenny, R. (s. f.). *Water use in AI and data centres* [Informe]. Government Digital Sustainability Alliance, Planetary Impact Working Group. Copia en la base de conocimiento del proyecto; el enlace lleva a la página de la alianza.",
-   "url": "https://sustainableict.blog.gov.uk/welcome-to-the-government-digital-sustainability-alliance/"
+   "url": "https://sustainableict.blog.gov.uk/welcome-to-the-government-digital-sustainability-alliance/",
+   "corta": "Kenny, s. f.",
+   "tipo": "Gobiernos y organismos internacionales",
+   "usos": [
+    "M5.6b"
+   ]
   },
   "EUAI": {
    "apa": "Comisión Europea. (2026, 27 de noviembre). *AI Act*. Shaping Europe's digital future.",
-   "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+   "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+   "corta": "Comisión Europea, 2026",
+   "tipo": "Gobiernos y organismos internacionales",
+   "usos": [
+    "M6.1a",
+    "M6.2a",
+    "M6.2b",
+    "M6.4a",
+    "M6-mision"
+   ]
   },
   "L20212": {
    "apa": "Ley N.º 20.212. Aprobación de rendición de cuentas y balance de ejecución presupuestal. Ejercicio 2022. (2023, 6 de noviembre). Artículo 74. IMPO.",
-   "url": "https://www.impo.com.uy/bases/leyes/20212-2023/74"
+   "url": "https://www.impo.com.uy/bases/leyes/20212-2023/74",
+   "corta": "Ley N.º 20.212, 2023",
+   "tipo": "Normativa y sentencias",
+   "usos": [
+    "M6.1a",
+    "M6.3a"
+   ]
   },
   "RMF": {
    "apa": "National Institute of Standards and Technology. (2023). *Artificial intelligence risk management framework (AI RMF 1.0)* (NIST AI 100-1). https://doi.org/10.6028/NIST.AI.100-1",
-   "url": "https://doi.org/10.6028/NIST.AI.100-1"
+   "url": "https://doi.org/10.6028/NIST.AI.100-1",
+   "corta": "National Institute of Standards and Technology, 2023",
+   "tipo": "Gobiernos y organismos internacionales",
+   "usos": [
+    "M6.1a",
+    "M6.4a",
+    "M6.5a",
+    "M8.2a"
+   ]
   },
   "D276": {
    "apa": "Decreto N.º 276/025. Reglamentación de los arts. 74 y 75 de la Ley 20.212, relativos a la promoción de proyectos innovadores, en especial en el área de uso de datos e inteligencia artificial. (2025, 2 de diciembre). IMPO.",
-   "url": "https://www.impo.com.uy/bases/decretos/276-2025"
+   "url": "https://www.impo.com.uy/bases/decretos/276-2025",
+   "corta": "Decreto N.º 276/025, 2025",
+   "tipo": "Normativa y sentencias",
+   "usos": [
+    "M6.1a",
+    "M6.3b",
+    "M8.2b"
+   ]
   },
   "OMNI": {
    "apa": "Comisión Europea. (2025, 19 de noviembre). *Digital omnibus on AI regulation proposal*. Shaping Europe's digital future.",
-   "url": "https://digital-strategy.ec.europa.eu/en/library/digital-omnibus-ai-regulation-proposal"
+   "url": "https://digital-strategy.ec.europa.eu/en/library/digital-omnibus-ai-regulation-proposal",
+   "corta": "Comisión Europea, 2025",
+   "tipo": "Gobiernos y organismos internacionales",
+   "usos": [
+    "M6.2b"
+   ]
   },
   "L18381": {
    "apa": "Ley N.º 18.381. Ley sobre el derecho de acceso a la información pública. (2008, 17 de octubre). Texto actualizado en IMPO.",
-   "url": "https://www.impo.com.uy/bases/leyes/18381-2008"
+   "url": "https://www.impo.com.uy/bases/leyes/18381-2008",
+   "corta": "Ley N.º 18.381, 2008",
+   "tipo": "Normativa y sentencias",
+   "usos": [
+    "M6.3a",
+    "M6.6b"
+   ]
   },
   "HEL": {
    "apa": "City of Helsinki. (s. f.). *AI register*. Consultado el 1 de diciembre de 2026.",
-   "url": "https://www.hel.fi/en/decision-making/information-on-helsinki/design-and-digitalisation/digital-helsinki/ai-in-the-city-of-helsinkis-services/ai-register"
+   "url": "https://www.hel.fi/en/decision-making/information-on-helsinki/design-and-digitalisation/digital-helsinki/ai-in-the-city-of-helsinkis-services/ai-register",
+   "corta": "City of Helsinki, s. f.",
+   "tipo": "Gobiernos y organismos internacionales",
+   "usos": [
+    "M6.6a"
+   ]
   },
   "AMS": {
    "apa": "Het Algoritmeregister. (s. f.). *Gemeente Amsterdam* [Registro de algoritmos]. Consultado el 1 de diciembre de 2026.",
-   "url": "https://algoritmes.overheid.nl/nl/organisatie/gemeente-amsterdam"
+   "url": "https://algoritmes.overheid.nl/nl/organisatie/gemeente-amsterdam",
+   "corta": "Het Algoritmeregister, s. f.",
+   "tipo": "Gobiernos y organismos internacionales",
+   "usos": [
+    "M6.6a"
+   ]
   },
   "ATRS": {
    "apa": "Government Digital Service. (2023). *Algorithmic Transparency Recording Standard hub* [Actualizado el 8 de mayo de 2025]. GOV.UK.",
-   "url": "https://www.gov.uk/government/collections/algorithmic-transparency-recording-standard-hub"
+   "url": "https://www.gov.uk/government/collections/algorithmic-transparency-recording-standard-hub",
+   "corta": "Government Digital Service, 2023",
+   "tipo": "Gobiernos y organismos internacionales",
+   "usos": [
+    "M6.6a"
+   ]
   },
   "GOBLAB": {
    "apa": "GobLab UAI. (s. f.). *Plataforma de Algoritmos Públicos*. Universidad Adolfo Ibáñez. Consultado el 1 de diciembre de 2026.",
-   "url": "https://www.algoritmospublicos.cl/"
+   "url": "https://www.algoritmospublicos.cl/",
+   "corta": "GobLab UAI, s. f.",
+   "tipo": "Investigación y libros",
+   "usos": [
+    "M6.6a"
+   ]
   },
   "AG-PH": {
    "apa": "Agesic. (2026c, 25 de marzo). *¿Qué es el phishing y cómo prevenirlo?* Seguro te Conectás.",
-   "url": "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/comunicacion/publicaciones/es-ataque-phishing"
+   "url": "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/comunicacion/publicaciones/es-ataque-phishing",
+   "corta": "Agesic, 2026c",
+   "tipo": "Estado uruguayo",
+   "usos": [
+    "M7.1a",
+    "M7.1c",
+    "M7.1d",
+    "M2-mision",
+    "M7.1-mision"
+   ]
   },
   "IC3": {
    "apa": "Federal Bureau of Investigation. (2024, 3 de diciembre). *Criminals use generative artificial intelligence to facilitate financial fraud* (Alerta I-120324-PSA). Internet Crime Complaint Center.",
-   "url": "https://www.ic3.gov/psa/2024/psa241203"
+   "url": "https://www.ic3.gov/psa/2024/psa241203",
+   "corta": "FBI, 2024",
+   "tipo": "Gobiernos y organismos internacionales",
+   "usos": [
+    "M7.1a",
+    "M7.1b",
+    "M7.1c",
+    "M7.1-mision"
+   ]
   },
   "MI-DF": {
    "apa": "Ministerio del Interior. (2026a, 23 de octubre). *Deepfake* [Campaña].",
-   "url": "https://www.gub.uy/ministerio-interior/comunicacion/campanas/deepfake"
+   "url": "https://www.gub.uy/ministerio-interior/comunicacion/campanas/deepfake",
+   "corta": "Ministerio del Interior, 2026a",
+   "tipo": "Estado uruguayo",
+   "usos": [
+    "M7.1a",
+    "M7.1c",
+    "M7.1d",
+    "M7.1-mision"
+   ]
   },
   "CERT-WH": {
    "apa": "CERTuy. (2020, 20 de junio). *Whaling: una variedad de phishing*.",
-   "url": "https://www.gub.uy/centro-nacional-respuesta-incidentes-seguridad-informatica/comunicacion/noticias/whaling-variedad-phishing"
+   "url": "https://www.gub.uy/centro-nacional-respuesta-incidentes-seguridad-informatica/comunicacion/noticias/whaling-variedad-phishing",
+   "corta": "CERTuy, 2020",
+   "tipo": "Estado uruguayo",
+   "usos": [
+    "M7.1a"
+   ]
   },
   "VISH": {
    "apa": "Montevideo Portal. (2024b, 26 de enero). Vishing: Ministerio del Interior advierte por tipo de estafa a través de WhatsApp.",
-   "url": "https://www.montevideo.com.uy/Noticias/Vishing-Ministerio-del-Interior-advierte-por-tipo-de-estafa-a-traves-de-WhatsApp-uc877860"
+   "url": "https://www.montevideo.com.uy/Noticias/Vishing-Ministerio-del-Interior-advierte-por-tipo-de-estafa-a-traves-de-WhatsApp-uc877860",
+   "corta": "Montevideo Portal, 2024b",
+   "tipo": "Medios",
+   "usos": [
+    "M7.1a",
+    "M7.1-mision"
+   ]
   },
   "ARUP": {
    "apa": "Prakash, P. (2024, 17 de mayo). A deepfake 'CFO' tricked the British design firm behind the Sydney Opera House in $25 million scam. *Fortune*.",
-   "url": "https://fortune.com/europe/2024/05/17/arup-deepfake-fraud-scam-victim-hong-kong-25-million-cfo/"
+   "url": "https://fortune.com/europe/2024/05/17/arup-deepfake-fraud-scam-victim-hong-kong-25-million-cfo/",
+   "corta": "Prakash, 2024",
+   "tipo": "Medios",
+   "usos": [
+    "M7.1b",
+    "M7.1-mision"
+   ]
   },
   "ORSI": {
    "apa": "Montevideo Portal. (2025, 19 de noviembre). Circula un intento de estafa con \"deepfake\" de Orsi, alertó el Ministerio del Interior.",
-   "url": "https://www.montevideo.com.uy/Noticias/Circula-un-intento-de-estafa-con-deepfake-de-Orsi-alerto-el-Ministerio-del-Interior-uc943776"
+   "url": "https://www.montevideo.com.uy/Noticias/Circula-un-intento-de-estafa-con-deepfake-de-Orsi-alerto-el-Ministerio-del-Interior-uc943776",
+   "corta": "Montevideo Portal, 2025",
+   "tipo": "Medios",
+   "usos": [
+    "M7.1b",
+    "M7.1-mision"
+   ]
   },
   "BCU": {
    "apa": "Montevideo Portal. (2024a, 28 de noviembre). BCU denuncia difusión de video creado con IA que usa imagen de su presidente para estafas.",
-   "url": "https://www.montevideo.com.uy/Noticias/BCU-denuncia-difusion-de-video-creado-con-IA-que-usa-imagen-de-su-presidente-para-estafas-uc907982"
+   "url": "https://www.montevideo.com.uy/Noticias/BCU-denuncia-difusion-de-video-creado-con-IA-que-usa-imagen-de-su-presidente-para-estafas-uc907982",
+   "corta": "Montevideo Portal, 2024a",
+   "tipo": "Medios",
+   "usos": [
+    "M7.1b",
+    "M7.1-mision"
+   ]
   },
   "CARD": {
    "apa": "Montevideo Portal. (2026, 10 de enero). \"Programa inexistente\": alertan por estafa virtual que usa imagen de la ministra Cardona.",
-   "url": "https://www.montevideo.com.uy/Noticias/-Programa-inexistente--alertan-por-estafa-virtual-que-usa-imagen-de-la-ministra-Cardona-uc949249"
+   "url": "https://www.montevideo.com.uy/Noticias/-Programa-inexistente--alertan-por-estafa-virtual-que-usa-imagen-de-la-ministra-Cardona-uc949249",
+   "corta": "Montevideo Portal, 2026",
+   "tipo": "Medios",
+   "usos": [
+    "M7.1b",
+    "M7.1-mision"
+   ]
   },
   "MI-PREV": {
    "apa": "Ministerio del Interior. (2025a, 9 de julio). *Medidas de prevención ante la manipulación de los estafadores*.",
-   "url": "https://www.gub.uy/ministerio-interior/comunicacion/noticias/medidas-prevencion-ante-manipulacion-estafadores"
+   "url": "https://www.gub.uy/ministerio-interior/comunicacion/noticias/medidas-prevencion-ante-manipulacion-estafadores",
+   "corta": "Ministerio del Interior, 2025a",
+   "tipo": "Estado uruguayo",
+   "usos": [
+    "M7.1c",
+    "M7.1d",
+    "M7.1-mision"
+   ]
   },
   "VERIF": {
    "apa": "Ministerio del Interior. (2025b, 10 de septiembre). *Ministerio del Interior lanzó \"Verificá\", un servicio para detectar noticias falsas y prevenir estafas*.",
-   "url": "https://www.gub.uy/ministerio-interior/comunicacion/noticias/ministerio-del-interior-lanzo-verifica-servicio-para-detectar-noticias-falsas"
+   "url": "https://www.gub.uy/ministerio-interior/comunicacion/noticias/ministerio-del-interior-lanzo-verifica-servicio-para-detectar-noticias-falsas",
+   "corta": "Ministerio del Interior, 2025b",
+   "tipo": "Estado uruguayo",
+   "usos": [
+    "M7.1d"
+   ]
   },
   "CERT-C": {
    "apa": "CERTuy. (s. f.). *Contacto*. Consultado el 30 de noviembre de 2026.",
-   "url": "https://www.gub.uy/centro-nacional-respuesta-incidentes-seguridad-informatica/institucional/contacto"
+   "url": "https://www.gub.uy/centro-nacional-respuesta-incidentes-seguridad-informatica/institucional/contacto",
+   "corta": "CERTuy, s. f.",
+   "tipo": "Estado uruguayo",
+   "usos": [
+    "M7.1d"
+   ]
   },
   "CERT": {
    "apa": "CERTuy. (2026, 9 de abril). *¿Cómo reportar un incidente?*",
-   "url": "https://www.gub.uy/centro-nacional-respuesta-incidentes-seguridad-informatica/comunicacion/publicaciones/reportar-incidente"
+   "url": "https://www.gub.uy/centro-nacional-respuesta-incidentes-seguridad-informatica/comunicacion/publicaciones/reportar-incidente",
+   "corta": "CERTuy, 2026",
+   "tipo": "Estado uruguayo",
+   "usos": [
+    "M7.1d",
+    "M7.4a",
+    "M7.1-mision"
+   ]
   },
   "OWASP": {
    "apa": "OWASP Gen AI Security Project. (2025). *OWASP Top 10 for LLM applications 2025*. OWASP Foundation.",
-   "url": "https://genai.owasp.org/llm-top-10/"
+   "url": "https://genai.owasp.org/llm-top-10/",
+   "corta": "OWASP Gen AI Security Project, 2025",
+   "tipo": "Sociedad civil y estándares",
+   "usos": [
+    "M7.2a",
+    "M7.3a",
+    "M7.3b",
+    "M7.3c",
+    "M7.3d",
+    "M7-mision"
+   ]
   },
   "CAR": {
    "apa": "Carlini, N., Tramèr, F., Wallace, E., Jagielski, M., Herbert-Voss, A., Lee, K., Roberts, A., Brown, T., Song, D., Erlingsson, Ú., Oprea, A. y Raffel, C. (2021). Extracting training data from large language models. En *30th USENIX Security Symposium* (pp. 2633–2650). USENIX Association.",
-   "url": "https://www.usenix.org/conference/usenixsecurity21/presentation/carlini-extracting"
+   "url": "https://www.usenix.org/conference/usenixsecurity21/presentation/carlini-extracting",
+   "corta": "Carlini et al., 2021",
+   "tipo": "Investigación y libros",
+   "usos": [
+    "M7.2a",
+    "M7-mision"
+   ]
   },
   "NCSC-SEC": {
    "apa": "National Cyber Security Centre, Cybersecurity and Infrastructure Security Agency et al. (2023). *Guidelines for secure AI system development*.",
-   "url": "https://www.ncsc.gov.uk/collection/guidelines-secure-ai-system-development"
+   "url": "https://www.ncsc.gov.uk/collection/guidelines-secure-ai-system-development",
+   "corta": "National Cyber Security Centre et al., 2023",
+   "tipo": "Gobiernos y organismos internacionales",
+   "usos": [
+    "M7.2a",
+    "M7.3b",
+    "M7.3c",
+    "M7.3d",
+    "M7.5a",
+    "M7.6a",
+    "M8.1a",
+    "M8.2a"
+   ]
   },
   "GRE": {
    "apa": "Greshake, K., Abdelnabi, S., Mishra, S., Endres, C., Holz, T. y Fritz, M. (2023). *Not what you've signed up for: Compromising real-world LLM-integrated applications with indirect prompt injection* (arXiv:2302.12173).",
-   "url": "https://arxiv.org/abs/2302.12173"
+   "url": "https://arxiv.org/abs/2302.12173",
+   "corta": "Greshake et al., 2023",
+   "tipo": "Investigación y libros",
+   "usos": [
+    "M7.3a",
+    "M7.3b",
+    "M7.4a"
+   ]
   },
   "GOO": {
    "apa": "Goodfellow, I. J., Shlens, J. y Szegedy, C. (2015). Explaining and harnessing adversarial examples. En *International Conference on Learning Representations (ICLR 2015)*.",
-   "url": "https://arxiv.org/abs/1412.6572"
+   "url": "https://arxiv.org/abs/1412.6572",
+   "corta": "Goodfellow et al., 2015",
+   "tipo": "Investigación y libros",
+   "usos": [
+    "M7.3c"
+   ]
   },
   "ENCS": {
    "apa": "Agesic. (2024a). *Estrategia Nacional de Ciberseguridad del Uruguay 2024–2030*.",
-   "url": "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/comunicacion/publicaciones/estrategia-nacional-ciberseguridad-del-uruguay-2024-2030/estrategia"
+   "url": "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/comunicacion/publicaciones/estrategia-nacional-ciberseguridad-del-uruguay-2024-2030/estrategia",
+   "corta": "Agesic, 2024a",
+   "tipo": "Estado uruguayo",
+   "usos": [
+    "M7.4a",
+    "M7.5a",
+    "M7.6b"
+   ]
   },
   "C2PA": {
    "apa": "Coalition for Content Provenance and Authenticity. (s. f.). *C2PA explainer* (Versión 2.2). Consultado el 1 de diciembre de 2026.",
-   "url": "https://spec.c2pa.org/specifications/specifications/2.2/explainer/Explainer.html"
+   "url": "https://spec.c2pa.org/specifications/specifications/2.2/explainer/Explainer.html",
+   "corta": "Coalition for Content Provenance and Authenticity, s. f.",
+   "tipo": "Sociedad civil y estándares",
+   "usos": [
+    "M7.4a"
+   ]
   },
   "ECD": {
    "apa": "Agesic. (2024b). *Estrategia Nacional de Ciudadanía Digital para una Sociedad de la Información y el Conocimiento 2024–2028*.",
-   "url": "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/comunicacion/publicaciones/estrategia-nacional-ciudadania-digital-para-sociedad-informacion"
+   "url": "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/comunicacion/publicaciones/estrategia-nacional-ciudadania-digital-para-sociedad-informacion",
+   "corta": "Agesic, 2024b",
+   "tipo": "Estado uruguayo",
+   "usos": [
+    "M7.4a"
+   ]
   },
   "NCSC-IMP": {
    "apa": "National Cyber Security Centre. (2024, 24 de enero). *The near-term impact of AI on the cyber threat*.",
-   "url": "https://www.ncsc.gov.uk/report/impact-of-ai-on-cyber-threat"
+   "url": "https://www.ncsc.gov.uk/report/impact-of-ai-on-cyber-threat",
+   "corta": "National Cyber Security Centre, 2024",
+   "tipo": "Gobiernos y organismos internacionales",
+   "usos": [
+    "M7.5a"
+   ]
   },
   "MCU": {
    "apa": "Agesic. (2026b, 8 de octubre). *Marco de ciberseguridad 5.0*.",
-   "url": "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/comunicacion/publicaciones/marco-ciberseguridad-50"
+   "url": "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/comunicacion/publicaciones/marco-ciberseguridad-50",
+   "corta": "Agesic, 2026b",
+   "tipo": "Estado uruguayo",
+   "usos": [
+    "M7.6b"
+   ]
   },
   "RIL-MAN": {
    "apa": "RIL. (2026a). *Inteligencia artificial para gobernar. Manual para gobiernos locales de América Latina*.",
-   "url": "https://redinnovacionlocal.org/"
+   "url": "https://redinnovacionlocal.org/",
+   "corta": "RIL, 2026a",
+   "tipo": "Sociedad civil y estándares",
+   "usos": [
+    "M8.1a",
+    "M8.1b",
+    "M8.2a",
+    "M8.2b",
+    "M8.3a",
+    "M8.3b",
+    "M8.4a",
+    "M8.4b",
+    "M8.5a",
+    "M8-mision"
+   ]
   },
   "RIL-MAPA": {
    "apa": "RIL. (2026b). *Mapa de viabilidad de soluciones de IA* (Versión 2) [Material de trabajo].",
-   "url": "https://redinnovacionlocal.org/"
+   "url": "https://redinnovacionlocal.org/",
+   "corta": "RIL, 2026b",
+   "tipo": "Sociedad civil y estándares",
+   "usos": [
+    "M8.1b"
+   ]
   },
   "MCC": {
    "apa": "Procurement of AI Community. (2023). *Proposal for standard contractual clauses for the procurement of artificial intelligence (AI) by public organisations* (Versión de alto riesgo, borrador de septiembre de 2023). Comisión Europea, Public Buyers Community.",
-   "url": "https://public-buyers-community.ec.europa.eu/communities/procurement-ai/resources/eu-model-contractual-ai-clauses-pilot-procurements-ai"
+   "url": "https://public-buyers-community.ec.europa.eu/communities/procurement-ai/resources/eu-model-contractual-ai-clauses-pilot-procurements-ai",
+   "corta": "Procurement of AI Community, 2023",
+   "tipo": "Gobiernos y organismos internacionales",
+   "usos": [
+    "M8.3b"
+   ]
   },
   "AIA": {
    "apa": "Gobierno de Canadá. (s. f.). *Algorithmic impact assessment tool*. Canada.ca. Consultado el 1 de diciembre de 2026.",
-   "url": "https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/algorithmic-impact-assessment.html"
+   "url": "https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/algorithmic-impact-assessment.html",
+   "corta": "Gobierno de Canadá, s. f.",
+   "tipo": "Gobiernos y organismos internacionales",
+   "usos": [
+    "M8.4a"
+   ]
   },
   "UNESCO-EIA": {
    "apa": "UNESCO. (2023, 28 de agosto). *Ethical impact assessment: A tool of the Recommendation on the Ethics of Artificial Intelligence*.",
-   "url": "https://www.unesco.org/en/articles/ethical-impact-assessment-tool-recommendation-ethics-artificial-intelligence"
+   "url": "https://www.unesco.org/en/articles/ethical-impact-assessment-tool-recommendation-ethics-artificial-intelligence",
+   "corta": "UNESCO, 2023",
+   "tipo": "Gobiernos y organismos internacionales",
+   "usos": [
+    "M8.4a"
+   ]
   }
  }
 };

@@ -216,6 +216,20 @@ footer .web{margin-left:auto;font-family:var(--cond);font-weight:700;font-size:1
 footer .web svg{width:16px;height:16px}
 footer .web:hover{color:var(--p)}
 .pie-nota{font-size:13px;color:var(--muted);width:100%}
+.bib-filtros{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:16px;margin:8px 0 6px}
+.bib-campo{display:block;min-width:0}.bib-campo .h3{display:block;font-size:17px}
+select.respuesta{width:100%;max-width:100%;text-overflow:ellipsis;appearance:none;-webkit-appearance:none;cursor:pointer;background:var(--bg);color:var(--text);border:1.5px solid var(--text);border-radius:999px;padding:8px 40px 8px 18px;min-height:48px;font-family:var(--body);font-size:18px;margin-top:12px;background-image:linear-gradient(45deg,transparent 50%,var(--text) 50%),linear-gradient(135deg,var(--text) 50%,transparent 50%);background-position:calc(100% - 22px) 52%,calc(100% - 16px) 52%;background-size:6px 6px;background-repeat:no-repeat}
+select.respuesta:focus,input.respuesta:focus{border-color:var(--p);outline:none}
+.bib-tipos{margin:10px 0 6px}
+.bib-lista{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:12px}
+.bib-item{padding:16px 18px}
+.bib-tipo{font-family:var(--cond);font-weight:700;font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--p)}
+.bib-apa{margin:4px 0 10px;overflow-wrap:anywhere}
+.bib-pie{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px}
+.bib-usos{display:flex;flex-wrap:wrap;gap:6px}
+.bib-uso{display:inline-flex;align-items:center;min-height:32px;padding:0 10px;border:1.5px solid var(--p);border-radius:999px;font-family:var(--cond);font-weight:600;font-size:15px;color:var(--p);text-decoration:none}
+.bib-uso:hover{background:var(--p);color:var(--bg)}
+@media (max-width:640px){.bib-filtros{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -275,7 +289,7 @@ footer .web:hover{color:var(--p)}
   <div class="wrap">
     <a href="https://www.redinnovacionlocal.org" target="_blank" rel="noopener"><span id="logo-pie"></span></a>
     <a class="web" href="https://www.redinnovacionlocal.org" target="_blank" rel="noopener">redinnovacionlocal.org<svg><use href="#i-flecha"/></svg></a>
-    <p class="pie-nota">Prototipo de prueba. Tu progreso se guarda solo en este navegador.</p>
+    <p class="pie-nota"><a href="#/fuentes">Bibliografía</a> · Prototipo de prueba. Tu progreso se guarda solo en este navegador.</p>
   </div>
 </footer>
 
