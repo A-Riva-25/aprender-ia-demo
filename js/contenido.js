@@ -13661,7 +13661,6 @@ window.CONTENIDO = {
     "IC3"
    ],
    "usos": [
-    "M1.1a",
     "M7.1c"
    ]
   },
@@ -13754,7 +13753,6 @@ window.CONTENIDO = {
     "OWASP"
    ],
    "usos": [
-    "M1.3a",
     "M1.3b",
     "M5.6a",
     "M7.3b",

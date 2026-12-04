@@ -49,7 +49,11 @@
     if (L.cierre && L.cierre.resp) out.push({ id: lid + "-c", lid: lid, q: { tipo: "recuerdo", texto: may(L.cierre.texto), resp: L.cierre.resp, nota: L.cierre.nota, flags: [] } });
     return out;
   }
-  function buscarItem(id) { var lid = id.replace(/-(p\d+|c)$/, ""); var it = preguntasDe(lid).filter(function (x) { return x.id === id; })[0]; return it || null; }
+  function itemConcepto(cid) {
+    var k = C.conceptos[cid]; if (!k) return null;
+    return { id: "concepto:" + cid, lid: k.leccion, concepto: cid, q: { tipo: "recuerdo", concepto: true, texto: "¿Qué es «" + k.termino + "»? Decilo con tus palabras.", resp: k.def, nota: "", flags: [] } };
+  }
+  function buscarItem(id) { if (id.indexOf("concepto:") === 0) return itemConcepto(id.slice(9)); var lid = id.replace(/-(p\d+|c)$/, ""); var it = preguntasDe(lid).filter(function (x) { return x.id === id; })[0]; return it || null; }
   function registrar(id, ok, enRepaso) {
     var it = S.items[id] || { caja: 0, vence: null, ultimo: null };
     var f = hoy(), pts = 0;
@@ -136,8 +140,8 @@
     var p = (location.hash || "#/").slice(2).split("/");
     if (!S.ruta && p[0] !== "bienvenida") return ir("#/bienvenida");
     semanaActual();
-    var v = { "bienvenida": vBienvenida, "inicio": vInicio, "ruta": vRuta, "modulo": vModulo, "leccion": vLeccion, "repaso": vRepaso, "mision": vMision, "progreso": vProgreso, "fuentes": vFuentes, "consulta": vConceptos, "conceptos": vConceptos, "concepto": vConcepto }[p[0]] || vInicio;
-    var tab = { modulo: "ruta", leccion: "ruta", mision: "ruta", fuentes: "consulta", conceptos: "consulta", concepto: "consulta" }[p[0]] || p[0] || "inicio";
+    var v = { "bienvenida": vBienvenida, "inicio": vInicio, "ruta": vRuta, "modulo": vModulo, "leccion": vLeccion, "repaso": vRepaso, "mision": vMision, "progreso": vProgreso, "fuentes": vFuentes, "consulta": vConceptos, "conceptos": vConceptos, "concepto": vConcepto, "practicar": vPracticar }[p[0]] || vInicio;
+    var tab = { modulo: "ruta", leccion: "ruta", mision: "ruta", fuentes: "consulta", conceptos: "consulta", concepto: "consulta", practicar: "consulta" }[p[0]] || p[0] || "inicio";
     var arg = decodeURIComponent(p[1] || "");
     tema(p[0] === "modulo" ? C.modulos.filter(function (m) { return m.id === arg; })[0] : p[0] === "leccion" ? moduloDe(arg) : p[0] === "mision" ? moduloDeMision(arg) : p[0] === "concepto" && C.conceptos[arg] ? C.modulos.filter(function (m) { return m.id === C.conceptos[arg].modulo; })[0] : null);
     pintarBarra(tab);
@@ -241,7 +245,7 @@
       return html;
     }).join("");
     $app.innerHTML = '<div class="hero"><div><p class="kicker">Módulo ' + m.id + "</p><h1" + (Math.max.apply(null, m.titulo.split(" ").map(function (w) { return w.length; })) > 12 ? ' class="largo"' : "") + ">" + esc(m.titulo) + '</h1><p class="lead">' + esc(m.bajada) + "</p></div>" + img(m.ilus, "ilu") + "</div>" +
-      leyenda() + '<ol class="lista">' + filas + '</ol><p style="margin-top:20px"><a class="link" href="#/ruta">' + ico("volver") + "Volver a la ruta</a> · <a class=\"link\" href=\"#/fuentes/" + m.id + "\">Fuentes de este módulo" + ico("flecha") + "</a> · <a class=\"link\" href=\"#/conceptos/" + m.id + "\">Conceptos de este módulo" + ico("flecha") + "</a></p>";
+      franjaConceptos(m) + leyenda() + '<ol class="lista">' + filas + '</ol><p style="margin-top:20px"><a class="link" href="#/ruta">' + ico("volver") + "Volver a la ruta</a> · <a class=\"link\" href=\"#/fuentes/" + m.id + "\">Fuentes de este módulo" + ico("flecha") + "</a> · <a class=\"link\" href=\"#/conceptos/" + m.id + "\">Conceptos de este módulo" + ico("flecha") + "</a></p>";
   }
 
   /* ---------- Preguntas (lección y repaso) ---------- */
@@ -259,7 +263,7 @@
       if (q.tipo === "recuerdo") return true;
     }
     function pintar() {
-      var h = '<div class="pregunta"><p class="kicker">' + ({ mc: "Elegí una opción", vf: "Verdadero o falso", orden: "Ordená", unir: "Uní", recuerdo: "Sin mirar" }[q.tipo]) + "</p><h3>" + md(q.texto) + "</h3>";
+      var h = '<div class="pregunta"><p class="kicker">' + ({ mc: "Elegí una opción", vf: "Verdadero o falso", orden: "Ordená", unir: "Uní", recuerdo: q.concepto ? "Concepto clave · sin mirar" : "Sin mirar" }[q.tipo]) + "</p><h3>" + md(q.texto) + "</h3>";
       if (conSeg && q.tipo !== "recuerdo") {
         h += '<div class="seguridad" role="radiogroup" aria-label="¿Qué tan seguro estás?"><span class="lbl">Antes de responder, ¿qué tan seguro estás?</span>' +
           [["seguro", "Seguro"], ["dudo", "Dudo"], ["nose", "No sé"]].map(function (s) { return '<button type="button" class="pill seg" role="radio" aria-checked="' + (seg === s[0]) + '" aria-pressed="' + (seg === s[0]) + '" data-s="' + s[0] + '"' + (respondida ? " disabled" : "") + ">" + s[1] + "</button>"; }).join("") + "</div>";
@@ -281,7 +285,7 @@
           return "<label><span>" + esc(may(p[0])) + '</span><select data-i="' + i + '"' + (bloqueado ? " disabled" : "") + '><option value="">Elegí…</option>' + derechas.map(function (d) { return '<option' + (unirSel[i] === d ? " selected" : "") + ">" + esc(d) + "</option>"; }).join("") + "</select></label>";
         }).join("") + "</div>";
       } else if (q.tipo === "recuerdo") {
-        h += '<label class="sr" for="recuerdo">Tu respuesta</label><input class="respuesta" id="recuerdo" autocomplete="off" placeholder="Escribí lo que recuerdes"' + (respondida ? " disabled" : "") + ">";
+        h += '<label class="sr" for="recuerdo">Tu respuesta</label><input class="respuesta" id="recuerdo" autocomplete="off" placeholder="' + (q.concepto ? "Escribilo antes de ver la definición (opcional)" : "Escribí lo que recuerdes") + '"' + (respondida ? " disabled" : "") + ">";
       }
       h += '<div id="fb" aria-live="polite"></div>';
       h += '<div class="pie-paso"><span class="teclas">' + (q.tipo === "mc" || q.tipo === "vf" ? "Teclas: <kbd>1</kbd>–<kbd>" + (q.tipo === "vf" ? 2 : q.opciones.length) + "</kbd> para elegir, <kbd>Enter</kbd> para confirmar" : "<kbd>Enter</kbd> para confirmar") + '</span><button class="btn" id="confirmar"' + (listo() ? "" : " disabled") + ">" + (q.tipo === "recuerdo" ? "Ver respuesta" : "Confirmar") + ico("tilde") + "</button></div></div>";
@@ -320,11 +324,11 @@
     function revelar() {
       respondida = true;
       var escrito = (cont.querySelector("#recuerdo") || {}).value || "";
-      var parecido = escrito && normal(q.resp).split(" ").some(function (w) { return w.length > 3 && normal(escrito).indexOf(w) >= 0; });
+      var parecido = !q.concepto && escrito && normal(q.resp).split(" ").some(function (w) { return w.length > 3 && normal(escrito).indexOf(w) >= 0; });
       pintar();
       cont.querySelector("#recuerdo").value = escrito;
       var fb = cont.querySelector("#fb");
-      fb.innerHTML = '<div class="feedback"><p class="tit">' + ico("ver") + "Respuesta</p><p><b>" + md(may(q.resp)) + "</b>" + (q.nota ? " " + md(q.nota) : "") + "</p>" +
+      fb.innerHTML = '<div class="feedback"><p class="tit">' + ico("ver") + (q.concepto ? "Definición</p><p>" + md(q.resp) : "Respuesta</p><p><b>" + md(may(q.resp)) + "</b>") + (q.nota ? " " + md(q.nota) : "") + "</p>" +
         (parecido ? '<p class="small muted">Tu respuesta se parece. Igual, decidí vos.</p>' : "") +
         '<p>¿La recordabas?</p><div class="btn-row"><button class="btn" id="sabia">' + ico("tilde") + 'Sí, la sabía</button><button class="btn btn-sec" id="nosabia">' + ico("cruz") + "No la sabía</button></div></div>";
       cont.querySelector(".pie-paso").hidden = true;
@@ -452,7 +456,8 @@
       $app.innerHTML = '<div class="hero"><div><p class="kicker">Repaso</p><h1>Estás <mark>al día</mark></h1><p class="lead">' +
         (Object.keys(S.items).length ? "No tenés preguntas para repasar hoy." + (prox ? " La próxima vuelve el " + prox.split("-").reverse().join("/") + "." : "") : "Todavía no hiciste ninguna microlección. Cuando practiques, las preguntas van a volver acá en el momento justo.") +
         '</p><div class="btn-row" style="margin-top:20px"><a class="btn" href="#/inicio">Volver al inicio' + ico("flecha") + "</a></div></div>" + img("checklist", "ilu") + "</div>" +
-        '<div class="card"><p class="kicker">Cómo funciona</p><p style="margin:0">Cada pregunta que acertás vuelve cada vez más espaciada: al día siguiente, a los 3 días, a la semana y a las 2 semanas. Si fallás, vuelve mañana. Cuesta un poco más que releer, pero es lo que más fija.</p></div>';
+        '<div class="card"><p class="kicker">Cómo funciona</p><p style="margin:0">Cada pregunta que acertás vuelve cada vez más espaciada: al día siguiente, a los 3 días, a la semana y a las 2 semanas. Si fallás, vuelve mañana. Cuesta un poco más que releer, pero es lo que más fija.</p></div>' +
+        '<div class="card" style="margin-top:12px"><p class="kicker">Mientras tanto</p><p style="margin:0 0 6px">Probá recordar los conceptos clave de lo que ya viste. Los que no sepas vuelven a tu repaso.</p><a class="link" href="#/practicar">Ponete a prueba' + ico("flecha") + "</a></div>";
       return;
     }
     function pintar() {
@@ -467,7 +472,7 @@
       }
       var item = buscarItem(cola[i]), L = C.lecciones[item.lid];
       tema(moduloDe(item.lid));
-      $app.innerHTML = '<div class="player"><p class="kicker" style="margin-top:20px">Repaso · ' + (i + 1) + " de " + cola.length + " · " + item.lid + " " + esc(L.titulo) + '</p><div class="segmentos" aria-hidden="true">' + cola.map(function (c, k) { return '<i class="' + (k < i ? "ok" : k === i ? "act" : "") + '"></i>'; }).join("") + '</div><div class="paso" id="q"></div></div>';
+      $app.innerHTML = '<div class="player"><p class="kicker" style="margin-top:20px">Repaso · ' + (i + 1) + " de " + cola.length + " · " + (item.concepto ? "Concepto clave · se explica en " + item.lid : item.lid + " " + esc(L.titulo)) + '</p><div class="segmentos" aria-hidden="true">' + cola.map(function (c, k) { return '<i class="' + (k < i ? "ok" : k === i ? "act" : "") + '"></i>'; }).join("") + '</div><div class="paso" id="q"></div></div>';
       pintarPregunta($app.querySelector("#q"), item, function (bien) {
         if (bien) ok++; else if (fallados.indexOf(item.lid) < 0) fallados.push(item.lid);
         ganados += registrar(item.id, bien, true); i++; pintar(); window.scrollTo(0, 0);
@@ -642,7 +647,7 @@
     C.modulos.forEach(function (m) { orden = orden.concat(m.lecciones); });
     ids.forEach(function (id) { K[id].id = id; });
     var st = { q: "", mod: C.modulos.some(function (m) { return m.id === filtroMod; }) ? filtroMod : "" };
-    $app.innerHTML = subnavConsulta("conceptos") + '<div class="hero"><div><p class="kicker">Consulta · Conceptos clave</p><h1>Las ideas <mark>clave</mark></h1><p class="lead">Las ' + ids.length + ' ideas que atraviesan el curso, con su definición, la lección donde se explican y su fuente. Antes de leer una definición, probá decirla con tus palabras: así se fija mejor.</p></div>' + img("orbitas-conexion", "ilu") + "</div>" +
+    $app.innerHTML = subnavConsulta("conceptos") + '<div class="hero"><div><p class="kicker">Consulta · Conceptos clave</p><h1>Las ideas <mark>clave</mark></h1><p class="lead">Las ' + ids.length + ' ideas que atraviesan el curso, con su definición, la lección donde se explican y su fuente. Antes de leer una definición, probá decirla con tus palabras: así se fija mejor.</p><div class="btn-row" style="margin-top:18px"><a class="btn" id="conc-practicar" href="#/practicar' + (st.mod ? "/" + st.mod : "") + '">Ponete a prueba' + ico("flecha") + '</a></div></div>' + img("orbitas-conexion", "ilu") + "</div>" +
       '<div class="bib-filtros"><label class="bib-campo"><span class="h3">Buscar</span><input id="conc-q" class="respuesta" type="search" autocomplete="off" placeholder="Por ejemplo: sesgo, token, nube"></label>' +
       '<label class="bib-campo"><span class="h3">Módulo</span><select id="conc-mod" class="respuesta"><option value="">Todos los módulos</option>' + C.modulos.map(function (m) { return '<option value="' + m.id + '"' + (st.mod === m.id ? " selected" : "") + ">" + m.id + " · " + esc(m.titulo) + "</option>"; }).join("") + "</select></label></div>" +
       '<p class="small muted" id="conc-cuenta" role="status" aria-live="polite"></p><ul class="bib-lista" id="conc-lista"></ul>';
@@ -665,9 +670,64 @@
       }).join("") : '<li class="small">No hay conceptos con esa búsqueda. Probá con otra palabra o elegí "Todos los módulos".</li>';
     }
     document.getElementById("conc-q").oninput = function (e) { st.q = e.target.value; pintarLista(); };
-    document.getElementById("conc-mod").onchange = function (e) { st.mod = e.target.value; pintarLista(); };
+    document.getElementById("conc-mod").onchange = function (e) { st.mod = e.target.value; document.getElementById("conc-practicar").href = "#/practicar" + (st.mod ? "/" + st.mod : ""); pintarLista(); };
     pintarLista();
   }
+
+  function conceptosDeModulo(mid) {
+    var orden = []; C.modulos.forEach(function (m) { orden = orden.concat(m.lecciones); });
+    return Object.keys(C.conceptos).filter(function (id) { return C.conceptos[id].modulo === mid; })
+      .sort(function (a, b) { return orden.indexOf(C.conceptos[a].leccion) - orden.indexOf(C.conceptos[b].leccion); });
+  }
+  function franjaConceptos(m) {
+    var ids = conceptosDeModulo(m.id); if (!ids.length) return "";
+    var vistas = m.lecciones.some(function (l) { return S.lecciones[l] && S.lecciones[l].hecha; });
+    return '<section class="franja-conc"><p class="kicker">' + (vistas ? "Conceptos de este módulo" : "Conceptos que vas a ver") + '</p><p class="small" style="margin:0 0 10px">' +
+      (vistas ? "Antes de seguir, probá decir qué significa cada uno. Tocalo para ver su ficha." : "Mirá los nombres antes de empezar: conocerlos de antemano ayuda a entender las explicaciones.") + '</p><div class="bib-usos">' +
+      ids.map(function (id) { return '<a class="bib-uso" href="#/concepto/' + id + '">' + esc(C.conceptos[id].termino) + "</a>"; }).join("") + "</div>" +
+      (vistas ? '<p style="margin:10px 0 0"><a class="link" href="#/practicar/' + m.id + '">Ponete a prueba con estos' + ico("flecha") + "</a></p>" : "") + "</section>";
+  }
+  function vPracticar(filtroMod) {
+    var mod = C.modulos.filter(function (m) { return m.id === filtroMod; })[0], f = hoy();
+    var todos = mod ? conceptosDeModulo(mod.id) : Object.keys(C.conceptos);
+    var vistos = todos.filter(function (id) { var L = S.lecciones[C.conceptos[id].leccion]; return L && L.hecha; });
+    var base = vistos.length ? vistos : todos;
+    // Primero los que nunca practicaste o están vencidos; después el resto. Mezclados entre sí.
+    var pend = barajar(base.filter(function (id) { var it = S.items["concepto:" + id]; return !it || !it.vence || it.vence <= f; }));
+    var resto = barajar(base.filter(function (id) { return pend.indexOf(id) < 0; }));
+    var cola = pend.concat(resto).slice(0, 8), i = 0, ok = 0, ganados = 0, nosabia = [];
+    var volver = "#/conceptos" + (mod ? "/" + mod.id : "");
+    function intro() {
+      tema(mod || null);
+      $app.innerHTML = subnavConsulta("conceptos") + '<div class="hero"><div><p class="kicker">Consulta · Ponete a prueba' + (mod ? " · " + mod.id : "") + '</p><h1>Sin <mark>mirar</mark></h1><p class="lead">Te vamos a mostrar ' + cola.length + " conceptos" +
+        (vistos.length ? " de las lecciones que ya hiciste" : mod ? " de este módulo" : "") + ". Antes de ver la definición, intentá decirla con tus palabras. Después marcá si la sabías: las que no, vuelven mañana a tu repaso.</p>" +
+        (vistos.length ? "" : '<p class="small muted">Todavía no hiciste lecciones ' + (mod ? "de este módulo" : "") + ', así que vas a ver conceptos nuevos. Sirve igual para orientarte.</p>') +
+        '<div class="btn-row" style="margin-top:20px"><button class="btn" id="go">Empezar' + ico("flecha") + '</button><a class="link" href="' + volver + '">' + ico("volver") + "Volver a los conceptos</a></div></div>" + img("pasos-metas", "ilu") + "</div>";
+      document.getElementById("go").onclick = pintar;
+      onTeclas(function (e) { if (e.key === "Enter" && !e.target.matches("button,a")) pintar(); });
+    }
+    function pintar() {
+      if (i >= cola.length) return final();
+      var item = itemConcepto(cola[i]), k = C.conceptos[cola[i]];
+      tema(modDeConcepto(k));
+      $app.innerHTML = '<div class="player"><p class="kicker" style="margin-top:20px">Ponete a prueba · ' + (i + 1) + " de " + cola.length + " · " + k.modulo + '</p><div class="segmentos" aria-hidden="true">' + cola.map(function (c, n) { return '<i class="' + (n < i ? "ok" : n === i ? "act" : "") + '"></i>'; }).join("") + '</div><div class="paso" id="q"></div></div>';
+      pintarPregunta($app.querySelector("#q"), item, function (bien) {
+        if (bien) ok++; else nosabia.push(cola[i]);
+        ganados += registrar(item.id, bien, false); i++; pintar(); window.scrollTo(0, 0);
+      });
+    }
+    function final() {
+      tema(mod || null);
+      $app.innerHTML = '<div class="player"><div class="paso"><div class="celebra">' + img("pasos-metas", "", "").replace("<img", '<img style="width:90px"') + '<div><p class="kicker">Tanda terminada</p><h2 style="margin:0">' + (ok === cola.length ? "Los sabías <mark>todos</mark>" : "Sumaste <mark>práctica</mark>") + "</h2></div></div>" +
+        '<div class="grid2" style="margin-top:20px"><div class="card"><p class="kicker">Los sabías</p><p class="resumen-num" style="margin:0">' + ok + "/" + cola.length + '</p></div><div class="card"><p class="kicker">Puntos de aprendizaje</p><p class="resumen-num" style="margin:0">+' + ganados + "</p></div></div>" +
+        (nosabia.length ? '<p style="margin-top:16px">Vuelven mañana a tu repaso. Si querés, mirá su ficha ahora:</p><div class="bib-usos">' + nosabia.map(function (id) { return '<a class="bib-uso" style="' + varsModulo(modDeConcepto(C.conceptos[id])) + '" href="#/concepto/' + id + '">' + esc(C.conceptos[id].termino) + "</a>"; }).join("") + "</div>" : '<p style="margin-top:16px">Van a volver más espaciados: así se fijan.</p>') +
+        '<div class="btn-row" style="margin-top:22px"><button class="btn" id="otra">Otra tanda' + ico("flecha") + '</button><a class="link" href="' + volver + '">' + ico("volver") + "Volver a los conceptos</a></div></div></div>";
+      document.getElementById("otra").onclick = function () { vPracticar(filtroMod); };
+    }
+    if (!cola.length) return ir(volver);
+    intro();
+  }
+
   function vConcepto(id) {
     var k = C.conceptos[id]; if (!k) return ir("#/conceptos");
     var m = modDeConcepto(k), L = C.lecciones[k.leccion], otros = k.usos.filter(function (l) { return l !== k.leccion; });
@@ -693,7 +753,7 @@
       '<section><p class="kicker">Preguntas en tu memoria</p><h2>Repaso espaciado</h2><div class="grid3">' +
       [["Para repasar", cajas[0], "Fallaste la última vez: vuelven mañana."], ["Aprendiéndose", cajas[1] + cajas[2] + cajas[3], "Vuelven a los 1, 3 o 7 días."], ["Firmes", cajas[4], "Las recordaste varias veces: vuelven cada 2 semanas."]].map(function (c) {
         return '<div class="card"><p class="kicker">' + c[0] + '</p><p class="resumen-num" style="margin:0">' + c[1] + '</p><p class="small muted">' + c[2] + "</p></div>";
-      }).join("") + '</div><p class="small muted">Practicaste ' + Object.keys(S.items).length + " de " + totalItems + " preguntas.</p></section>" +
+      }).join("") + '</div><p class="small muted">Practicaste ' + Object.keys(S.items).filter(function (k) { return k.indexOf("concepto:") !== 0; }).length + " de " + totalItems + " preguntas.</p></section>" +
       '<section><p class="kicker">Insignias</p><h2>Logros</h2><div class="grid2">' + insigniasLista().map(function (b) {
         var g = S.insignias.indexOf(b.id) >= 0;
         return '<div class="insignia' + (g ? " ganada" : "") + '"><span class="medalla">' + ico(g ? "estrella" : "candado") + "</span><span><h3>" + esc(b.t) + '</h3><span class="small">' + esc(b.d) + "</span>" + (g ? "" : '<span class="small muted"> Todavía no.</span>') + "</span></div>";
