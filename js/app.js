@@ -30,7 +30,8 @@
   function esc(t) { return String(t).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
   function md(t) {
     return esc(t || "").replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/(^|[^\w*])\*(?!\s)(.+?)\*(?!\w)/g, "$1<i>$2</i>")
-      .replace(/`([^`]+)`/g, "<code>$1</code>").replace(/(https?:\/\/[^\s)]+)/g, '<a href="$1" target="_blank" rel="noopener">$1</a>');
+      .replace(/`([^`]+)`/g, "<code>$1</code>").replace(/(https?:\/\/[^\s)]+)/g, '<a href="$1" target="_blank" rel="noopener">$1</a>')
+      .replace(/⟦([\w-]+)\|(.+?)⟧/g, function (m, id, t) { return C.conceptos && C.conceptos[id] ? '<button type="button" class="conc" data-c="' + id + '" aria-expanded="false">' + t + "</button>" : t; });
   }
   function may(t) { return String(t || "").replace(/^([¿¡"«(\s]*)(\S)/, function (m, pre, c) { return pre + c.toUpperCase(); }); }
   function ico(id) { return '<svg aria-hidden="true"><use href="#i-' + id + '"/></svg>'; }
@@ -135,10 +136,10 @@
     var p = (location.hash || "#/").slice(2).split("/");
     if (!S.ruta && p[0] !== "bienvenida") return ir("#/bienvenida");
     semanaActual();
-    var v = { "bienvenida": vBienvenida, "inicio": vInicio, "ruta": vRuta, "modulo": vModulo, "leccion": vLeccion, "repaso": vRepaso, "mision": vMision, "progreso": vProgreso, "fuentes": vFuentes }[p[0]] || vInicio;
-    var tab = { modulo: "ruta", leccion: "ruta", mision: "ruta" }[p[0]] || p[0] || "inicio";
+    var v = { "bienvenida": vBienvenida, "inicio": vInicio, "ruta": vRuta, "modulo": vModulo, "leccion": vLeccion, "repaso": vRepaso, "mision": vMision, "progreso": vProgreso, "fuentes": vFuentes, "consulta": vConceptos, "conceptos": vConceptos, "concepto": vConcepto }[p[0]] || vInicio;
+    var tab = { modulo: "ruta", leccion: "ruta", mision: "ruta", fuentes: "consulta", conceptos: "consulta", concepto: "consulta" }[p[0]] || p[0] || "inicio";
     var arg = decodeURIComponent(p[1] || "");
-    tema(p[0] === "modulo" ? C.modulos.filter(function (m) { return m.id === arg; })[0] : p[0] === "leccion" ? moduloDe(arg) : p[0] === "mision" ? moduloDeMision(arg) : null);
+    tema(p[0] === "modulo" ? C.modulos.filter(function (m) { return m.id === arg; })[0] : p[0] === "leccion" ? moduloDe(arg) : p[0] === "mision" ? moduloDeMision(arg) : p[0] === "concepto" && C.conceptos[arg] ? C.modulos.filter(function (m) { return m.id === C.conceptos[arg].modulo; })[0] : null);
     pintarBarra(tab);
     v(arg);
     window.scrollTo(0, 0);
@@ -240,7 +241,7 @@
       return html;
     }).join("");
     $app.innerHTML = '<div class="hero"><div><p class="kicker">Módulo ' + m.id + "</p><h1" + (Math.max.apply(null, m.titulo.split(" ").map(function (w) { return w.length; })) > 12 ? ' class="largo"' : "") + ">" + esc(m.titulo) + '</h1><p class="lead">' + esc(m.bajada) + "</p></div>" + img(m.ilus, "ilu") + "</div>" +
-      leyenda() + '<ol class="lista">' + filas + '</ol><p style="margin-top:20px"><a class="link" href="#/ruta">' + ico("volver") + "Volver a la ruta</a> · <a class=\"link\" href=\"#/fuentes/" + m.id + "\">Fuentes de este módulo" + ico("flecha") + "</a></p>";
+      leyenda() + '<ol class="lista">' + filas + '</ol><p style="margin-top:20px"><a class="link" href="#/ruta">' + ico("volver") + "Volver a la ruta</a> · <a class=\"link\" href=\"#/fuentes/" + m.id + "\">Fuentes de este módulo" + ico("flecha") + "</a> · <a class=\"link\" href=\"#/conceptos/" + m.id + "\">Conceptos de este módulo" + ico("flecha") + "</a></p>";
   }
 
   /* ---------- Preguntas (lección y repaso) ---------- */
@@ -423,6 +424,7 @@
       h += "</div></div>";
       $app.innerHTML = h;
       $app.querySelectorAll(".arr").forEach(function (b) { b.onclick = function () { st.arranque = b.textContent; guardar(); pintar(); }; });
+      activarConceptos($app);
       var s = $app.querySelector("#seguir");
       if (s) { s.onclick = avanzar; onTeclas(function (e) { if (e.key === "Enter" && !e.target.matches("button")) { e.preventDefault(); avanzar(); } }); }
       if (p.tipo === "preg" || p.tipo === "cierre") {
@@ -581,7 +583,7 @@
     function etiquetaUso(u) { return C.lecciones[u] ? u : "Misión " + modDeUso(u).id; }
     function enlaceUso(u) { return (C.lecciones[u] ? "#/leccion/" : "#/mision/") + u; }
     function sinTildes(s) { return s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase(); }
-    $app.innerHTML = '<div class="hero"><div><p class="kicker">Bibliografía</p><h1>Las <mark>fuentes</mark></h1><p class="lead">Todo lo que citan las lecciones y las misiones, con su referencia en formato APA y el enlace oficial. Las fuentes de empresas y de medios están señaladas: leelas sabiendo quién habla.</p></div>' + img("telescopio", "ilu") + "</div>" +
+    $app.innerHTML = subnavConsulta("fuentes") + '<div class="hero"><div><p class="kicker">Consulta · Bibliografía</p><h1>Las <mark>fuentes</mark></h1><p class="lead">Todo lo que citan las lecciones y las misiones, con su referencia en formato APA y el enlace oficial. Las fuentes de empresas y de medios están señaladas: leelas sabiendo quién habla.</p></div>' + img("telescopio", "ilu") + "</div>" +
       '<div class="bib-filtros"><label class="bib-campo"><span class="h3">Buscar</span><input id="bib-q" class="respuesta" type="search" autocomplete="off" placeholder="Autor, título u organismo"></label>' +
       '<label class="bib-campo"><span class="h3">Módulo</span><select id="bib-mod" class="respuesta"><option value="">Todos los módulos</option>' + C.modulos.map(function (m) { return '<option value="' + m.id + '"' + (st.mod === m.id ? " selected" : "") + ">" + m.id + " · " + esc(m.titulo) + "</option>"; }).join("") + "</select></label></div>" +
       '<div class="btn-row bib-tipos" role="group" aria-label="Tipo de fuente"><button type="button" class="pill" data-t="" aria-pressed="true">Todas</button>' + tipos.map(function (t) { return '<button type="button" class="pill" data-t="' + esc(t) + '" aria-pressed="false">' + esc(t) + "</button>"; }).join("") + "</div>" +
@@ -608,6 +610,76 @@
       b.onclick = function () { st.tipo = b.dataset.t; $app.querySelectorAll(".bib-tipos .pill").forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); }); pintarLista(); };
     });
     pintarLista();
+  }
+
+
+  /* ---------- Consulta: conceptos clave ---------- */
+  function subnavConsulta(act) {
+    return '<nav class="subnav" aria-label="Consulta">' + [["conceptos", "Conceptos clave"], ["fuentes", "Bibliografía"]].map(function (x) {
+      return '<a href="#/' + x[0] + '"' + (x[0] === act ? ' aria-current="page"' : "") + ">" + x[1] + "</a>";
+    }).join("") + "</nav>";
+  }
+  function modDeConcepto(k) { return C.modulos.filter(function (m) { return m.id === k.modulo; })[0]; }
+  function enlaceLeccion(lid) { return '<a class="bib-uso" style="' + varsModulo(moduloDe(lid)) + '" href="#/leccion/' + lid + '" title="' + esc(C.lecciones[lid].titulo) + '">' + lid + "</a>"; }
+  function activarConceptos(root) {
+    root.querySelectorAll("button.conc").forEach(function (b) {
+      b.onclick = function () {
+        var k = C.conceptos[b.dataset.c], cont = b.closest(".caja, .cuerpo"), idc = "cd-" + b.dataset.c, ya = document.getElementById(idc);
+        root.querySelectorAll("button.conc").forEach(function (x) { x.setAttribute("aria-expanded", "false"); });
+        root.querySelectorAll(".conc-def").forEach(function (x) { x.remove(); });
+        if (ya) return;
+        b.setAttribute("aria-expanded", "true"); b.setAttribute("aria-controls", idc);
+        cont.insertAdjacentHTML("afterend", '<div class="caja conc-def" id="' + idc + '" role="region" aria-label="Concepto: ' + esc(k.termino) + '" style="' + varsModulo(modDeConcepto(k)) + '">' +
+          '<p class="kicker">Concepto clave · ' + k.modulo + '</p><p class="conc-term">' + esc(k.termino) + '</p><p style="margin:0">' + md(k.def) + "</p>" +
+          '<p class="conc-acciones"><span class="small muted">Se explica en</span>' + enlaceLeccion(k.leccion) + '<a class="link" href="#/concepto/' + k.id + '" target="_blank" rel="noopener">Ver ficha completa' + ico("flecha") + '</a><button type="button" class="link conc-cerrar">Cerrar</button></p></div>');
+        var d = document.getElementById(idc);
+        d.querySelector(".conc-cerrar").onclick = function () { d.remove(); b.setAttribute("aria-expanded", "false"); b.focus(); };
+      };
+    });
+  }
+  function vConceptos(filtroMod) {
+    var K = C.conceptos, ids = Object.keys(K), orden = [];
+    C.modulos.forEach(function (m) { orden = orden.concat(m.lecciones); });
+    ids.forEach(function (id) { K[id].id = id; });
+    var st = { q: "", mod: C.modulos.some(function (m) { return m.id === filtroMod; }) ? filtroMod : "" };
+    $app.innerHTML = subnavConsulta("conceptos") + '<div class="hero"><div><p class="kicker">Consulta · Conceptos clave</p><h1>Las ideas <mark>clave</mark></h1><p class="lead">Las ' + ids.length + ' ideas que atraviesan el curso, con su definición, la lección donde se explican y su fuente. Antes de leer una definición, probá decirla con tus palabras: así se fija mejor.</p></div>' + img("orbitas-conexion", "ilu") + "</div>" +
+      '<div class="bib-filtros"><label class="bib-campo"><span class="h3">Buscar</span><input id="conc-q" class="respuesta" type="search" autocomplete="off" placeholder="Por ejemplo: sesgo, token, nube"></label>' +
+      '<label class="bib-campo"><span class="h3">Módulo</span><select id="conc-mod" class="respuesta"><option value="">Todos los módulos</option>' + C.modulos.map(function (m) { return '<option value="' + m.id + '"' + (st.mod === m.id ? " selected" : "") + ">" + m.id + " · " + esc(m.titulo) + "</option>"; }).join("") + "</select></label></div>" +
+      '<p class="small muted" id="conc-cuenta" role="status" aria-live="polite"></p><ul class="bib-lista" id="conc-lista"></ul>';
+    function pintarLista() {
+      var q = normal(st.q);
+      var lista = ids.filter(function (id) {
+        var k = K[id];
+        if (st.mod && k.modulo !== st.mod) return false;
+        return !q || normal(k.termino + " " + k.def).indexOf(q) >= 0;
+      });
+      lista.sort(st.mod ? function (a, b) { return orden.indexOf(K[a].leccion) - orden.indexOf(K[b].leccion); } : function (a, b) {
+        var ta = normal(K[a].termino).indexOf(q) === 0, tb = normal(K[b].termino).indexOf(q) === 0;
+        return q && ta !== tb ? (ta ? -1 : 1) : K[a].termino.localeCompare(K[b].termino, "es");
+      });
+      document.getElementById("conc-cuenta").textContent = lista.length + (lista.length === 1 ? " concepto" : " conceptos") + (st.mod ? ", en el orden en que aparecen en el módulo" : "");
+      document.getElementById("conc-lista").innerHTML = lista.length ? lista.map(function (id) {
+        var k = K[id];
+        return '<li class="card bib-item" style="' + varsModulo(modDeConcepto(k)) + '"><span class="bib-tipo">' + k.modulo + " · " + esc(modDeConcepto(k).titulo) + '</span><h2 class="conc-tit"><a href="#/concepto/' + id + '">' + esc(k.termino) + "</a></h2>" +
+          '<p class="bib-apa">' + md(k.def) + '</p><div class="bib-pie"><span class="small muted">Se explica en</span>' + enlaceLeccion(k.leccion) + '<a class="link" href="#/concepto/' + id + '">Ver ficha' + ico("flecha") + "</a></div></li>";
+      }).join("") : '<li class="small">No hay conceptos con esa búsqueda. Probá con otra palabra o elegí "Todos los módulos".</li>';
+    }
+    document.getElementById("conc-q").oninput = function (e) { st.q = e.target.value; pintarLista(); };
+    document.getElementById("conc-mod").onchange = function (e) { st.mod = e.target.value; pintarLista(); };
+    pintarLista();
+  }
+  function vConcepto(id) {
+    var k = C.conceptos[id]; if (!k) return ir("#/conceptos");
+    var m = modDeConcepto(k), L = C.lecciones[k.leccion], otros = k.usos.filter(function (l) { return l !== k.leccion; });
+    $app.innerHTML = subnavConsulta("conceptos") + '<div class="concepto"><p class="kicker">Concepto clave · <a href="#/modulo/' + m.id + '" style="color:inherit">Módulo ' + m.id + "</a></p><h1>" + esc(k.termino) + "</h1>" +
+      '<p class="lead conc-lead">' + md(k.def) + "</p>" +
+      (k.ejemplo ? '<div class="caja"><p class="kicker">Ejemplo</p><p style="margin:0">' + md(k.ejemplo) + "</p></div>" : "") +
+      '<div class="caja"><p class="kicker">Se explica en</p><p style="margin:0"><a class="link" href="#/leccion/' + k.leccion + '">' + k.leccion + " · " + esc(L.titulo) + ico("flecha") + "</a></p>" +
+      (otros.length ? '<p class="small muted" style="margin:10px 0 6px">También aparece en</p><div class="bib-usos">' + otros.map(enlaceLeccion).join("") + "</div>" : "") + "</div>" +
+      (k.relacionados.length ? '<div class="caja"><p class="kicker">Conceptos relacionados</p><div class="bib-usos">' + k.relacionados.map(function (r) { var x = C.conceptos[r]; return '<a class="bib-uso" style="' + varsModulo(modDeConcepto(x)) + '" href="#/concepto/' + r + '">' + esc(x.termino) + "</a>"; }).join("") + "</div></div>" : "") +
+      (k.fuentes.length ? bloqueFuentes(k.fuentes, "Fuentes de esta definición") : '<p class="small muted" style="margin-top:18px">La definición resume lo que explica la lección ' + k.leccion + ".</p>") +
+      '<p style="margin-top:20px"><a class="link" href="#/conceptos">' + ico("volver") + 'Todos los conceptos</a> · <a class="link" href="#/conceptos/' + m.id + '">Conceptos de ' + m.id + ico("flecha") + "</a></p></div>";
+    var d = $app.querySelector("details.fuentes"); if (d) d.open = true;
   }
 
   function vProgreso() {

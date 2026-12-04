@@ -392,7 +392,7 @@ window.CONTENIDO = {
      "t": "Durante décadas se probaron \"sistemas expertos\": depósitos de conocimiento armados para áreas especializadas, como la química o el diagnóstico médico. Las promesas fueron más grandes que los resultados: a mediados de los años 80 el interés cayó y el financiamiento se cortó. Ese período se conoce como \"invierno de la IA\". (One Hundred Year Study on AI, 2016)"
     },
     {
-     "t": "En 2012, mejoras sorprendentes en la clasificación de imágenes dieron inicio a la era moderna del aprendizaje profundo. (Prince, 2023, notas del cap. 4) En 2017 se publicó la arquitectura *transformer*, basada en mecanismos de atención (Vaswani et al., 2017), que está en la base de los chats actuales."
+     "t": "En 2012, mejoras sorprendentes en la clasificación de imágenes dieron inicio a la era moderna del ⟦red-neuronal|aprendizaje profundo⟧. (Prince, 2023, notas del cap. 4) En 2017 se publicó la arquitectura *transformer*, basada en mecanismos de atención (Vaswani et al., 2017), que está en la base de los chats actuales."
     },
     {
      "t": "En noviembre de 2022 se lanzó ChatGPT. Según se informó, dos meses después tenía más de cien millones de usuarios. (Narayanan y Kapoor, 2024, cap. 1)"
@@ -405,7 +405,7 @@ window.CONTENIDO = {
     }
    ],
    "ejemplo": {
-    "F": "la Estrategia de IA para el Gobierno Digital (2020) ya tenía nueve principios, entre ellos transparencia, privacidad por diseño y seguridad. (Agesic, 2024d)",
+    "F": "la Estrategia de IA para el Gobierno Digital (2020) ya tenía nueve principios, entre ellos ⟦transparencia|transparencia⟧, privacidad por diseño y seguridad. (Agesic, 2024d)",
     "C": "desde 2022 el programa de Ceibal enseña cómo funciona la IA en primaria. En 2024 pasó a llamarse Pensamiento Computacional e Inteligencia Artificial y llegaba al 74 % del alumnado de 4.º a 6.º de escuelas públicas. (Agesic, 2024d)"
    },
    "preguntas": [
@@ -643,7 +643,7 @@ window.CONTENIDO = {
     }
    ],
    "ejemplo": {
-    "F": "un organismo quiere un sistema que lea expedientes. Necesita expedientes digitalizados (datos), servidores o servicios en la nube (cómputo) y un modelo adecuado (algoritmo). Sin expedientes digitales, no hay de dónde aprender.",
+    "F": "un organismo quiere un sistema que lea expedientes. Necesita expedientes digitalizados (datos), servidores o servicios en ⟦nube|la nube⟧ (cómputo) y un modelo adecuado (algoritmo). Sin expedientes digitales, no hay de dónde aprender.",
     "C": "tu celular reconoce caras en las fotos porque se entrenó con millones de imágenes, en computadoras muy potentes, con redes neuronales."
    },
    "preguntas": [
@@ -744,7 +744,7 @@ window.CONTENIDO = {
    "titulo": "Las familias del aprendizaje automático",
    "explicacion": [
     {
-     "t": "El aprendizaje automático se divide, a grandes rasgos, en tres familias. (Prince, 2023, cap. 1)"
+     "t": "El ⟦aprendizaje-automatico|aprendizaje automático⟧ se divide, a grandes rasgos, en tres familias. (Prince, 2023, cap. 1)"
     },
     {
      "t": "**Supervisado:** aprende de ejemplos con la respuesta correcta, como audios con su género musical anotado por una persona. Esas respuestas cumplen el papel de un maestro o supervisor, y de ahí el nombre. Sirve para **clasificar** (positivo o negativo, spam o no spam) o para **estimar un número** (el precio de una casa). (Prince, 2023, cap. 1)"
@@ -756,10 +756,10 @@ window.CONTENIDO = {
      "t": "**Por refuerzo:** un agente prueba acciones y recibe recompensas. Así aprende qué le conviene hacer, como un programa que juega al ajedrez y solo sabe al final si ganó. (Prince, 2023, cap. 1)"
     },
     {
-     "t": "Las **redes neuronales profundas** se usan en las tres familias. El \"aprendizaje profundo\" no es una cuarta familia: es una forma de construir los modelos. (Prince, 2023, cap. 1)"
+     "t": "Las **⟦red-neuronal|redes neuronales profundas⟧** se usan en las tres familias. El \"aprendizaje profundo\" no es una cuarta familia: es una forma de construir los modelos. (Prince, 2023, cap. 1)"
     },
     {
-     "t": "Antes del aprendizaje automático, y todavía hoy, existen los **sistemas basados en reglas**, que siguen instrucciones escritas por especialistas."
+     "t": "Antes del ⟦aprendizaje-automatico|aprendizaje automático⟧, y todavía hoy, existen los **sistemas basados en reglas**, que siguen instrucciones escritas por especialistas."
     }
    ],
    "ejemplo": {
@@ -870,7 +870,7 @@ window.CONTENIDO = {
      "t": "Las dos tienen problemas distintos. La generativa es muy capaz pero todavía poco confiable y fácil de usar mal. La predictiva sobre personas muchas veces no funciona tan bien como se promete, porque predecir el comportamiento humano es muy difícil. (Narayanan y Kapoor, 2024, cap. 1)"
     },
     {
-     "t": "**Multimodal:** un modelo que combina varios tipos de dato, por ejemplo recibe un texto y genera una imagen. (Prince, 2023, 1.1.5) **Agente:** un sistema que percibe su entorno y actúa sobre él con cierto grado de autonomía, usando herramientas para lograr objetivos, como buscar en la web o completar un formulario. (Rendtorff-Smith et al., 2026; se profundiza en M12)"
+     "t": "**Multimodal:** un modelo que combina varios tipos de dato, por ejemplo recibe un texto y genera una imagen. (Prince, 2023, 1.1.5) **⟦agente|Agente⟧:** un sistema que percibe su entorno y actúa sobre él con cierto grado de autonomía, usando herramientas para lograr objetivos, como buscar en la web o completar un formulario. (Rendtorff-Smith et al., 2026; se profundiza en M12)"
     }
    ],
    "ejemplo": {
@@ -1090,7 +1090,7 @@ window.CONTENIDO = {
      "t": "Hay IA que ayuda y no genera problemas, e IA que plantea dudas: o porque no funciona como se promete, o porque funciona demasiado bien en manos equivocadas. El reconocimiento facial, por ejemplo, puede ser muy preciso y aun así usarse para vigilar a manifestantes. (Narayanan y Kapoor, 2024, cap. 1)"
     },
     {
-     "t": "Uruguay tiene un **Observatorio de IA en el Estado** (2024), que incluyó un primer relevamiento de casos de uso de IA en organismos públicos y una guía de transparencia algorítmica. (Agesic, 2024d) Su listado reúne decenas de iniciativas de organismos uruguayos. (Agesic, s. f.-a)",
+     "t": "Uruguay tiene un **Observatorio de IA en el Estado** (2024), que incluyó un primer relevamiento de casos de uso de IA en organismos públicos y una guía de ⟦transparencia|transparencia⟧ algorítmica. (Agesic, 2024d) Su listado reúne decenas de iniciativas de organismos uruguayos. (Agesic, s. f.-a)",
      "ruta": "F"
     },
     {
@@ -1577,10 +1577,10 @@ window.CONTENIDO = {
      "t": "Para aprender, el modelo lee enormes cantidades de texto (sitios web, libros, artículos) y ajusta miles de millones de valores internos llamados **pesos**. El primer ChatGPT tenía 175.000 millones. Nadie los programó a mano: el modelo los aprende solo. (Mollick, 2024, cap. 1)"
     },
     {
-     "t": "Después viene un ajuste con personas: evaluadores califican respuestas y el modelo se entrena para dar más de las buenas y menos de las malas. Se llama aprendizaje por refuerzo con retroalimentación humana. (Mollick, 2024, cap. 1)"
+     "t": "Después viene un ajuste con personas: evaluadores califican respuestas y el modelo se entrena para dar más de las buenas y menos de las malas. Se llama ⟦refuerzo|aprendizaje por refuerzo⟧ con retroalimentación humana. (Mollick, 2024, cap. 1)"
     },
     {
-     "t": "El modelo también aprende sesgos, errores y falsedades de los textos que leyó. (Mollick, 2024, cap. 1)"
+     "t": "El modelo también aprende ⟦sesgo|sesgos⟧, errores y falsedades de los textos que leyó. (Mollick, 2024, cap. 1)"
     }
    ],
    "ejemplo": {
@@ -2050,7 +2050,7 @@ window.CONTENIDO = {
      "t": "Los errores aparecen sobre todo en datos precisos: números de ley, fechas, cifras, citas textuales, nombres y referencias bibliográficas."
     },
     {
-     "t": "Una guía para empleados públicos lo dice en dos líneas: la IA generativa \"no garantiza la precisión al 100 %\" y, si cita normativa incorrecta, el resultado no se usa. (Asociación Española… Contratación Pública, 2024)"
+     "t": "Una guía para empleados públicos lo dice en dos líneas: la ⟦ia-generativa|IA generativa⟧ \"no garantiza la precisión al 100 %\" y, si cita normativa incorrecta, el resultado no se usa. (Asociación Española… Contratación Pública, 2024)"
     },
     {
      "t": "Un caso real: en 2023, un abogado de Estados Unidos presentó ante un tribunal un escrito con seis casos judiciales que había buscado con ChatGPT. Ninguno existía. El juez lo multó junto con su colega. (Mollick, 2024, cap. 5)"
@@ -2283,7 +2283,7 @@ window.CONTENIDO = {
      "t": "Un estudio con 181 reclutadores encontró que quienes usaban una IA de alta calidad trabajaban con menos cuidado y seguían sus recomendaciones a ciegas, y decidían peor que quienes usaban una IA más floja. El autor lo llamó \"dormirse al volante\". (Mollick, 2024, cap. 6)"
     },
     {
-     "t": "Las decisiones de alto riesgo influidas por IA tienen que validarlas personas. (Government Digital Service, 2025) La IA generativa no toma decisiones administrativas ni sustituye el criterio de quien trabaja en el Estado. (Asociación Española… Contratación Pública, 2024)"
+     "t": "Las decisiones de ⟦alto-riesgo|alto riesgo⟧ influidas por IA tienen que ⟦revision-humana|validarlas personas⟧. (Government Digital Service, 2025) La ⟦ia-generativa|IA generativa⟧ no toma decisiones administrativas ni sustituye el criterio de quien trabaja en el Estado. (Asociación Española… Contratación Pública, 2024)"
     },
     {
      "t": "Antes de usarla, preguntate: ¿hace falta la IA para esta tarea? ¿Qué pasa si se equivoca? (Asociación Española… Contratación Pública, 2024)"
@@ -2407,7 +2407,7 @@ window.CONTENIDO = {
      "t": "La ley también prohíbe transferir datos personales a países u organismos sin un nivel de protección adecuado, salvo excepciones. (Ley N.º 18.331, 2008, art. 23) Por eso, antes de cargar datos personales en una herramienta, hay que saber quién los procesa y dónde."
     },
     {
-     "t": "Si necesitás ayuda con un caso concreto, **anonimizá** la consulta: identificá los datos sensibles, cambialos por términos genéricos, revisá el contexto y confirmá que no se pueda rastrear a la persona. (Asociación Española… Contratación Pública, 2024)"
+     "t": "Si necesitás ayuda con un caso concreto, **⟦anonimizacion|anonimizá⟧** la consulta: identificá los datos sensibles, cambialos por términos genéricos, revisá el contexto y confirmá que no se pueda rastrear a la persona. (Asociación Española… Contratación Pública, 2024)"
     },
     {
      "t": "A veces alcanza con preguntar por la estructura en lugar del caso. En vez de \"respondé el recurso de tal persona contra su multa\", pedí \"¿cuál es la estructura recomendada para responder un recurso contra una sanción de tránsito?\". (Asociación Española… Contratación Pública, 2024)"
@@ -2506,7 +2506,7 @@ window.CONTENIDO = {
     ]
    },
    "esquema": "antes y después de anonimizar. \"Expediente 123/2024 de [nombre] sobre licencia de obra en [calle y número]\" → \"Expediente de licencia de obra en zona residencial del centro\". (Asociación Española… Contratación Pública, 2024, adaptado)",
-   "mito": "\"Si borro el nombre, ya está anonimizado.\" La dirección, el número de expediente o un detalle muy particular también pueden identificar a alguien.",
+   "mito": "\"Si borro el nombre, ya está ⟦anonimizacion|anonimizado⟧.\" La dirección, el número de expediente o un detalle muy particular también pueden identificar a alguien.",
    "cierre": {
     "texto": "¿cómo se llama cambiar los datos que identifican a una persona por términos genéricos?",
     "resp": "anonimizar",
@@ -2647,7 +2647,7 @@ window.CONTENIDO = {
      "t": "Mollick llama **frontera irregular** a la forma de lo que la IA hace bien. Imaginá una muralla invisible: lo que queda adentro, la IA lo hace bien; lo que queda afuera, no. Y tareas que parecen igual de difíciles caen de lados distintos. (Mollick, 2024, cap. 3)"
     },
     {
-     "t": "Ejemplos: escribe muy bien un soneto, pero falla con un poema de exactamente 50 palabras, porque procesa tokens y no palabras. Generar ideas le resulta fácil; hacer cuentas básicas, no tanto. (Mollick, 2024, cap. 3)"
+     "t": "Ejemplos: escribe muy bien un soneto, pero falla con un poema de exactamente 50 palabras, porque procesa ⟦token|tokens⟧ y no palabras. Generar ideas le resulta fácil; hacer cuentas básicas, no tanto. (Mollick, 2024, cap. 3)"
     },
     {
      "t": "Un experimento con casi 800 consultores de Boston Consulting Group comparó a quienes trabajaban con IA y sin ella en 18 tareas típicas. Con IA fueron más rápidos y su trabajo fue mejor evaluado. (Mollick, 2024, cap. 6)"
@@ -3010,7 +3010,7 @@ window.CONTENIDO = {
      "t": "Si una empresa usa IA para elegir a quién contratar, se puede evitar postularse ahí. Cuando la usa un gobierno, las personas no tienen opción. (Narayanan y Kapoor, 2024, cap. 1)"
     },
     {
-     "t": "Por eso la vara es más alta: el Estado tiene que poder explicar sus decisiones, corregirlas y responder por ellas. La Estrategia Nacional de IA pide que la información sobre los sistemas permita a las personas afectadas impugnar los resultados. (Agesic, 2024d, principio 6)"
+     "t": "Por eso la vara es más alta: el Estado tiene que poder explicar sus decisiones, corregirlas y responder por ellas. La Estrategia Nacional de IA pide que la información sobre los sistemas permita a las personas afectadas ⟦impugnar|impugnar⟧ los resultados. (Agesic, 2024d, principio 6)"
     },
     {
      "t": "La recomendación de la OCDE pide dar a quienes resultan perjudicados por un sistema de IA información que les permita cuestionar el resultado. (OCDE, 2024, 1.3)"
@@ -3247,7 +3247,7 @@ window.CONTENIDO = {
      "t": "**Cómo se usa:** el sesgo también aparece cuando las personas confían de más en el sistema, incluso cuando se equivoca. La Estrategia Nacional de IA lo llama sesgo de automatización. (Agesic, 2024d, principio 4)"
     },
     {
-     "t": "La Estrategia pide equipos diversos e interdisciplinarios y datos de calidad para reducir sesgos, y atender a grupos en situación de vulnerabilidad: niñas, niños y adolescentes, personas mayores y personas con discapacidad, entre otros. (Agesic, 2024d, principio 4)"
+     "t": "La Estrategia pide equipos diversos e interdisciplinarios y ⟦calidad-datos|datos de calidad⟧ para reducir sesgos, y atender a grupos en situación de vulnerabilidad: niñas, niños y adolescentes, personas mayores y personas con discapacidad, entre otros. (Agesic, 2024d, principio 4)"
     }
    ],
    "ejemplo": {
@@ -3582,13 +3582,13 @@ window.CONTENIDO = {
      "t": "La OCDE pide informar a las personas cuando interactúan con sistemas de IA, también en el trabajo, y dar información clara sobre los factores y la lógica que llevaron a un resultado, cuando sea posible. (OCDE, 2024, 1.3)"
     },
     {
-     "t": "En Uruguay, AGESIC y la Unidad de Acceso a la Información Pública publicaron en 2024 recomendaciones de transparencia algorítmica para los equipos técnicos de los organismos públicos. (Agesic y UAIP, 2024)"
+     "t": "En Uruguay, AGESIC y la Unidad de ⟦acceso-info|Acceso a la Información Pública⟧ publicaron en 2024 recomendaciones de transparencia algorítmica para los equipos técnicos de los organismos públicos. (Agesic y UAIP, 2024)"
     },
     {
      "t": "Transparentar no implica necesariamente publicar el código: se trata de explicar las características del sistema y de sus datos. Las recomendaciones proponen documentar, entre otras cosas, los datos usados y su origen, el grado de automatización, si interviene una persona antes de decidir, la trazabilidad de las decisiones y la gestión de riesgos para los derechos humanos. (Agesic y UAIP, 2024)"
     },
     {
-     "t": "La Estrategia Nacional de IA agrega que, en el sector público, la transparencia incluye garantizar el acceso a la información pública (Ley 18.381). (Agesic, 2024d, principio 6)"
+     "t": "La Estrategia Nacional de IA agrega que, en el sector público, la transparencia incluye garantizar el ⟦acceso-info|acceso a la información pública⟧ (Ley 18.381). (Agesic, 2024d, principio 6)"
     },
     {
      "t": "En el caso SyRI, la falta de transparencia fue central: ni las personas ni el tribunal podían saber qué datos llevaban a marcar a alguien como de riesgo. (Rechtbank Den Haag, 2020)"
@@ -3708,7 +3708,7 @@ window.CONTENIDO = {
      "t": "También tiene derecho a obtener información sobre los **criterios de valoración** y el programa utilizado. (Ley N.º 18.331, 2008, art. 16)"
     },
     {
-     "t": "La OCDE recomienda dar a quienes se ven perjudicados por un sistema de IA información que les permita cuestionar el resultado. (OCDE, 2024, 1.3) La guía británica pide que las decisiones de alto riesgo influidas por IA las validen personas. (Government Digital Service, 2025)"
+     "t": "La OCDE recomienda dar a quienes se ven perjudicados por un sistema de IA información que les permita cuestionar el resultado. (OCDE, 2024, 1.3) La guía británica pide que las decisiones de ⟦alto-riesgo|alto riesgo⟧ influidas por IA las validen personas. (Government Digital Service, 2025)"
     },
     {
      "t": "En los casos de Países Bajos y Australia, uno de los problemas fue justamente que las personas no podían saber por qué se las acusaba ni reclamar de forma efectiva. (Amnistía Internacional, 2021; Australian Prudential Regulation Authority, 2024)"
@@ -3831,7 +3831,7 @@ window.CONTENIDO = {
      "t": "**Responsabilidad proactiva:** quien trata datos debe adoptar medidas como la privacidad desde el diseño, la privacidad por defecto y la **evaluación de impacto** en la protección de datos. (Ley N.º 18.331, 2008, art. 12)"
     },
     {
-     "t": "En el caso SyRI, el tribunal se apoyó justamente en los principios de transparencia, limitación de la finalidad y minimización de datos. (Rechtbank Den Haag, 2020)"
+     "t": "En el caso SyRI, el tribunal se apoyó justamente en los principios de ⟦transparencia|transparencia⟧, limitación de la finalidad y minimización de datos. (Rechtbank Den Haag, 2020)"
     },
     {
      "t": "La Estrategia pide además cumplir las obligaciones formales (como inscribir las bases de datos y notificar vulneraciones de seguridad) y seguir los lineamientos de la URCDP. (Agesic, 2024d, principio 5)"
@@ -3935,10 +3935,10 @@ window.CONTENIDO = {
    "titulo": "Los marcos internacionales",
    "explicacion": [
     {
-     "t": "**OCDE (2019, revisada en 2024):** fue el primer estándar intergubernamental sobre IA. Tiene cinco principios: crecimiento inclusivo y bienestar; derechos humanos y valores democráticos; transparencia y explicabilidad; robustez y seguridad; y responsabilidad. (OCDE, 2024)"
+     "t": "**OCDE (2019, revisada en 2024):** fue el primer estándar intergubernamental sobre IA. Tiene cinco principios: crecimiento inclusivo y bienestar; derechos humanos y valores democráticos; ⟦transparencia|transparencia⟧ y ⟦explicabilidad|explicabilidad⟧; robustez y seguridad; y responsabilidad. (OCDE, 2024)"
     },
     {
-     "t": "**UNESCO (2021):** la Recomendación sobre la ética de la IA, adoptada por los Estados miembros, propone valores como el respeto de los derechos humanos y la dignidad, y principios como proporcionalidad, equidad y no discriminación, privacidad, supervisión humana, transparencia y responsabilidad. (UNESCO, 2022)"
+     "t": "**UNESCO (2021):** la Recomendación sobre la ética de la IA, adoptada por los Estados miembros, propone valores como el respeto de los derechos humanos y la dignidad, y principios como proporcionalidad, equidad y no discriminación, privacidad, supervisión humana, ⟦transparencia|transparencia⟧ y responsabilidad. (UNESCO, 2022)"
     },
     {
      "t": "La UNESCO es clara en un punto: ningún sistema de IA puede reemplazar la responsabilidad humana final, y como regla, las decisiones de vida o muerte no deben dejarse en manos de la IA. (UNESCO, 2022, párr. 36)"
@@ -4061,13 +4061,13 @@ window.CONTENIDO = {
      "t": "La Estrategia Nacional de IA 2024–2030 tiene diez principios rectores, basados en las recomendaciones de la UNESCO y la OCDE. (Agesic, 2024d)"
     },
     {
-     "t": "Son: IA para el bienestar de las personas y el desarrollo sostenible; fortalecimiento de la democracia; respeto de la dignidad y los derechos humanos; equidad y no discriminación; protección y privacidad de los datos personales; transparencia y explicabilidad; responsabilidad y rendición de cuentas; fiabilidad y seguridad; innovación responsable y segura; y múltiples partes interesadas. (Agesic, 2024d)"
+     "t": "Son: IA para el bienestar de las personas y el desarrollo sostenible; fortalecimiento de la democracia; respeto de la dignidad y los derechos humanos; equidad y no discriminación; protección y privacidad de los datos personales; ⟦transparencia|transparencia⟧ y ⟦explicabilidad|explicabilidad⟧; responsabilidad y rendición de cuentas; fiabilidad y seguridad; innovación responsable y segura; y múltiples partes interesadas. (Agesic, 2024d)"
     },
     {
-     "t": "**Equidad:** atender los impactos diferenciados en grupos en situación de vulnerabilidad y evitar que se reproduzcan estereotipos y sesgos. (Agesic, 2024d, principio 4)"
+     "t": "**Equidad:** atender los impactos diferenciados en grupos en situación de vulnerabilidad y evitar que se reproduzcan estereotipos y ⟦sesgo|sesgos⟧. (Agesic, 2024d, principio 4)"
     },
     {
-     "t": "**Transparencia:** informar a las personas cuando se usa IA y permitir que entiendan e impugnen los resultados. (Agesic, 2024d, principio 6)"
+     "t": "**⟦transparencia|Transparencia⟧:** informar a las personas cuando se usa IA y permitir que entiendan e ⟦impugnar|impugnen⟧ los resultados. (Agesic, 2024d, principio 6)"
     },
     {
      "t": "**Responsabilidad:** definir responsables, asegurar que los sistemas sean auditables y que los procesos de supervisión sean visibles para el público. (Agesic, 2024d, principio 7)"
@@ -4183,7 +4183,7 @@ window.CONTENIDO = {
      "t": "**Persona al mando:** alguien supervisa la actividad general del sistema, incluido su impacto económico, social, legal y ético, y decide cuándo y cómo usarlo. Incluye decidir no usarlo en una situación, fijar márgenes de criterio humano y poder anular una decisión del sistema. (Grupo de Expertos de Alto Nivel sobre IA, 2019)"
     },
     {
-     "t": "La supervisión tiene que ser real. Mollick describe cómo, con una IA muy buena, las personas tienden a \"dormirse al volante\" y aceptar todo. (Mollick, 2024, cap. 6) Y la Estrategia Nacional de IA advierte sobre el sesgo de automatización. (Agesic, 2024d, principio 4)"
+     "t": "La supervisión tiene que ser real. Mollick describe cómo, con una IA muy buena, las personas tienden a \"dormirse al volante\" y aceptar todo. (Mollick, 2024, cap. 6) Y la Estrategia Nacional de IA advierte sobre el ⟦sesgo|sesgo⟧ de automatización. (Agesic, 2024d, principio 4)"
     }
    ],
    "ejemplo": {
@@ -4294,7 +4294,7 @@ window.CONTENIDO = {
      "t": "Cuando una decisión tiene un impacto irreversible o difícil de revertir, la decisión final tiene que ser humana. (UNESCO, 2022, párr. 26)"
     },
     {
-     "t": "Predecir el comportamiento futuro de las personas es especialmente difícil. Muchos sistemas de IA predictiva sobre personas no funcionan como se promete. (Narayanan y Kapoor, 2024, cap. 1)"
+     "t": "Predecir el comportamiento futuro de las personas es especialmente difícil. Muchos sistemas de ⟦ia-predictiva|IA predictiva⟧ sobre personas no funcionan como se promete. (Narayanan y Kapoor, 2024, cap. 1)"
     },
     {
      "t": "Automatizar puede eliminar el margen de criterio humano, que es útil cuando no se puede especificar de antemano cómo tomar cada decisión. (Barocas et al., 2023)"
@@ -4418,10 +4418,10 @@ window.CONTENIDO = {
      "t": "La mayor parte de los datos del Estado son **registros administrativos**: los que se generan al hacer trámites, pagar prestaciones, inscribir nacimientos o dar permisos."
     },
     {
-     "t": "Hay datos **estructurados** (filas y columnas, como una planilla de beneficiarios) y **no estructurados** (textos de expedientes, fotos, audios). Los modelos de lenguaje permiten aprovechar mucho mejor los segundos. (Mollick, 2024, cap. 1)"
+     "t": "Hay datos **estructurados** (filas y columnas, como una planilla de beneficiarios) y **no estructurados** (textos de expedientes, fotos, audios). Los ⟦llm|modelos de lenguaje⟧ permiten aprovechar mucho mejor los segundos. (Mollick, 2024, cap. 1)"
     },
     {
-     "t": "El primer principio de la Estrategia es que la gestión de datos se haga en beneficio de las personas, con respeto de su dignidad y sus derechos en todo el ciclo de vida de los datos. (Agesic, 2024c)"
+     "t": "El primer principio de la Estrategia es que la gestión de datos se haga en beneficio de las personas, con respeto de su dignidad y sus derechos en todo el ⟦ciclo-vida|ciclo de vida⟧ de los datos. (Agesic, 2024c)"
     }
    ],
    "ejemplo": {
@@ -4646,7 +4646,7 @@ window.CONTENIDO = {
      "t": "Los datos también arrastran decisiones pasadas: usar arrestos en lugar de delitos introduce las distorsiones de cómo se vigiló. (Barocas et al., 2023)"
     },
     {
-     "t": "Hasta los modelos de lenguaje reflejan sus datos: cuando se le pidió a ChatGPT un número al azar entre 1 y 100, respondió \"42\" el 10 % de las veces, probablemente porque ese número es muy frecuente en internet por una novela de ciencia ficción. (Mollick, 2024, cap. 5)"
+     "t": "Hasta los ⟦llm|modelos de lenguaje⟧ reflejan sus datos: cuando se le pidió a ChatGPT un número al azar entre 1 y 100, respondió \"42\" el 10 % de las veces, probablemente porque ese número es muy frecuente en internet por una novela de ciencia ficción. (Mollick, 2024, cap. 5)"
     },
     {
      "t": "Para saber si un conjunto de datos sirve, hacen falta **metadatos**: información sobre los datos (qué contienen, de dónde vienen, cuándo se actualizaron, qué significa cada columna). El marco británico pide documentarlos y mantenerlos al día. (Government Data Quality Hub, 2020)"
@@ -4759,13 +4759,13 @@ window.CONTENIDO = {
      "t": "**Gobernanza de datos** es el conjunto de reglas, roles y procesos que definen quién decide sobre los datos, cómo se cuidan y cómo se usan."
     },
     {
-     "t": "La Estrategia Nacional de Datos propone instituir un **Comité Interno de Datos** en cada entidad pública, con las áreas de transparencia, protección de datos, seguridad de la información, datos abiertos y dirección de datos. (Agesic, 2024c)"
+     "t": "La Estrategia Nacional de Datos propone instituir un **Comité Interno de Datos** en cada entidad pública, con las áreas de ⟦transparencia|transparencia⟧, protección de datos, seguridad de la información, ⟦datos-abiertos|datos abiertos⟧ y dirección de datos. (Agesic, 2024c)"
     },
     {
      "t": "También propone designar una **directora o director de datos** en el sector público y crear un mecanismo de coordinación nacional entre comités. (Agesic, 2024c)"
     },
     {
-     "t": "Otras herramientas: un modelo de gobernanza con roles y responsabilidades, identificar los **datos maestros** y sus responsables, estándares para datos de referencia y el repositorio nacional de metadatos. (Agesic, 2024c)"
+     "t": "Otras herramientas: un modelo de gobernanza con roles y responsabilidades, identificar los **datos maestros** y sus responsables, estándares para datos de referencia y el repositorio nacional de ⟦metadatos|metadatos⟧. (Agesic, 2024c)"
     },
     {
      "t": "La Estrategia tiene siete principios: centrado en las personas; valor del dato; calidad; disponibilidad, intercambio y apertura; privacidad y seguridad; innovación responsable; y múltiples partes interesadas. (Agesic, 2024c)"
@@ -4879,10 +4879,10 @@ window.CONTENIDO = {
      "t": "**Base de datos relacional:** organiza los datos en tablas de filas y columnas relacionadas entre sí. Se consulta con **SQL**, el lenguaje estándar para estos sistemas. (IBM, s. f.-b)"
     },
     {
-     "t": "**Almacén de datos** (*data warehouse*): reúne, limpia y prepara datos de muchas fuentes para análisis e informes. Funciona mejor con datos estructurados. (IBM, s. f.-a)"
+     "t": "**Almacén de datos** (*data warehouse*): reúne, limpia y prepara datos de muchas fuentes para análisis e informes. Funciona mejor con datos ⟦estructurados|estructurados⟧. (IBM, s. f.-a)"
     },
     {
-     "t": "**Lago de datos** (*data lake*): guarda grandes volúmenes de datos crudos, en su formato original y a bajo costo. Se usa para aprendizaje automático y ciencia de datos, pero si no se ordena puede convertirse en un \"pantano de datos\". (IBM, s. f.-a)"
+     "t": "**Lago de datos** (*data lake*): guarda grandes volúmenes de datos crudos, en su formato original y a bajo costo. Se usa para ⟦aprendizaje-automatico|aprendizaje automático⟧ y ciencia de datos, pero si no se ordena puede convertirse en un \"pantano de datos\". (IBM, s. f.-a)"
     },
     {
      "t": "Una opción intermedia, el *lakehouse*, combina el almacenamiento flexible del lago con el análisis rápido del almacén. (IBM, s. f.-a)"
@@ -5002,7 +5002,7 @@ window.CONTENIDO = {
      "t": "Una **base de datos vectorial** guarda, gestiona e indexa esos embeddings para buscarlos rápido. (IBM, s. f.-c)"
     },
     {
-     "t": "Se usa en la **generación aumentada por recuperación** (RAG): el asistente primero busca en documentos propios de la organización y después responde apoyado en ellos, lo que ayuda a reducir las alucinaciones. (IBM, s. f.-c) Se profundiza en M12."
+     "t": "Se usa en la **generación aumentada por recuperación** (RAG): el asistente primero busca en documentos propios de la organización y después responde apoyado en ellos, lo que ayuda a reducir las ⟦alucinacion|alucinaciones⟧. (IBM, s. f.-c) Se profundiza en M12."
     },
     {
      "t": "Esta definición viene de una empresa del sector: sirve como referencia general."
@@ -5122,7 +5122,7 @@ window.CONTENIDO = {
     }
    ],
    "ejemplo": {
-    "F": "tu organismo publica en el catálogo la lista de llamados a licitación en formato abierto, con su licencia y sus metadatos.",
+    "F": "tu organismo publica en el catálogo la lista de llamados a licitación en formato abierto, con su licencia y sus ⟦metadatos|metadatos⟧.",
     "C": "una persona arma un mapa de las ferias vecinales de su ciudad con datos del catálogo nacional."
    },
    "preguntas": [
@@ -5449,10 +5449,10 @@ window.CONTENIDO = {
      "t": "La información privada se intercambia solo si su titular dio su consentimiento libre, previo, expreso e informado, en los términos de la Ley 18.331. (Decreto N.º 178/013, 2013, art. 3)"
     },
     {
-     "t": "El principio de finalidad del decreto pide procurar que las personas no tengan que proporcionar información que ya está en poder de otra entidad pública. (Decreto N.º 178/013, 2013, art. 4) Es la idea de \"una sola vez\"."
+     "t": "El ⟦finalidad|principio de finalidad⟧ del decreto pide procurar que las personas no tengan que proporcionar información que ya está en poder de otra entidad pública. (Decreto N.º 178/013, 2013, art. 4) Es la idea de \"una sola vez\"."
     },
     {
-     "t": "La **Plataforma de Interoperabilidad (Agesic, s. f.-b)** de Agesic busca simplificar la integración entre los organismos del Estado. Ofrece servicios para que un organismo consulte a otro y para que publique novedades a las que otros se suscriben, con control de acceso y gestión de metadatos. (Agesic, s. f.-b)"
+     "t": "La **Plataforma de ⟦interoperabilidad|Interoperabilidad⟧ (Agesic, s. f.-b)** de Agesic busca simplificar la integración entre los organismos del Estado. Ofrece servicios para que un organismo consulte a otro y para que publique novedades a las que otros se suscriben, con control de acceso y gestión de ⟦metadatos|metadatos⟧. (Agesic, s. f.-b)"
     },
     {
      "t": "Para la IA esto importa: datos que circulan de forma segura y documentada entre organismos son la base de servicios proactivos y de sistemas que necesitan información de varias fuentes."
@@ -6040,7 +6040,7 @@ window.CONTENIDO = {
     }
    ],
    "ejemplo": {
-    "F": "un organismo alquila servidores virtuales en la nube e instala ahí su sistema de expedientes (IaaS). Otro usa una suite de oficina en línea (SaaS).",
+    "F": "un organismo alquila servidores virtuales en ⟦nube|la nube⟧ e instala ahí su sistema de expedientes (IaaS). Otro usa una suite de oficina en línea (SaaS).",
     "C": "el correo web que usás es SaaS. Una app que le manda tus preguntas a un modelo de IA por API también usa un SaaS por detrás."
    },
    "preguntas": [
@@ -6140,7 +6140,7 @@ window.CONTENIDO = {
      ]
     },
     {
-     "t": "Usar la nube no es lo mismo que perder el control, pero sí importa **dónde** están los datos y los respaldos, y bajo qué ley."
+     "t": "Usar ⟦nube|la nube⟧ no es lo mismo que perder el control, pero sí importa **dónde** están los datos y los respaldos, y bajo qué ley."
     },
     {
      "t": "Las entidades públicas pueden usar servicios de nube: no hay prohibición. Cambian los requisitos según el tipo de entidad y el lugar donde se presta el servicio. (Agesic, 2022)",
@@ -6151,7 +6151,7 @@ window.CONTENIDO = {
      "ruta": "F"
     },
     {
-     "t": "Si hay datos personales y el servicio o los respaldos están fuera del país, puede haber una **transferencia internacional de datos**. A un país adecuado no hace falta autorización especial; a uno no adecuado, hay que acreditar consentimiento, cláusulas contractuales u otras hipótesis de la ley, y hacer una evaluación de impacto. (Agesic, 2022; Ley N.º 18.331, 2008, art. 23)",
+     "t": "Si hay datos personales y el servicio o los respaldos están fuera del país, puede haber una **transferencia internacional de datos**. A un país adecuado no hace falta autorización especial; a uno no adecuado, hay que acreditar consentimiento, cláusulas contractuales u otras hipótesis de la ley, y hacer una ⟦evaluacion-impacto|evaluación de impacto⟧. (Agesic, 2022; Ley N.º 18.331, 2008, art. 23)",
      "ruta": "F"
     },
     {
@@ -6377,16 +6377,16 @@ window.CONTENIDO = {
    "titulo": "Modelos e idiomas",
    "explicacion": [
     {
-     "t": "Los modelos no leen palabras sino **tokens**: pedazos de texto (un carácter, parte de una palabra o una palabra entera). (OpenAI, s. f.)"
+     "t": "Los modelos no leen palabras sino **⟦token|tokens⟧**: pedazos de texto (un carácter, parte de una palabra o una palabra entera). (OpenAI, s. f.)"
     },
     {
-     "t": "Un estudio presentado en NeurIPS 2023 tradujo el mismo texto a muchos idiomas y contó los tokens. El tokenizador de ChatGPT y GPT-4 usaba 1,6 veces más tokens en italiano que en inglés, y hasta 15 veces más en algunas lenguas. (Petrov et al., 2023)"
+     "t": "Un estudio presentado en NeurIPS 2023 tradujo el mismo texto a muchos idiomas y contó los ⟦token|tokens⟧. El tokenizador de ChatGPT y GPT-4 usaba 1,6 veces más tokens en italiano que en inglés, y hasta 15 veces más en algunas lenguas. (Petrov et al., 2023)"
     },
     {
      "t": "En un tokenizador más antiguo (GPT-2), el mismo texto en español necesitaba casi el doble de tokens que en inglés. (Petrov et al., 2023)"
     },
     {
-     "t": "Más tokens implica tres cosas: **más costo** (los servicios cobran por token), **más demora** y **menos texto** dentro de la ventana de contexto. (Petrov et al., 2023)"
+     "t": "Más tokens implica tres cosas: **más costo** (los servicios cobran por token), **más demora** y **menos texto** dentro de la ⟦ventana-contexto|ventana de contexto⟧. (Petrov et al., 2023)"
     },
     {
      "t": "**Latam-GPT** es un proyecto para tener un modelo de IA propio de América Latina, impulsado por el Centro Nacional de Inteligencia Artificial de Chile (CENIA), con apoyo de universidades, fundaciones y bibliotecas de la región, incluido Uruguay. Se lanzó en febrero de 2026. (Montevideo Portal, 2026)"
@@ -6397,7 +6397,7 @@ window.CONTENIDO = {
    ],
    "ejemplo": {
     "F": "al comparar servicios de IA para resumir expedientes, probá con textos reales en español: el precio por token no dice cuántos tokens usa tu idioma.",
-    "C": "si un asistente \"se olvida\" del principio de un texto largo en español, puede ser porque el texto ocupó más tokens de los que entran en su ventana de contexto."
+    "C": "si un asistente \"se olvida\" del principio de un texto largo en español, puede ser porque el texto ocupó más tokens de los que entran en su ⟦ventana-contexto|ventana de contexto⟧."
    },
    "preguntas": [
     {
@@ -6520,13 +6520,13 @@ window.CONTENIDO = {
    "titulo": "Cómo se cobra la IA",
    "explicacion": [
     {
-     "t": "Hay tres formas comunes de pagar la IA: una **suscripción por usuario** (una herramienta de oficina con IA), el **cómputo por hora** (alquilar servidores con GPU en IaaS) y el **pago por tokens** (un modelo por API)."
+     "t": "Hay tres formas comunes de pagar la IA: una **suscripción por usuario** (una herramienta de oficina con IA), el **cómputo por hora** (alquilar servidores con GPU en IaaS) y el **pago por ⟦token|tokens⟧** (un modelo por API)."
     },
     {
-     "t": "En inglés, un token equivale más o menos a 4 caracteres, o a tres cuartos de una palabra. Otros idiomas tienen otra relación. (OpenAI, s. f.)"
+     "t": "En inglés, un ⟦token|token⟧ equivale más o menos a 4 caracteres, o a tres cuartos de una palabra. Otros idiomas tienen otra relación. (OpenAI, s. f.)"
     },
     {
-     "t": "Las API cobran por **millón de tokens**, con un precio para la entrada (lo que mandás) y otro, más alto, para la salida (lo que responde). Por ejemplo, un modelo de Anthropic cuesta USD 2 por millón de tokens de entrada y USD 10 por millón de salida (precios consultados en diciembre de 2026; cambian seguido). (Anthropic, s. f.-b)"
+     "t": "Las ⟦api|API⟧ cobran por **millón de tokens**, con un precio para la entrada (lo que mandás) y otro, más alto, para la salida (lo que responde). Por ejemplo, un modelo de Anthropic cuesta USD 2 por millón de tokens de entrada y USD 10 por millón de salida (precios consultados en diciembre de 2026; cambian seguido). (Anthropic, s. f.-b)"
     },
     {
      "t": "Hay descuentos: procesar por **lotes**, sin respuesta inmediata, cuesta la mitad, y reutilizar un texto que ya se mandó (**caché**) cuesta mucho menos. (Anthropic, s. f.-b)"
@@ -6541,7 +6541,7 @@ window.CONTENIDO = {
    ],
    "ejemplo": {
     "F": "un servicio clasifica 10.000 reclamos por mes; cada uno tiene unos 500 tokens de entrada y 50 de salida. Son 5 millones de tokens de entrada y 500.000 de salida: con los precios del ejemplo, unos USD 10 + USD 5 = USD 15 por mes. Si no necesitan respuesta inmediata, por lotes cuesta la mitad.",
-    "C": "muchas apps te ofrecen una suscripción mensual: pagás lo mismo uses mucho o poco. Una API cobra según lo que uses."
+    "C": "muchas apps te ofrecen una suscripción mensual: pagás lo mismo uses mucho o poco. Una ⟦api|API⟧ cobra según lo que uses."
    },
    "preguntas": [
     {
@@ -6650,7 +6650,7 @@ window.CONTENIDO = {
      "t": "La misma Estrategia propone acuerdos regionales e internacionales para acceder a centros y redes de computación de alto desempeño. (Agesic, 2024d, eje 2) Latam-GPT es un ejemplo de cooperación regional en modelos. (Montevideo Portal, 2026)"
     },
     {
-     "t": "Agesic fijó siete principios para la nube pública en el Estado: transparencia, seguridad y protección de datos por diseño, **autonomía digital**, determinación de responsabilidades, maximización de valor y generación de capacidades. (Agesic, 2023)"
+     "t": "Agesic fijó siete principios para ⟦nube|la nube⟧ pública en el Estado: ⟦transparencia|transparencia⟧, seguridad y protección de datos por diseño, **autonomía digital**, determinación de responsabilidades, maximización de valor y generación de capacidades. (Agesic, 2023)"
     },
     {
      "t": "No hay una respuesta única: un país chico no puede fabricar todos los eslabones. Se trata de equilibrar el acceso a la mejor tecnología con mantener el control de lo esencial."
@@ -6769,10 +6769,10 @@ window.CONTENIDO = {
      "t": "Las **emisiones** dependen de cómo se genera esa electricidad. Hoy los centros de datos explican unos 180 millones de toneladas de CO2 por la electricidad que usan, alrededor del 0,5 % de las emisiones por combustión del mundo. En el escenario base llegarían al 1 % en 2030. Es poco en el total, pero son de los pocos sectores cuyas emisiones crecen. (International Energy Agency, 2025)"
     },
     {
-     "t": "**Entrenar o usar.** Entrenar un modelo grande consume mucha energía de una vez, pero la Agencia dice que el consumo de la IA ya se inclinó claramente hacia la **inferencia**: el uso diario de los modelos ya implementados. (International Energy Agency, 2026)"
+     "t": "**Entrenar o usar.** Entrenar un modelo grande consume mucha energía de una vez, pero la Agencia dice que el consumo de la IA ya se inclinó claramente hacia la **⟦inferencia|inferencia⟧**: el uso diario de los modelos ya implementados. (International Energy Agency, 2026)"
     },
     {
-     "t": "Cada consulta es cada vez más eficiente: una consulta simple de texto consume hoy menos electricidad que tener un televisor prendido el mismo tiempo. Pero generar video, usar modelos de razonamiento o agentes puede consumir cientos o miles de veces más energía por pedido. Y como la IA es más barata, se usa más, así que el consumo total sigue subiendo. (International Energy Agency, 2026)"
+     "t": "Cada consulta es cada vez más eficiente: una consulta simple de texto consume hoy menos electricidad que tener un televisor prendido el mismo tiempo. Pero generar video, usar modelos de razonamiento o ⟦agente|agentes⟧ puede consumir cientos o miles de veces más energía por pedido. Y como la IA es más barata, se usa más, así que el consumo total sigue subiendo. (International Energy Agency, 2026)"
     },
     {
      "t": "La IA también puede ayudar a reducir emisiones en otros sectores, pero la Agencia advierte que no es una solución mágica y no reemplaza a las políticas climáticas. (International Energy Agency, 2025)"
@@ -6895,7 +6895,7 @@ window.CONTENIDO = {
     }
    ],
    "ejemplo": {
-    "F": "al contratar un servicio de IA en la nube, se puede preguntar en qué región están los centros de datos, cuál es su WUE y qué tan estresada está el agua de esa zona.",
+    "F": "al contratar un servicio de IA en ⟦nube|la nube⟧, se puede preguntar en qué región están los centros de datos, cuál es su WUE y qué tan estresada está el agua de esa zona.",
     "C": "que un servicio use energía renovable también reduce su huella de agua, porque generar electricidad con combustibles fósiles usa mucha agua."
    },
    "preguntas": [
@@ -7006,10 +7006,10 @@ window.CONTENIDO = {
      "t": "**Elegir modelos del tamaño justo:** el tamaño de un modelo está muy ligado a su consumo de energía. Un informe de la UNESCO citado por la guía de Data & Society estima que modelos chicos y ajustados a una tarea pueden ahorrar hasta un 90 % de energía manteniendo buena precisión. (Lipstein, 2026)"
     },
     {
-     "t": "**Pedir información al proveedor:** energía por tarea o por token, emisiones de CO2 por tarea, PUE y WUE de sus centros de datos, y tamaño del modelo. No hay que aceptar afirmaciones vagas de \"sustentabilidad\": tienen que explicar su método o sus estándares. (Lipstein, 2026)"
+     "t": "**Pedir información al proveedor:** energía por tarea o por ⟦token|token⟧, emisiones de CO2 por tarea, ⟦pue|PUE⟧ y ⟦wue|WUE⟧ de sus centros de datos, y tamaño del modelo. No hay que aceptar afirmaciones vagas de \"sustentabilidad\": tienen que explicar su método o sus estándares. (Lipstein, 2026)"
     },
     {
-     "t": "**Fijar mínimos para alojar datos:** la guía del PNUMA recomienda, para 2025, centros de datos existentes con un PUE de 1,5 o menos, un WUE de 1,5 litros por kWh o menos y al menos un 50 % de energía renovable, con metas más exigentes cada dos años. (Programa de las Naciones Unidas para el Medio Ambiente, 2025)"
+     "t": "**Fijar mínimos para alojar datos:** la guía del PNUMA recomienda, para 2025, centros de datos existentes con un ⟦pue|PUE⟧ de 1,5 o menos, un ⟦wue|WUE⟧ de 1,5 litros por kWh o menos y al menos un 50 % de energía renovable, con metas más exigentes cada dos años. (Programa de las Naciones Unidas para el Medio Ambiente, 2025)"
     },
     {
      "t": "**Seguir después de firmar:** el contrato puede pedir reportes periódicos de energía y mejoras de eficiencia durante su vigencia. (Lipstein, 2026)"
@@ -7119,10 +7119,10 @@ window.CONTENIDO = {
      "t": "**Por riesgo:** las reglas dependen de cuánto daño puede causar el uso. Es el enfoque del reglamento europeo de IA, con cuatro niveles. (Comisión Europea, 2026)"
     },
     {
-     "t": "**Por principios:** se fijan valores generales (equidad, transparencia, rendición de cuentas) y cada organismo los aplica. Es el enfoque de la Recomendación de la OCDE. (OCDE, 2024) En Uruguay, la ley pide que la estrategia de IA se funde en principios como equidad, no discriminación, responsabilidad, rendición de cuentas, transparencia y auditoría. (Ley N.º 20.212, 2023)"
+     "t": "**Por principios:** se fijan valores generales (equidad, transparencia, rendición de cuentas) y cada organismo los aplica. Es el enfoque de la Recomendación de la OCDE. (OCDE, 2024) En Uruguay, la ley pide que la estrategia de IA se funde en principios como equidad, no discriminación, responsabilidad, rendición de cuentas, ⟦transparencia|transparencia⟧ y auditoría. (Ley N.º 20.212, 2023)"
     },
     {
-     "t": "**Normas técnicas y marcos voluntarios:** guías que las organizaciones adoptan si quieren, como el marco de gestión de riesgos de IA del NIST, que se define como voluntario y no específico de ningún sector. (National Institute of Standards and Technology, 2023)"
+     "t": "**Normas técnicas y marcos voluntarios:** guías que las organizaciones adoptan si quieren, como el ⟦nist-rmf|marco de gestión de riesgos de IA del NIST⟧, que se define como voluntario y no específico de ningún sector. (National Institute of Standards and Technology, 2023)"
     },
     {
      "t": "**Entornos controlados de prueba** (*sandboxes*): espacios temporales y supervisados para probar proyectos innovadores, a veces con excepciones a las reglas. Uruguay los reguló en 2025. (Decreto N.º 276/025, 2025)"
@@ -7241,10 +7241,10 @@ window.CONTENIDO = {
      "t": "**Riesgo inaceptable (prohibido):** usos que se consideran una amenaza para la seguridad y los derechos. Entre ellos: la manipulación dañina, la **puntuación social**, la recolección masiva de imágenes de caras de internet para reconocimiento facial, el reconocimiento de emociones en el trabajo y en la educación, y la identificación biométrica remota en tiempo real por la policía en espacios públicos. (Comisión Europea, 2026)"
     },
     {
-     "t": "**Alto riesgo:** usos permitidos, pero con obligaciones estrictas: evaluación y mitigación de riesgos, datos de calidad para reducir resultados discriminatorios, registro de actividad, documentación detallada, información clara a quien lo usa, supervisión humana, y robustez, ciberseguridad y precisión. Incluye infraestructuras críticas, educación (sistemas que pueden determinar el acceso a la educación, como calificar exámenes), empleo (ordenar currículums), acceso a servicios públicos y privados esenciales, biometría, policía, migración y control de fronteras, y justicia y procesos democráticos. (Comisión Europea, 2026)"
+     "t": "**Alto riesgo:** usos permitidos, pero con obligaciones estrictas: evaluación y mitigación de riesgos, ⟦calidad-datos|datos de calidad⟧ para reducir resultados discriminatorios, registro de actividad, documentación detallada, información clara a quien lo usa, supervisión humana, y robustez, ciberseguridad y precisión. Incluye infraestructuras críticas, educación (sistemas que pueden determinar el acceso a la educación, como calificar exámenes), empleo (ordenar currículums), acceso a servicios públicos y privados esenciales, biometría, policía, migración y control de fronteras, y justicia y procesos democráticos. (Comisión Europea, 2026)"
     },
     {
-     "t": "**Riesgo de transparencia:** hay que avisar. Un chatbot tiene que informar que la persona habla con una máquina, y los deepfakes y ciertos textos generados por IA se tienen que etiquetar. (Comisión Europea, 2026)"
+     "t": "**Riesgo de ⟦transparencia|transparencia⟧:** hay que avisar. Un chatbot tiene que informar que la persona habla con una máquina, y los ⟦deepfake|deepfakes⟧ y ciertos textos generados por IA se tienen que etiquetar. (Comisión Europea, 2026)"
     },
     {
      "t": "**Riesgo mínimo:** sin reglas nuevas, como los filtros de correo no deseado o los videojuegos con IA. (Comisión Europea, 2026)"
@@ -7349,16 +7349,16 @@ window.CONTENIDO = {
      "sub": [
       "**2 de febrero de 2025:** prohibiciones y obligación de alfabetización en IA.",
       "**2 de agosto de 2025:** reglas de gobernanza y obligaciones para modelos de propósito general.",
-      "**2 de agosto de 2026:** aplicación general, incluidas las obligaciones de transparencia.",
-      "**2 de diciembre de 2027:** obligaciones de alto riesgo para las áreas como educación, empleo o servicios públicos.",
-      "**2 de agosto de 2028:** alto riesgo para sistemas que forman parte de productos regulados."
+      "**2 de agosto de 2026:** aplicación general, incluidas las obligaciones de ⟦transparencia|transparencia⟧.",
+      "**2 de diciembre de 2027:** obligaciones de ⟦alto-riesgo|alto riesgo⟧ para las áreas como educación, empleo o servicios públicos.",
+      "**2 de agosto de 2028:** ⟦alto-riesgo|alto riesgo⟧ para sistemas que forman parte de productos regulados."
      ]
     },
     {
      "t": "En noviembre de 2025 la Comisión propuso un paquete de simplificación, el **Ómnibus Digital** sobre IA. Entró en vigor el 27 de julio de 2026 y extendió los plazos de alto riesgo. (Comisión Europea, 2025; Comisión Europea, 2026)"
     },
     {
-     "t": "Los **modelos de propósito general** (los grandes modelos que sirven para muchas tareas) tienen reglas de transparencia y de derechos de autor. Los que tienen riesgo sistémico, además, tienen que evaluar y mitigar esos riesgos. (Comisión Europea, 2026)"
+     "t": "Los **modelos de propósito general** (los grandes modelos que sirven para muchas tareas) tienen reglas de ⟦transparencia|transparencia⟧ y de derechos de autor. Los que tienen riesgo sistémico, además, tienen que evaluar y mitigar esos riesgos. (Comisión Europea, 2026)"
     },
     {
      "t": "Aunque Uruguay no está obligado por el reglamento europeo, muchos proveedores que venden al Estado sí lo están. Y sus categorías sirven como referencia para clasificar los usos propios.",
@@ -7470,7 +7470,7 @@ window.CONTENIDO = {
      "t": "La **Estrategia Nacional de IA 2024–2030** es el marco de política pública. (Agesic, 2024d)"
     },
     {
-     "t": "Se aplican además leyes generales: la **Ley 18.331** de protección de datos personales (Ley N.º 18.331, 2008) y la **Ley 18.381** de acceso a la información pública, que presume pública toda la información en poder de los organismos, salvo excepciones legales. (Ley N.º 18.381, 2008)"
+     "t": "Se aplican además leyes generales: la **Ley 18.331** de protección de datos personales (Ley N.º 18.331, 2008) y la **Ley 18.381** de ⟦acceso-info|acceso a la información pública⟧, que presume pública toda la información en poder de los organismos, salvo excepciones legales. (Ley N.º 18.381, 2008)"
     },
     {
      "t": "Para un sistema de IA en tu organismo, la lista mínima: ¿trata datos personales? (Ley 18.331) ¿Puedo explicar cómo funciona si me lo piden? (Ley 18.381) ¿Sigue las recomendaciones de Agesic? (Ley N.º 20.212, 2023; Agesic y UAIP, 2024)",
@@ -7581,10 +7581,10 @@ window.CONTENIDO = {
    "titulo": "Entornos controlados de prueba en Uruguay",
    "explicacion": [
     {
-     "t": "El **Decreto 276/025** (diciembre de 2025) creó un esquema mínimo de gobernanza para **entornos controlados de prueba** y **espacios de datos**, sobre todo para proyectos de datos e IA. (Decreto N.º 276/025, 2025)"
+     "t": "El **Decreto 276/025** (diciembre de 2025) creó un esquema mínimo de gobernanza para **⟦sandbox|entornos controlados de prueba⟧** y **espacios de datos**, sobre todo para proyectos de datos e IA. (Decreto N.º 276/025, 2025)"
     },
     {
-     "t": "Un entorno controlado de prueba es un espacio de experimentación **temporal**, para un ámbito y un público definidos, bajo supervisión de entidades públicas que pueden dar excepciones regulatorias o autorizaciones especiales. (Decreto N.º 276/025, 2025)"
+     "t": "Un ⟦sandbox|entorno controlado de prueba⟧ es un espacio de experimentación **temporal**, para un ámbito y un público definidos, bajo supervisión de entidades públicas que pueden dar excepciones regulatorias o autorizaciones especiales. (Decreto N.º 276/025, 2025)"
     },
     {
      "t": "Lo evalúa un **Comité Técnico** presidido por Agesic, con la URCDP, el Ministerio de Industria, Energía y Minería y la ANII. Agesic lo aprueba solo con informe favorable del Comité. (Decreto N.º 276/025, 2025)"
@@ -7593,7 +7593,7 @@ window.CONTENIDO = {
      "t": "Garantías: dura **dos años como máximo**; las excepciones no pueden violar la ley, la Constitución ni los derechos humanos; los proyectos tienen que estimar los perjuicios posibles y cómo se reparan; y son **públicos**, salvo las excepciones de la Ley 18.381. (Decreto N.º 276/025, 2025)"
     },
     {
-     "t": "El decreto define sistema de IA como un sistema basado en máquinas que infiere, a partir de lo que recibe, salidas como predicciones, contenidos, recomendaciones o decisiones. (Decreto N.º 276/025, 2025)"
+     "t": "El decreto define sistema de IA como un sistema basado en máquinas que ⟦inferencia|infiere⟧, a partir de lo que recibe, salidas como predicciones, contenidos, recomendaciones o decisiones. (Decreto N.º 276/025, 2025)"
     }
    ],
    "ejemplo": {
@@ -7695,7 +7695,7 @@ window.CONTENIDO = {
    "titulo": "Clasificar usos del Estado por riesgo",
    "explicacion": [
     {
-     "t": "Muchos usos de IA del Estado tocan áreas que el reglamento europeo considera de **alto riesgo**: acceso a servicios públicos esenciales, educación, empleo, policía, migración y justicia. (Comisión Europea, 2026)"
+     "t": "Muchos usos de IA del Estado tocan áreas que el reglamento europeo considera de **⟦alto-riesgo|alto riesgo⟧**: acceso a servicios públicos esenciales, educación, empleo, policía, migración y justicia. (Comisión Europea, 2026)"
     },
     {
      "t": "Los casos de M3 (las asignaciones neerlandesas, Robodebt, SyRI) eran de esas áreas: decisiones sobre prestaciones o fraude que afectaban derechos."
@@ -7704,7 +7704,7 @@ window.CONTENIDO = {
      "t": "Para clasificar un uso, conviene preguntar: ¿la decisión afecta derechos o el acceso a un servicio? ¿Quién queda afectado si se equivoca? ¿Hay una persona que revisa? ¿Hay algo que la persona tenga que saber, como que habla con una máquina?"
     },
     {
-     "t": "Clasificar sirve para decidir cuánto control poner: un uso de riesgo mínimo puede avanzar rápido; uno de alto riesgo necesita evaluación de impacto, documentación y supervisión humana. (Comisión Europea, 2026; National Institute of Standards and Technology, 2023)"
+     "t": "Clasificar sirve para decidir cuánto control poner: un uso de riesgo mínimo puede avanzar rápido; uno de ⟦alto-riesgo|alto riesgo⟧ necesita ⟦evaluacion-impacto|evaluación de impacto⟧, documentación y supervisión humana. (Comisión Europea, 2026; National Institute of Standards and Technology, 2023)"
     }
    ],
    "ejemplo": {
@@ -7820,7 +7820,7 @@ window.CONTENIDO = {
      ]
     },
     {
-     "t": "Las funciones no son una lista de control ni pasos fijos: se aplican de forma continua en todo el ciclo de vida del sistema. (National Institute of Standards and Technology, 2023)"
+     "t": "Las funciones no son una lista de control ni pasos fijos: se aplican de forma continua en todo el ⟦ciclo-vida|ciclo de vida⟧ del sistema. (National Institute of Standards and Technology, 2023)"
     },
     {
      "t": "Entre los resultados de \"gobernar\", el marco pide tener mecanismos para hacer un **inventario** de los sistemas de IA, roles y responsabilidades claros, revisiones periódicas y procesos para retirar sistemas de forma segura. (National Institute of Standards and Technology, 2023)"
@@ -7941,7 +7941,7 @@ window.CONTENIDO = {
      "t": "**Helsinki** tiene un registro de IA que explica en qué servicios y cómo usa la ciudad la IA. Para cada sistema muestra una descripción, cuándo se usa, quién lo supervisa y cómo funciona. (City of Helsinki, s. f.)"
     },
     {
-     "t": "**Ámsterdam** publica sus algoritmos en el registro nacional de los Países Bajos: unos veinte sistemas, separados en algoritmos de impacto y otros, con su estado (en uso, en desarrollo, fuera de uso) y sus evaluaciones de impacto. (Het Algoritmeregister, s. f.)"
+     "t": "**Ámsterdam** publica sus algoritmos en el registro nacional de los Países Bajos: unos veinte sistemas, separados en algoritmos de impacto y otros, con su estado (en uso, en desarrollo, fuera de uso) y sus ⟦evaluacion-impacto|evaluaciones de impacto⟧. (Het Algoritmeregister, s. f.)"
     },
     {
      "t": "El **Reino Unido** tiene un estándar de registro (Government Digital Service, 2023) obligatorio para los ministerios y para ciertos organismos que prestan servicios al público. La información tiene que ser completa, abierta, entendible y de fácil acceso. (Government Digital Service, 2023)"
@@ -7950,7 +7950,7 @@ window.CONTENIDO = {
      "t": "En **Chile**, el GobLab de la Universidad Adolfo Ibáñez mantiene una plataforma para conocer cómo el Estado automatiza decisiones, con un repositorio de algoritmos públicos. (GobLab UAI, s. f.)"
     },
     {
-     "t": "En Uruguay, las recomendaciones de transparencia algorítmica de Agesic proponen documentar los datos, el grado de automatización y la intervención humana. (Agesic y UAIP, 2024)"
+     "t": "En Uruguay, las recomendaciones de ⟦transparencia|transparencia⟧ algorítmica de Agesic proponen documentar los datos, el grado de automatización y la intervención humana. (Agesic y UAIP, 2024)"
     }
    ],
    "ejemplo": {
@@ -8068,11 +8068,11 @@ window.CONTENIDO = {
      "t": "Si el organismo se niega o no responde en plazo, se puede presentar una **acción de acceso a la información** ante la Justicia. (Ley N.º 18.381, 2008, arts. 22 y 23)"
     },
     {
-     "t": "La Estrategia Nacional de IA dice que, en el sector público, la transparencia incluye garantizar el acceso a la información pública sobre los sistemas de IA. (Agesic, 2024d, principio 6)"
+     "t": "La Estrategia Nacional de IA dice que, en el sector público, la ⟦transparencia|transparencia⟧ incluye garantizar el acceso a la información pública sobre los sistemas de IA. (Agesic, 2024d, principio 6)"
     }
    ],
    "ejemplo": {
-    "F": "si recibís un pedido sobre el sistema de priorización de tu oficina, tener la ficha de transparencia y el inventario al día hace que la respuesta sea rápida.",
+    "F": "si recibís un pedido sobre el sistema de priorización de tu oficina, tener la ficha de transparencia y el ⟦inventario|inventario⟧ al día hace que la respuesta sea rápida.",
     "C": "un pedido posible: \"Solicito saber si el organismo usa sistemas de IA para asignar turnos, qué datos usan, si interviene una persona en la decisión y quién es responsable.\""
    },
    "preguntas": [
@@ -8172,7 +8172,7 @@ window.CONTENIDO = {
      ]
     },
     {
-     "t": "La IA generativa reduce el tiempo y el esfuerzo que necesitan los delincuentes para engañar. Les permite escribir mensajes sin errores, traducirlos, armar perfiles falsos y crear sitios con chats que parecen reales. (FBI, 2024)"
+     "t": "La ⟦ia-generativa|IA generativa⟧ reduce el tiempo y el esfuerzo que necesitan los delincuentes para engañar. Les permite escribir mensajes sin errores, traducirlos, armar perfiles falsos y crear sitios con chats que parecen reales. (FBI, 2024)"
     },
     {
      "t": "Por eso las faltas de ortografía ya no alcanzan como señal. Las señales que siguen sirviendo son:",
@@ -8429,7 +8429,7 @@ window.CONTENIDO = {
      "t": "**Señales para frenar:** contacto que no pediste, urgencia, presión emocional, pedido de secreto, pagos por transferencia, criptomonedas o tarjetas de regalo, y alguien que quiere sacar la conversación de los canales oficiales. (Ministerio del Interior, 2026a)"
     },
     {
-     "t": "**En las organizaciones:** verificar en varios pasos las transacciones, con confirmación presencial para sumas grandes, y capacitar al personal sobre deepfakes e ingeniería social. (Ministerio del Interior, 2026a)"
+     "t": "**En las organizaciones:** verificar en varios pasos las transacciones, con confirmación presencial para sumas grandes, y capacitar al personal sobre ⟦deepfake|deepfakes⟧ e ingeniería social. (Ministerio del Interior, 2026a)"
     },
     {
      "t": "Hablar con alguien de confianza antes de decidir también es un segundo canal. (Ministerio del Interior, 2025a; Ministerio del Interior, 2026a)"
@@ -8670,7 +8670,7 @@ window.CONTENIDO = {
      "t": "En M2 vimos qué datos no hay que cargar en una herramienta externa. Acá vemos el otro lado: cómo un sistema de IA puede dejar salir información."
     },
     {
-     "t": "**Divulgación de información sensible** es uno de los diez riesgos principales de OWASP para aplicaciones con modelos de lenguaje: el sistema puede mostrar en sus respuestas datos personales, financieros o de salud, secretos de una organización o credenciales. Un ejemplo de la lista: una persona recibe en la respuesta datos personales de otra. (OWASP Gen AI Security Project, 2025)"
+     "t": "**Divulgación de información sensible** es uno de los diez riesgos principales de ⟦owasp|OWASP⟧ para aplicaciones con ⟦llm|modelos de lenguaje⟧: el sistema puede mostrar en sus respuestas datos personales, financieros o de salud, secretos de una organización o credenciales. Un ejemplo de la lista: una persona recibe en la respuesta datos personales de otra. (OWASP Gen AI Security Project, 2025)"
     },
     {
      "t": "**Memorización.** Un estudio de 2021 mostró que se pueden extraer textos exactos de los datos de entrenamiento de un modelo con solo hacerle preguntas. En GPT-2 encontraron 604 fragmentos memorizados, entre ellos nombres, teléfonos y correos de personas, aunque cada uno aparecía en un solo documento. Los modelos más grandes eran más vulnerables. (Carlini et al., 2021)"
@@ -8784,7 +8784,7 @@ window.CONTENIDO = {
    "titulo": "Inyección de instrucciones",
    "explicacion": [
     {
-     "t": "Un modelo de lenguaje recibe todo como texto: las instrucciones de quien lo configuró, el pedido de la persona y los documentos que lee. Si en ese texto hay órdenes nuevas, puede obedecerlas. Eso es la **inyección de instrucciones** (*prompt injection*), el riesgo número uno de OWASP. (OWASP Gen AI Security Project, 2025)"
+     "t": "Un ⟦llm|modelo de lenguaje⟧ recibe todo como texto: las instrucciones de quien lo configuró, el pedido de la persona y los documentos que lee. Si en ese texto hay órdenes nuevas, puede obedecerlas. Eso es la **inyección de instrucciones** (*prompt injection*), el riesgo número uno de ⟦owasp|OWASP⟧. (OWASP Gen AI Security Project, 2025)"
     },
     {
      "t": "**Directa:** la persona que escribe intenta cambiar el comportamiento del sistema, por ejemplo para que un chatbot de atención le muestre datos privados. (OWASP Gen AI Security Project, 2025)"
@@ -8796,7 +8796,7 @@ window.CONTENIDO = {
      "t": "Un estudio de 2023 mostró que estas aplicaciones borran la línea entre datos e instrucciones: alguien puede atacar sin acceso directo al sistema, solo poniendo instrucciones donde el sistema las va a leer. Lo probaron contra sistemas reales. (Greshake et al., 2023)"
     },
     {
-     "t": "OWASP dice que no está claro que haya métodos infalibles para prevenirla. Mitigaciones: limitar lo que el sistema puede hacer, filtrar entradas y salidas, separar y marcar el contenido externo como no confiable, pedir aprobación humana para acciones de riesgo y hacer pruebas adversarias. (OWASP Gen AI Security Project, 2025)"
+     "t": "⟦owasp|OWASP⟧ dice que no está claro que haya métodos infalibles para prevenirla. Mitigaciones: limitar lo que el sistema puede hacer, filtrar entradas y salidas, separar y marcar el contenido externo como no confiable, pedir aprobación humana para acciones de riesgo y hacer pruebas adversarias. (OWASP Gen AI Security Project, 2025)"
     }
    ],
    "ejemplo": {
@@ -8904,10 +8904,10 @@ window.CONTENIDO = {
      "t": "Un **agente** es un sistema de IA que no solo responde: también actúa, por ejemplo envía correos, modifica archivos o consulta sistemas."
     },
     {
-     "t": "OWASP llama **agencia excesiva** al riesgo de que el sistema haga acciones dañinas. Tiene tres causas: demasiadas funciones, demasiados permisos y demasiada autonomía. (OWASP Gen AI Security Project, 2025)"
+     "t": "⟦owasp|OWASP⟧ llama **agencia excesiva** al riesgo de que el sistema haga acciones dañinas. Tiene tres causas: demasiadas funciones, demasiados permisos y demasiada autonomía. (OWASP Gen AI Security Project, 2025)"
     },
     {
-     "t": "Se combina con la inyección de instrucciones: si alguien engaña a un agente que tiene muchos permisos, el daño es mayor. (OWASP Gen AI Security Project, 2025; Greshake et al., 2023)"
+     "t": "Se combina con la ⟦inyeccion|inyección de instrucciones⟧: si alguien engaña a un agente que tiene muchos permisos, el daño es mayor. (OWASP Gen AI Security Project, 2025; Greshake et al., 2023)"
     },
     {
      "t": "Mitigaciones: darle solo las funciones que necesita, con los permisos mínimos; que actúe con los permisos de la persona usuaria y no con los de un administrador; pedir aprobación humana para acciones de alto impacto; controlar las autorizaciones en los sistemas de destino y no en el modelo; y registrar lo que hace. (OWASP Gen AI Security Project, 2025)"
@@ -9008,10 +9008,10 @@ window.CONTENIDO = {
    "titulo": "Envenenamiento y ejemplos adversarios",
    "explicacion": [
     {
-     "t": "Además de los ataques informáticos de siempre, los sistemas de IA tienen vulnerabilidades propias. Se las llama, en conjunto, **aprendizaje automático adversario**: hacer que el modelo clasifique mal, que permita acciones no autorizadas o que revele información. (National Cyber Security Centre et al., 2023)"
+     "t": "Además de los ataques informáticos de siempre, los sistemas de IA tienen vulnerabilidades propias. Se las llama, en conjunto, **⟦aprendizaje-automatico|aprendizaje automático⟧ adversario**: hacer que el modelo clasifique mal, que permita acciones no autorizadas o que revele información. (National Cyber Security Centre et al., 2023)"
     },
     {
-     "t": "**Envenenamiento de datos:** alguien manipula los datos con los que se entrena o ajusta un modelo para meterle errores, sesgos o puertas traseras. Un ejemplo de OWASP: un competidor crea documentos falsos para que entren al entrenamiento. (OWASP Gen AI Security Project, 2025)"
+     "t": "**Envenenamiento de datos:** alguien manipula los datos con los que se entrena o ajusta un modelo para meterle errores, ⟦sesgo|sesgos⟧ o puertas traseras. Un ejemplo de ⟦owasp|OWASP⟧: un competidor crea documentos falsos para que entren al entrenamiento. (OWASP Gen AI Security Project, 2025)"
     },
     {
      "t": "**Ejemplos adversarios:** entradas con cambios mínimos, hechos a propósito, que engañan al modelo. En un estudio clásico, una foto de un panda que el modelo reconocía con un 57,7 % de confianza pasó a ser clasificada como \"gibón\" con un 99,3 % de confianza, después de agregarle una perturbación imperceptible. (Goodfellow et al., 2015)"
@@ -9125,10 +9125,10 @@ window.CONTENIDO = {
    "titulo": "Mapas de amenazas: OWASP y MITRE ATLAS",
    "explicacion": [
     {
-     "t": "**OWASP Top 10 para aplicaciones con modelos de lenguaje (2025)** reúne los diez riesgos principales: inyección de instrucciones, divulgación de información sensible, cadena de suministro, envenenamiento de datos y modelos, manejo inadecuado de las salidas, agencia excesiva, filtración de las instrucciones del sistema, debilidades en vectores y embeddings, desinformación y consumo sin límite. (OWASP Gen AI Security Project, 2025)"
+     "t": "**OWASP Top 10 para aplicaciones con ⟦llm|modelos de lenguaje⟧ (2025)** reúne los diez riesgos principales: ⟦inyeccion|inyección de instrucciones⟧, ⟦info-sensible|divulgación de información sensible⟧, cadena de suministro, ⟦envenenamiento|envenenamiento⟧ de datos y modelos, manejo inadecuado de las salidas, agencia excesiva, filtración de las instrucciones del sistema, debilidades en vectores y ⟦embedding|embeddings⟧, desinformación y consumo sin límite. (OWASP Gen AI Security Project, 2025)"
     },
     {
-     "t": "**MITRE ATLAS** es una base de conocimiento de tácticas, técnicas y casos de ataques contra sistemas de aprendizaje automático, construida sobre el modelo de MITRE ATT&CK. (National Cyber Security Centre et al., 2023)"
+     "t": "**MITRE ATLAS** es una base de conocimiento de tácticas, técnicas y casos de ataques contra sistemas de ⟦aprendizaje-automatico|aprendizaje automático⟧, construida sobre el modelo de MITRE ATT&CK. (National Cyber Security Centre et al., 2023)"
     },
     {
      "t": "Sirven para **modelar amenazas**: antes de implementar un sistema, revisar cuáles de esos riesgos aplican y qué impacto tendrían. Las guías de desarrollo seguro piden hacer ese análisis y documentar las decisiones. (National Cyber Security Centre et al., 2023)"
@@ -9241,25 +9241,25 @@ window.CONTENIDO = {
      "t": "La Estrategia Nacional de Ciberseguridad de Uruguay advierte que el auge de la desinformación afecta la cohesión social y puede usarse para desestabilizar la gobernanza y erosionar la credibilidad de las instituciones. (Agesic, 2024a)"
     },
     {
-     "t": "La IA generativa abarata producir textos, imágenes, audios y videos falsos convincentes. Un estudio sobre inyección indirecta también advirtió que los asistentes que leen la web pueden contaminar el ecosistema de información si leen fuentes manipuladas. (Greshake et al., 2023)"
+     "t": "La ⟦ia-generativa|IA generativa⟧ abarata producir textos, imágenes, audios y videos falsos convincentes. Un estudio sobre inyección indirecta también advirtió que los asistentes que leen la web pueden contaminar el ecosistema de información si leen fuentes manipuladas. (Greshake et al., 2023)"
     },
     {
      "t": "**Procedencia del contenido (Coalition for Content Provenance and Authenticity, s. f.):** un estándar abierto, impulsado por una coalición de empresas tecnológicas y medios, que agrega a un archivo \"credenciales de contenido\": de dónde viene y qué ediciones tuvo, como una etiqueta nutricional del contenido digital. Si alguien altera esa información, se nota. (Coalition for Content Provenance and Authenticity, s. f.)"
     },
     {
-     "t": "**Sus límites:** la procedencia no dice si el contenido es verdadero; puede estar incompleta; los metadatos se pueden borrar; y agregarla es opcional, así que no tenerla no prueba que algo sea falso. La propia coalición dice que no es una cura para la desinformación. (Coalition for Content Provenance and Authenticity, s. f.)"
+     "t": "**Sus límites:** la procedencia no dice si el contenido es verdadero; puede estar incompleta; los ⟦metadatos|metadatos⟧ se pueden borrar; y agregarla es opcional, así que no tenerla no prueba que algo sea falso. La propia coalición dice que no es una cura para la desinformación. (Coalition for Content Provenance and Authenticity, s. f.)"
     },
     {
      "t": "La Estrategia de Ciudadanía Digital incluye entre las habilidades a desarrollar reconocer fuentes confiables, detectar la desinformación y entender cómo los algoritmos jerarquizan lo que vemos. (Agesic, 2024b)"
     },
     {
-     "t": "La Estrategia de Ciberseguridad prevé evaluar, con plataformas y medios, procedimientos para identificar y neutralizar desinformación en tiempo real, y crear un programa de vocería para comunicar incidentes desde los organismos. (Agesic, 2024a) Si circula un deepfake de una autoridad, la respuesta institucional tiene que ser rápida, por los canales oficiales y con el protocolo de M7.1. (CERTuy, 2026)",
+     "t": "La Estrategia de Ciberseguridad prevé evaluar, con plataformas y medios, procedimientos para identificar y neutralizar desinformación en tiempo real, y crear un programa de vocería para comunicar incidentes desde los organismos. (Agesic, 2024a) Si circula un ⟦deepfake|deepfake⟧ de una autoridad, la respuesta institucional tiene que ser rápida, por los canales oficiales y con el protocolo de M7.1. (CERTuy, 2026)",
      "ruta": "F"
     }
    ],
    "ejemplo": {
     "F": "circula un audio falso de la directora anunciando un cierre. El organismo desmiente por sus canales oficiales en la primera hora y reporta el caso.",
-    "C": "una foto viral sin credenciales de contenido no es automáticamente falsa, pero merece la lectura lateral de M2."
+    "C": "una foto viral sin credenciales de contenido no es automáticamente falsa, pero merece la ⟦lectura-lateral|lectura lateral⟧ de M2."
    },
    "preguntas": [
     {
@@ -9364,10 +9364,10 @@ window.CONTENIDO = {
      "t": "El Centro Nacional de Ciberseguridad del Reino Unido (NCSC) concluyó en 2024 que la IA casi con certeza va a aumentar el volumen y el impacto de los ciberataques, y que baja la barrera de entrada para delincuentes novatos. (National Cyber Security Centre, 2024)"
     },
     {
-     "t": "Dice también que la IA generativa ya permite interacciones convincentes con las víctimas, lo que potencia el phishing y la ingeniería social que vimos en M7.1. (National Cyber Security Centre, 2024)"
+     "t": "Dice también que la ⟦ia-generativa|IA generativa⟧ ya permite interacciones convincentes con las víctimas, lo que potencia el ⟦phishing|phishing⟧ y la ingeniería social que vimos en M7.1. (National Cyber Security Centre, 2024)"
     },
     {
-     "t": "Del lado de la defensa, la IA puede mejorar la **detección y priorización** de ataques e identificar correos maliciosos y campañas de phishing. El NCSC dice que parte del aumento de la amenaza se compensará con ese uso defensivo. (National Cyber Security Centre, 2024)"
+     "t": "Del lado de la defensa, la IA puede mejorar la **detección y priorización** de ataques e identificar correos maliciosos y campañas de ⟦phishing|phishing⟧. El NCSC dice que parte del aumento de la amenaza se compensará con ese uso defensivo. (National Cyber Security Centre, 2024)"
     },
     {
      "t": "La Estrategia Nacional de Ciberseguridad de Uruguay se vincula con la Estrategia de IA para aprovechar esta tecnología en la detección y respuesta a incidentes. (Agesic, 2024a)"
@@ -9480,12 +9480,12 @@ window.CONTENIDO = {
      "t": "En 2023, el NCSC del Reino Unido, la CISA de Estados Unidos y agencias de muchos países, entre ellas el CSIRT de Gobierno de Chile, publicaron guías conjuntas para el desarrollo seguro de sistemas de IA. (National Cyber Security Centre et al., 2023)"
     },
     {
-     "t": "Parten de un principio: la seguridad tiene que ser un requisito central durante todo el ciclo de vida del sistema, no algo secundario. Y los proveedores deben hacerse cargo de la seguridad de quienes usan sus productos. (National Cyber Security Centre et al., 2023)"
+     "t": "Parten de un principio: la seguridad tiene que ser un requisito central durante todo el ⟦ciclo-vida|ciclo de vida⟧ del sistema, no algo secundario. Y los proveedores deben hacerse cargo de la seguridad de quienes usan sus productos. (National Cyber Security Centre et al., 2023)"
     },
     {
      "t": "Las organizan en cuatro etapas: (National Cyber Security Centre et al., 2023)",
      "sub": [
-      "**Diseño seguro:** formar al personal en las amenazas, modelar los riesgos y confirmar que la IA es la herramienta adecuada.",
+      "**Diseño seguro:** formar al personal en las amenazas, ⟦modelar-amenazas|modelar los riesgos⟧ y confirmar que la IA es la herramienta adecuada.",
       "**Desarrollo seguro:** cuidar la cadena de suministro, inventariar y proteger los activos (modelos, datos, instrucciones, registros) y documentarlos.",
       "**Despliegue seguro:** proteger la infraestructura y el modelo, tener un plan de incidentes y publicar solo después de pruebas como el *red teaming*.",
       "**Operación y mantenimiento seguros:** monitorear el comportamiento y las entradas del sistema, actualizar de forma segura y compartir lecciones aprendidas."
@@ -9597,7 +9597,7 @@ window.CONTENIDO = {
      "t": "Tiene **ocho pilares**: gobernanza, marco normativo, ciberdelitos, ciberdefensa, infraestructuras de información crítica, cultura de la ciberseguridad, ecosistema e industria, y política internacional. (Agesic, 2024a)"
     },
     {
-     "t": "Para dimensionar: en 2023 el CERTuy atendió **4.968 incidentes**; el 1 % fue de severidad alta o muy alta. (Agesic, 2024a)"
+     "t": "Para dimensionar: en 2023 el ⟦certuy|CERTuy⟧ atendió **4.968 incidentes**; el 1 % fue de severidad alta o muy alta. (Agesic, 2024a)"
     },
     {
      "t": "El **Marco de Ciberseguridad** de Agesic (versión 5.0, octubre de 2026) es una herramienta de referencia organizada en seis funciones: **gobernar, identificar, proteger, detectar, responder y recuperar**, con perfiles básico, estándar y avanzado. (Agesic, 2026b)"
@@ -9837,7 +9837,7 @@ window.CONTENIDO = {
       "**Analítica predictiva:** esfuerzo alto, impacto muy alto; pide muchos datos y capacidades.",
       "**Visión por computadora:** esfuerzo alto, impacto alto; exige mucha infraestructura y tiene regulación alta.",
       "**Internet de las cosas y sensores:** esfuerzo alto, impacto alto.",
-      "**Agentes autónomos:** esfuerzo muy alto; impacto alto en potencia, pero hoy es lo que menos se adopta."
+      "**⟦agente|Agentes autónomos⟧:** esfuerzo muy alto; impacto alto en potencia, pero hoy es lo que menos se adopta."
      ]
     },
     {
@@ -9940,7 +9940,7 @@ window.CONTENIDO = {
    "titulo": "Ciclo de vida y equipo",
    "explicacion": [
     {
-     "t": "Un proyecto de IA no termina al instalarse. Las guías internacionales de desarrollo seguro lo dividen en diseño, desarrollo, despliegue y operación, y el marco del NIST pide gestionar los riesgos en todo el ciclo de vida, incluido el retiro seguro del sistema. (National Cyber Security Centre et al., 2023; National Institute of Standards and Technology, 2023)"
+     "t": "Un proyecto de IA no termina al instalarse. Las guías internacionales de desarrollo seguro lo dividen en diseño, desarrollo, despliegue y operación, y el ⟦nist-rmf|marco del NIST⟧ pide gestionar los riesgos en todo el ciclo de vida, incluido el retiro seguro del sistema. (National Cyber Security Centre et al., 2023; National Institute of Standards and Technology, 2023)"
     },
     {
      "t": "Si la IA queda solo en manos del área de tecnología, el gobierno pierde capacidad de decidir sobre lo que más importa: qué problemas resolver, con qué datos, con qué proveedores y bajo qué reglas. (RIL, 2026a)"
@@ -10051,16 +10051,16 @@ window.CONTENIDO = {
    "titulo": "Probar en pequeño",
    "explicacion": [
     {
-     "t": "El manual de RIL propone probar en pequeño: un problema prioritario, un piloto acotado con revisión humana y una meta medible. Después, decidir si corresponde **escalar, ajustar o detener**. (RIL, 2026a)"
+     "t": "El manual de RIL propone probar en pequeño: un problema prioritario, un piloto acotado con ⟦revision-humana|revisión humana⟧ y una meta medible. Después, decidir si corresponde **escalar, ajustar o detener**. (RIL, 2026a)"
     },
     {
      "t": "Un **espacio de prueba** interno es un lugar seguro, con herramientas habilitadas, donde las personas registran cómo usan la IA. Sirve para detectar usos que conviene escalar a todo el gobierno. (RIL, 2026a)"
     },
     {
-     "t": "Cuando una prueba necesita excepciones a una norma, en Uruguay existe la figura de los **entornos controlados de prueba** (Decreto 276/025): temporales, de hasta dos años, con supervisión y garantías. (Decreto N.º 276/025, 2025)"
+     "t": "Cuando una prueba necesita excepciones a una norma, en Uruguay existe la figura de los **⟦sandbox|entornos controlados de prueba⟧** (Decreto 276/025): temporales, de hasta dos años, con supervisión y garantías. (Decreto N.º 276/025, 2025)"
     },
     {
-     "t": "En el caso hipotético del manual, el primer piloto asiste la clasificación y la respuesta inicial de reclamos, responde solo con documentos autorizados, cita sus fuentes y siempre tiene revisión humana. La IA no decide sanciones, beneficios ni inspecciones. (RIL, 2026a)"
+     "t": "En el caso hipotético del manual, el primer piloto asiste la clasificación y la respuesta inicial de reclamos, responde solo con documentos autorizados, cita sus fuentes y siempre tiene ⟦revision-humana|revisión humana⟧. La IA no decide sanciones, beneficios ni inspecciones. (RIL, 2026a)"
     }
    ],
    "ejemplo": {
@@ -10171,11 +10171,11 @@ window.CONTENIDO = {
      "t": "Una compra pública de IA no define solo un proveedor: puede definir durante años la arquitectura, los datos, los costos y la capacidad futura del Estado. (RIL, 2026a)"
     },
     {
-     "t": "Componentes del **costo total** y la pregunta para el proveedor: (RIL, 2026a)",
+     "t": "Componentes del **⟦costo-total|costo total⟧** y la pregunta para el proveedor: (RIL, 2026a)",
      "sub": [
-      "**Consumo:** ¿cuántos tokens o consultas incluye y cuánto cuesta el excedente?",
+      "**Consumo:** ¿cuántos ⟦token|tokens⟧ o consultas incluye y cuánto cuesta el excedente?",
       "**Integración:** ¿qué hace falta para conectarla con nuestros sistemas?",
-      "**Infraestructura:** ¿dónde corre y quién paga la nube o los servidores?",
+      "**Infraestructura:** ¿dónde corre y quién paga ⟦nube|la nube⟧ o los servidores?",
       "**Ciberseguridad, mantenimiento y soporte:** ¿qué controles incluye y quién actualiza?",
       "**Datos:** ¿quién los mantiene al día y a quién pertenecen?",
       "**Supervisión humana:** ¿cuántas horas del equipo requiere revisar los resultados?"
@@ -10193,7 +10193,7 @@ window.CONTENIDO = {
     }
    ],
    "ejemplo": {
-    "F": "dos ofertas para un asistente: una más barata por licencia, pero que cobra cada consulta excedente y no permite exportar los datos; otra más cara, con consumo incluido y portabilidad. El costo total puede invertir la comparación.",
+    "F": "dos ofertas para un asistente: una más barata por licencia, pero que cobra cada consulta excedente y no permite exportar los datos; otra más cara, con consumo incluido y ⟦portabilidad|portabilidad⟧. El costo total puede invertir la comparación.",
     "C": "como con el celular: el precio del equipo no es todo; importa el plan, los extras y si podés cambiarte de compañía."
    },
    "preguntas": [
@@ -10294,13 +10294,13 @@ window.CONTENIDO = {
      "t": "El manual de RIL lista las cláusulas que no pueden faltar: propiedad, acceso y **portabilidad de los datos**; niveles de servicio y continuidad; seguridad, **auditoría** y reporte de incidentes; qué puede hacer el proveedor con los datos, incluido entrenar modelos; y condiciones de **salida**, migración y transferencia de conocimiento. (RIL, 2026a)"
     },
     {
-     "t": "En Europa, una comunidad de compradores públicos impulsada por la Comisión Europea propuso **cláusulas contractuales modelo** para comprar IA, basadas en las que Ámsterdam desarrolló en 2018. Hay una versión para sistemas de alto riesgo y otra más liviana. (Procurement of AI Community, 2023)"
+     "t": "En Europa, una comunidad de compradores públicos impulsada por la Comisión Europea propuso **cláusulas contractuales modelo** para comprar IA, basadas en las que Ámsterdam desarrolló en 2018. Hay una versión para sistemas de ⟦alto-riesgo|alto riesgo⟧ y otra más liviana. (Procurement of AI Community, 2023)"
     },
     {
      "t": "Entre otras cosas, piden que el proveedor: (Procurement of AI Community, 2023)",
      "sub": [
       "tenga un sistema de **gestión de riesgos** y pruebe el sistema antes de entregarlo;",
-      "aplique **gobernanza de datos**, incluido el examen de posibles sesgos;",
+      "aplique **⟦gobernanza-datos|gobernanza de datos⟧**, incluido el examen de posibles ⟦sesgo|sesgos⟧;",
       "diseñe el sistema para que personas puedan **supervisarlo** y estén atentas al exceso de confianza en la máquina;",
       "ayude a **explicar** cómo se llegó a un resultado para una persona: al menos, los factores clave y qué tendría que cambiar para obtener otro resultado."
      ]
@@ -10309,7 +10309,7 @@ window.CONTENIDO = {
      "t": "Sobre los datos: los datos del organismo le pertenecen al organismo, el proveedor no puede usarlos para otros fines y debe entregarlos o destruirlos cuando se le pida. (Procurement of AI Community, 2023)"
     },
     {
-     "t": "También prevén que el organismo pueda publicar la información del sistema en un **registro de algoritmos** y pedir al proveedor la información necesaria para **auditar** que se cumple. (Procurement of AI Community, 2023)"
+     "t": "También prevén que el organismo pueda publicar la información del sistema en un **⟦registro-algoritmos|registro de algoritmos⟧** y pedir al proveedor la información necesaria para **auditar** que se cumple. (Procurement of AI Community, 2023)"
     },
     {
      "t": "Esas cláusulas no son un contrato completo: no tratan propiedad intelectual, pagos, plazos ni responsabilidad, y se agregan como anexo. (Procurement of AI Community, 2023)"
@@ -10425,24 +10425,24 @@ window.CONTENIDO = {
      "t": "Se completa al comienzo del diseño y otra vez antes de poner el sistema en producción. Los organismos tienen que **publicar** los resultados en el portal de gobierno abierto. (Gobierno de Canadá, s. f.)"
     },
     {
-     "t": "La UNESCO propone una **evaluación de impacto ético**, pensada sobre todo para quienes compran sistemas de IA en el sector público. Analiza si la automatización es la mejor solución, quiénes participan y, para cada principio de su Recomendación, las salvaguardas y los impactos positivos y negativos, a lo largo de todo el ciclo de vida. (UNESCO, 2023)"
+     "t": "La UNESCO propone una **evaluación de impacto ético**, pensada sobre todo para quienes compran sistemas de IA en el sector público. Analiza si la automatización es la mejor solución, quiénes participan y, para cada principio de su Recomendación, las salvaguardas y los impactos positivos y negativos, a lo largo de todo el ⟦ciclo-vida|ciclo de vida⟧. (UNESCO, 2023)"
     },
     {
      "t": "Una versión simple para empezar: la **matriz de riesgo y control** del manual de RIL. (RIL, 2026a)",
      "sub": [
       "**Bajo** (redactar, resumir, traducir): herramientas habilitadas, sin datos personales, revisar antes de publicar.",
-      "**Medio** (priorizar reclamos, clasificar expedientes): fuentes trazables, probar errores y sesgos, validar con una persona antes de actuar.",
+      "**Medio** (priorizar reclamos, clasificar expedientes): fuentes trazables, probar errores y ⟦sesgo|sesgos⟧, validar con una persona antes de actuar.",
       "**Alto** (beneficios, sanciones, inspecciones, decisiones sobre personas): sin resolución automática, decisión humana, registro de evidencias, análisis legal y posibilidad de revocar."
      ]
     },
     {
-     "t": "Si el sistema trata datos personales, en Uruguay corresponde además la evaluación de impacto en protección de datos que vimos en M3 y M5.",
+     "t": "Si el sistema trata datos personales, en Uruguay corresponde además la ⟦evaluacion-impacto|evaluación de impacto⟧ en protección de datos que vimos en M3 y M5.",
      "ruta": "F"
     }
    ],
    "ejemplo": {
     "F": "un sistema que prioriza inspecciones de comercios se evalúa al diseñarlo: afecta a personas y recursos públicos, así que se ubica alto, con decisión humana y registro de evidencias.",
-    "C": "en Canadá, cualquier persona puede buscar en un portal las evaluaciones de impacto publicadas por el gobierno federal."
+    "C": "en Canadá, cualquier persona puede buscar en un portal las ⟦evaluacion-impacto|evaluaciones de impacto⟧ publicadas por el gobierno federal."
    },
    "preguntas": [
     {
@@ -10661,13 +10661,13 @@ window.CONTENIDO = {
      ]
     },
     {
-     "t": "Rosario sancionó en 2025 la **Ordenanza 10.849** para usar IA con reglas: principios de transparencia y supervisión humana, un registro público de algoritmos, el derecho a pedir revisión humana, la identificación visible de los trámites que usan IA y la prohibición de la vigilancia masiva indiscriminada. (RIL, 2026a)"
+     "t": "Rosario sancionó en 2025 la **Ordenanza 10.849** para usar IA con reglas: principios de ⟦transparencia|transparencia⟧ y supervisión humana, un ⟦registro-algoritmos|registro público de algoritmos⟧, el derecho a pedir ⟦revision-humana|revisión humana⟧, la identificación visible de los trámites que usan IA y la prohibición de la vigilancia masiva indiscriminada. (RIL, 2026a)"
     },
     {
      "t": "En Uruguay, el Observatorio de IA en el Estado reúne decenas de iniciativas de organismos públicos. (Agesic, s. f.-a)"
     },
     {
-     "t": "Los casos de M3 (Países Bajos, Robodebt, SyRI) enseñan lo contrario: sistemas de alto riesgo sin evaluación, sin transparencia y sin revisión humana suficiente."
+     "t": "Los casos de M3 (Países Bajos, Robodebt, SyRI) enseñan lo contrario: sistemas de ⟦alto-riesgo|alto riesgo⟧ sin evaluación, sin ⟦transparencia|transparencia⟧ y sin ⟦revision-humana|revisión humana⟧ suficiente."
     }
    ],
    "ejemplo": {
@@ -12328,6 +12328,1728 @@ window.CONTENIDO = {
   }
  },
  "generado": "desde base-conocimiento/",
+ "conceptos": {
+  "sistema-ia": {
+   "termino": "Sistema de IA",
+   "modulo": "M1",
+   "leccion": "M1.1a",
+   "def": "Un sistema basado en máquinas que, a partir de los datos de entrada que recibe, infiere cómo generar salidas como predicciones, contenidos, recomendaciones o decisiones, que pueden influir en entornos reales o virtuales. Es la definición de la OCDE que adoptó Uruguay en su Estrategia Nacional de IA. (Agesic, 2024d; OCDE, 2024)",
+   "ejemplo": "Un sistema recibe el texto de un expediente nuevo (entrada), infiere de qué tema trata y recomienda a qué oficina derivarlo (salida). La derivación cambia el camino del trámite (efecto).",
+   "relacionados": [
+    "inferencia",
+    "ia-predictiva",
+    "ia-generativa"
+   ],
+   "fuentes": [
+    "ENIA",
+    "OCDE"
+   ],
+   "usos": [
+    "M1.1a"
+   ]
+  },
+  "inferencia": {
+   "termino": "Inferencia",
+   "modulo": "M1",
+   "leccion": "M1.1a",
+   "def": "Lo que hace un sistema de IA cuando saca una conclusión a partir de lo que recibe, en lugar de seguir una lista cerrada de instrucciones para cada caso. (Agesic, 2024d; OCDE, 2024) En energía se llama así al uso diario de los modelos ya entrenados, que hoy consume más que el entrenamiento. (International Energy Agency, 2026)",
+   "ejemplo": "",
+   "relacionados": [
+    "sistema-ia",
+    "modelo"
+   ],
+   "fuentes": [
+    "ENIA",
+    "OCDE",
+    "IEA-KQ"
+   ],
+   "usos": [
+    "M1.1a",
+    "M5.6a",
+    "M6.3b"
+   ]
+  },
+  "reglas": {
+   "termino": "Sistema basado en reglas",
+   "modulo": "M1",
+   "leccion": "M1.3a",
+   "def": "Un sistema que sigue instrucciones escritas por especialistas, en lugar de aprender de ejemplos. Existía antes del aprendizaje automático y se sigue usando.",
+   "ejemplo": "",
+   "relacionados": [
+    "aprendizaje-automatico"
+   ],
+   "fuentes": [],
+   "usos": [
+    "M1.3a"
+   ]
+  },
+  "aprendizaje-automatico": {
+   "termino": "Aprendizaje automático",
+   "modulo": "M1",
+   "leccion": "M1.2a",
+   "def": "La parte de la IA que aprende de ejemplos: lo que hace el sistema sale de los datos con los que se entrenó, no de instrucciones escritas línea por línea. Hoy casi se usa como sinónimo de IA, aunque no lo sea. (Prince, 2023, cap. 1)",
+   "ejemplo": "",
+   "relacionados": [
+    "modelo",
+    "supervisado",
+    "no-supervisado",
+    "refuerzo"
+   ],
+   "fuentes": [
+    "PRI"
+   ],
+   "usos": [
+    "M1.2a",
+    "M1.3a",
+    "M4.3a",
+    "M7.3c",
+    "M7.3d"
+   ]
+  },
+  "supervisado": {
+   "termino": "Aprendizaje supervisado",
+   "modulo": "M1",
+   "leccion": "M1.3a",
+   "def": "La familia del aprendizaje automático que aprende de ejemplos con la respuesta correcta, anotada por una persona. Sirve para clasificar (spam o no spam) o para estimar un número (el precio de una casa). (Prince, 2023, cap. 1)",
+   "ejemplo": "",
+   "relacionados": [
+    "no-supervisado",
+    "refuerzo",
+    "datos-etiquetados"
+   ],
+   "fuentes": [
+    "PRI"
+   ],
+   "usos": [
+    "M1.3a"
+   ]
+  },
+  "no-supervisado": {
+   "termino": "Aprendizaje no supervisado",
+   "modulo": "M1",
+   "leccion": "M1.3a",
+   "def": "La familia del aprendizaje automático que aprende de datos sin respuestas y busca su estructura, por ejemplo agrupando casos parecidos. A esta familia pertenecen los modelos generativos. (Prince, 2023, cap. 1)",
+   "ejemplo": "",
+   "relacionados": [
+    "supervisado",
+    "refuerzo",
+    "ia-generativa"
+   ],
+   "fuentes": [
+    "PRI"
+   ],
+   "usos": [
+    "M1.3a"
+   ]
+  },
+  "refuerzo": {
+   "termino": "Aprendizaje por refuerzo",
+   "modulo": "M1",
+   "leccion": "M1.3a",
+   "def": "La familia del aprendizaje automático en la que un agente prueba acciones y recibe recompensas, y así aprende qué le conviene hacer. Por ejemplo, un programa que juega al ajedrez y solo sabe al final si ganó. (Prince, 2023, cap. 1)",
+   "ejemplo": "",
+   "relacionados": [
+    "supervisado",
+    "no-supervisado"
+   ],
+   "fuentes": [
+    "PRI"
+   ],
+   "usos": [
+    "M1.3a",
+    "M2.1a"
+   ]
+  },
+  "red-neuronal": {
+   "termino": "Red neuronal profunda",
+   "modulo": "M1",
+   "leccion": "M1.2b",
+   "def": "Un tipo de modelo capaz de procesar entradas muy grandes, como imágenes, audio o textos largos; hoy son los más potentes y prácticos. Se usan en las tres familias del aprendizaje automático: el aprendizaje profundo no es una cuarta familia, sino una forma de construir los modelos. (Prince, 2023, cap. 1)",
+   "ejemplo": "",
+   "relacionados": [
+    "modelo",
+    "aprendizaje-automatico"
+   ],
+   "fuentes": [
+    "PRI"
+   ],
+   "usos": [
+    "M1.1b",
+    "M1.2b",
+    "M1.3a"
+   ]
+  },
+  "modelo": {
+   "termino": "Modelo",
+   "modulo": "M1",
+   "leccion": "M1.2a",
+   "def": "El resultado del aprendizaje: una fórmula que se obtiene a partir de los datos y después se aplica a casos nuevos. Entrenar un modelo es buscar, entre muchas fórmulas posibles, la que mejor describe los ejemplos. (Prince, 2023, cap. 1)",
+   "ejemplo": "",
+   "relacionados": [
+    "aprendizaje-automatico",
+    "parametros"
+   ],
+   "fuentes": [
+    "PRI"
+   ],
+   "usos": [
+    "M1.2a"
+   ]
+  },
+  "ia-predictiva": {
+   "termino": "IA predictiva",
+   "modulo": "M1",
+   "leccion": "M1.3b",
+   "def": "La IA que hace predicciones sobre el futuro para orientar decisiones de hoy, como cuántos delitos habrá en una zona o si una máquina va a fallar. (Narayanan y Kapoor, 2024, cap. 1) Cuando predice el comportamiento de personas, muchas veces no funciona como se promete. (Narayanan y Kapoor, 2024, cap. 1)",
+   "ejemplo": "",
+   "relacionados": [
+    "ia-generativa",
+    "sistema-ia"
+   ],
+   "fuentes": [
+    "ASO"
+   ],
+   "usos": [
+    "M1.3b",
+    "M3.6b"
+   ]
+  },
+  "ia-generativa": {
+   "termino": "IA generativa",
+   "modulo": "M1",
+   "leccion": "M1.3b",
+   "def": "La IA que crea contenido nuevo (texto, imágenes, audio, música o código) en segundos. Los chats y los generadores de imágenes son IA generativa. (Narayanan y Kapoor, 2024, cap. 1)",
+   "ejemplo": "",
+   "relacionados": [
+    "ia-predictiva",
+    "llm",
+    "alucinacion"
+   ],
+   "fuentes": [
+    "ASO"
+   ],
+   "usos": [
+    "M1.3b",
+    "M2.3a",
+    "M2.3c",
+    "M6.5a",
+    "M7.1a",
+    "M7.4a",
+    "M7.5a"
+   ]
+  },
+  "multimodal": {
+   "termino": "Modelo multimodal",
+   "modulo": "M1",
+   "leccion": "M1.3b",
+   "def": "Un modelo que combina varios tipos de dato: por ejemplo, recibe un texto y genera una imagen. (Prince, 2023, 1.1.5)",
+   "ejemplo": "",
+   "relacionados": [
+    "ia-generativa"
+   ],
+   "fuentes": [
+    "PRI"
+   ],
+   "usos": [
+    "M1.3b"
+   ]
+  },
+  "llm": {
+   "termino": "Modelo de lenguaje grande",
+   "modulo": "M2",
+   "leccion": "M2.1a",
+   "def": "El tipo de modelo con el que funcionan los asistentes de texto. Predice la siguiente pieza de texto (un token) y repite eso una y otra vez, como un autocompletado muy elaborado. También aprende los sesgos, errores y falsedades de los textos que leyó. (Mollick, 2024, cap. 1)",
+   "ejemplo": "",
+   "relacionados": [
+    "token",
+    "ventana-contexto",
+    "alucinacion"
+   ],
+   "fuentes": [
+    "MOL"
+   ],
+   "usos": [
+    "M2.1a",
+    "M4.1a",
+    "M4.1c",
+    "M7.2a",
+    "M7.3a",
+    "M7.3d"
+   ]
+  },
+  "token": {
+   "termino": "Token",
+   "modulo": "M2",
+   "leccion": "M2.1a",
+   "def": "El pedazo de texto con el que trabajan los modelos: un carácter, parte de una palabra o una palabra entera. En inglés, un token equivale más o menos a 4 caracteres. (OpenAI, s. f.) Las API cobran por millón de tokens. (Anthropic, s. f.-b)",
+   "ejemplo": "",
+   "relacionados": [
+    "llm",
+    "api",
+    "ventana-contexto"
+   ],
+   "fuentes": [
+    "OAI-TOK",
+    "ANTH-PRE"
+   ],
+   "usos": [
+    "M2.1a",
+    "M2.5a",
+    "M5.3b",
+    "M5.4a",
+    "M5.6c",
+    "M8.3a"
+   ]
+  },
+  "ventana-contexto": {
+   "termino": "Ventana de contexto",
+   "modulo": "M2",
+   "leccion": "M2.1b",
+   "def": "Todo el texto que el modelo puede tener en cuenta al responder: tus mensajes, sus respuestas y lo que adjuntaste. Funciona como una memoria de trabajo, distinta de lo que aprendió en el entrenamiento. (Anthropic, s. f.-a)",
+   "ejemplo": "",
+   "relacionados": [
+    "llm",
+    "token"
+   ],
+   "fuentes": [
+    "ANTH-CTX"
+   ],
+   "usos": [
+    "M2.1b",
+    "M5.3b"
+   ]
+  },
+  "instruccion": {
+   "termino": "Instrucción (prompt)",
+   "modulo": "M2",
+   "leccion": "M2.2a",
+   "def": "Lo que le pedís a un asistente. Da mejores resultados si das contexto y restricciones, le decís qué papel cumplir, sos claro y explícito, contás para qué lo necesitás y das ejemplos. (Mollick, 2024, cap. 3; Anthropic, s. f.-c)",
+   "ejemplo": "",
+   "relacionados": [
+    "llm",
+    "inyeccion"
+   ],
+   "fuentes": [
+    "MOL",
+    "ANTH"
+   ],
+   "usos": [
+    "M2.2a"
+   ]
+  },
+  "alucinacion": {
+   "termino": "Alucinación",
+   "modulo": "M2",
+   "leccion": "M2.3a",
+   "def": "Cuando un asistente da un dato falso con tono convincente. No miente a propósito: produce lo que suena probable. (Narayanan y Kapoor, 2024, cap. 1; Prince, 2023, 1.2.1) Por eso el dato se verifica en otra fuente, no preguntándole al mismo asistente.",
+   "ejemplo": "",
+   "relacionados": [
+    "lectura-lateral",
+    "rag",
+    "llm"
+   ],
+   "fuentes": [
+    "ASO",
+    "PRI"
+   ],
+   "usos": [
+    "M2.3a",
+    "M4.3b"
+   ]
+  },
+  "lectura-lateral": {
+   "termino": "Lectura lateral",
+   "modulo": "M2",
+   "leccion": "M2.3b",
+   "def": "Salir del sitio y abrir otras pestañas para averiguar quién está detrás y contrastar, en lugar de juzgarlo desde adentro. Así trabajaban los verificadores profesionales en un estudio de Stanford, y llegaban a mejores conclusiones en menos tiempo. (Wineburg y McGrew, 2017)",
+   "ejemplo": "",
+   "relacionados": [
+    "alucinacion",
+    "c2pa"
+   ],
+   "fuentes": [
+    "WIN"
+   ],
+   "usos": [
+    "M2.3b",
+    "M7.4a"
+   ]
+  },
+  "frontera-irregular": {
+   "termino": "Frontera irregular",
+   "modulo": "M2",
+   "leccion": "M2.5a",
+   "def": "La forma de lo que la IA hace bien. Es como una muralla invisible: lo que queda adentro, la IA lo hace bien; lo que queda afuera, no. Y tareas que parecen igual de difíciles caen de lados distintos. (Mollick, 2024, cap. 3)",
+   "ejemplo": "",
+   "relacionados": [
+    "reparto"
+   ],
+   "fuentes": [
+    "MOL"
+   ],
+   "usos": [
+    "M2.5a"
+   ]
+  },
+  "herramienta-publica": {
+   "termino": "Herramienta pública de IA",
+   "modulo": "M2",
+   "leccion": "M2.4b",
+   "def": "La versión web de un asistente que cualquiera puede usar. En ella no controlás qué pasa con lo que escribís: quedás sujeto a su licencia comercial y su política de privacidad. (Government Digital Service, 2025)",
+   "ejemplo": "",
+   "relacionados": [
+    "anonimizacion",
+    "info-sensible"
+   ],
+   "fuentes": [
+    "UKPB"
+   ],
+   "usos": [
+    "M2.4b"
+   ]
+  },
+  "reparto": {
+   "termino": "Tareas solo mías, delegadas y automatizadas",
+   "modulo": "M2",
+   "leccion": "M2.5b",
+   "def": "Tres formas de repartir el trabajo con la IA: las solo tuyas, que no le das; las delegadas, que le das y revisás con cuidado; y las automatizadas, que hace sola, sin revisión, como el filtro de spam. Por ahora las automatizadas son pocas, porque la IA comete demasiados errores. (Mollick, 2024, cap. 6)",
+   "ejemplo": "Solo mía: decidir si se otorga un permiso. Delegada: el primer borrador del acta de una reunión, que después revisás. Automatizada: el filtro de spam del correo institucional.",
+   "relacionados": [
+    "frontera-irregular",
+    "revision-humana"
+   ],
+   "fuentes": [
+    "MOL"
+   ],
+   "usos": [
+    "M2.5b"
+   ]
+  },
+  "sesgo": {
+   "termino": "Sesgo",
+   "modulo": "M3",
+   "leccion": "M3.2a",
+   "def": "Un modelo aprende de los datos los sesgos, errores y falsedades que contienen, y los repite. (Mollick, 2024, cap. 1) El sesgo puede venir de los datos del pasado, de lo que se elige medir o de cómo se usa el sistema. (Barocas et al., 2023) Cuando las personas confían de más en el sistema, aun cuando se equivoca, se habla de sesgo de automatización. (Agesic, 2024d, principio 4)",
+   "ejemplo": "Un modelo para priorizar inspecciones aprende de las inspecciones de los últimos diez años. Si antes se inspeccionaba más en ciertos barrios, el modelo va a «aprender» que ahí hay más problemas.",
+   "relacionados": [
+    "variable-sustituta",
+    "equidad",
+    "representatividad"
+   ],
+   "fuentes": [
+    "MOL",
+    "FAIR",
+    "ENIA"
+   ],
+   "usos": [
+    "M2.1a",
+    "M3.2a",
+    "M3.5b",
+    "M3.6a",
+    "M7.3c",
+    "M8.3b",
+    "M8.4a"
+   ]
+  },
+  "variable-sustituta": {
+   "termino": "Variable sustituta",
+   "modulo": "M3",
+   "leccion": "M3.2b",
+   "def": "Un dato relacionado con una variable sensible que se borró, y que permite llegar al mismo resultado. Por eso borrar la variable sensible no alcanza para evitar la discriminación. (Barocas et al., 2023) Usar la variable sensible es discriminación directa; llegar al mismo resultado a través de otras, indirecta.",
+   "ejemplo": "Para un puesto de programación, la edad a la que alguien empezó a programar está relacionada con el género, por estereotipos sociales. (Barocas et al., 2023)",
+   "relacionados": [
+    "sesgo",
+    "equidad"
+   ],
+   "fuentes": [
+    "FAIR"
+   ],
+   "usos": [
+    "M3.2b"
+   ]
+  },
+  "equidad": {
+   "termino": "Criterios de equidad",
+   "modulo": "M3",
+   "leccion": "M3.2c",
+   "def": "Las definiciones técnicas de qué es un sistema justo. Los tres criterios principales, en general, no pueden cumplirse a la vez. (Barocas et al., 2023) Por eso elegir uno no es una decisión técnica: es una decisión política y ética, que hay que explicar.",
+   "ejemplo": "Un modelo para priorizar visitas sociales acierta igual en todos los barrios, pero recomienda más visitas en unos que en otros porque hay más necesidad. Si es justo depende del criterio que se elija.",
+   "relacionados": [
+    "sesgo",
+    "variable-sustituta"
+   ],
+   "fuentes": [
+    "FAIR"
+   ],
+   "usos": [
+    "M3.2c"
+   ]
+  },
+  "transparencia": {
+   "termino": "Transparencia",
+   "modulo": "M3",
+   "leccion": "M3.3a",
+   "def": "Saber que se usa un sistema, para qué, con qué datos y quién es responsable. (OCDE, 2024, 1.3) En el sector público incluye garantizar el acceso a la información pública. (Agesic, 2024d, principio 6)",
+   "ejemplo": "",
+   "relacionados": [
+    "explicabilidad",
+    "registro-algoritmos",
+    "acceso-info"
+   ],
+   "fuentes": [
+    "OCDE",
+    "ENIA"
+   ],
+   "usos": [
+    "M1.1b",
+    "M1.4b",
+    "M3.3a",
+    "M3.4a",
+    "M3.5a",
+    "M3.5b",
+    "M4.2a",
+    "M5.5a",
+    "M6.1a",
+    "M6.2a",
+    "M6.2b",
+    "M6.6a",
+    "M6.6b",
+    "M8.5a"
+   ]
+  },
+  "explicabilidad": {
+   "termino": "Explicabilidad",
+   "modulo": "M3",
+   "leccion": "M3.3a",
+   "def": "Poder entender por qué un sistema dio un resultado concreto: ¿por qué este resultado para mí? (OCDE, 2024, 1.3) No es lo mismo que la transparencia, que dice qué sistema se usa, para qué y con qué datos.",
+   "ejemplo": "",
+   "relacionados": [
+    "transparencia",
+    "impugnar"
+   ],
+   "fuentes": [
+    "OCDE"
+   ],
+   "usos": [
+    "M3.3a",
+    "M3.5a",
+    "M3.5b"
+   ]
+  },
+  "impugnar": {
+   "termino": "Derecho a impugnar",
+   "modulo": "M3",
+   "leccion": "M3.3b",
+   "def": "Quien se ve afectado por una decisión basada en un tratamiento automatizado de datos que evalúa su conducta, su crédito o su rendimiento puede impugnarla y pedir información sobre los criterios de valoración y el programa utilizado. (Ley N.º 18.331, 2008, art. 16)",
+   "ejemplo": "Si tu organismo usa un puntaje automático para asignar un beneficio, tiene que poder decirle a cada persona qué criterios se usaron y ofrecer una vía para impugnar.",
+   "relacionados": [
+    "explicabilidad",
+    "revision-humana"
+   ],
+   "fuentes": [
+    "LEY"
+   ],
+   "usos": [
+    "M3.1a",
+    "M3.3b",
+    "M3.5b"
+   ]
+  },
+  "revision-humana": {
+   "termino": "Revisión humana",
+   "modulo": "M3",
+   "leccion": "M3.3b",
+   "def": "Que una persona valide las decisiones de alto riesgo influidas por IA. (Government Digital Service, 2025) La IA generativa no toma decisiones administrativas ni sustituye el criterio de quien trabaja en el Estado. (Asociación Española… Contratación Pública, 2024)",
+   "ejemplo": "",
+   "relacionados": [
+    "circuito",
+    "impugnar",
+    "piloto"
+   ],
+   "fuentes": [
+    "UKPB",
+    "GUIA-CP"
+   ],
+   "usos": [
+    "M2.3c",
+    "M3.3b",
+    "M8.2b",
+    "M8.5a"
+   ]
+  },
+  "evaluacion-impacto": {
+   "termino": "Evaluación de impacto",
+   "modulo": "M3",
+   "leccion": "M3.4a",
+   "def": "El análisis que se hace antes de tratar datos personales para prever sus riesgos para las personas. La Ley 18.331 la incluye entre las medidas de responsabilidad proactiva. (Ley N.º 18.331, 2008, art. 12)",
+   "ejemplo": "Antes de contratar un sistema que analiza solicitudes con datos de salud, tu organismo hace una evaluación de impacto en la protección de datos y define qué datos son realmente necesarios.",
+   "relacionados": [
+    "responsabilidad-proactiva",
+    "aia"
+   ],
+   "fuentes": [
+    "LEY"
+   ],
+   "usos": [
+    "M3.4a",
+    "M5.2c",
+    "M6.4a",
+    "M6.6a",
+    "M8.4a"
+   ]
+  },
+  "responsabilidad-proactiva": {
+   "termino": "Responsabilidad proactiva",
+   "modulo": "M3",
+   "leccion": "M3.4a",
+   "def": "La obligación de quien trata datos personales de adoptar medidas como la privacidad desde el diseño, la privacidad por defecto y la evaluación de impacto. (Ley N.º 18.331, 2008, art. 12)",
+   "ejemplo": "",
+   "relacionados": [
+    "evaluacion-impacto",
+    "finalidad"
+   ],
+   "fuentes": [
+    "LEY"
+   ],
+   "usos": [
+    "M3.4a"
+   ]
+  },
+  "finalidad": {
+   "termino": "Principio de finalidad",
+   "modulo": "M3",
+   "leccion": "M3.4a",
+   "def": "Los datos no pueden usarse para fines distintos o incompatibles con los que motivaron su recolección. Entrenar un sistema con datos recogidos para otra cosa exige revisar si es compatible. (Ley N.º 18.331, 2008, art. 8)",
+   "ejemplo": "",
+   "relacionados": [
+    "responsabilidad-proactiva",
+    "una-sola-vez"
+   ],
+   "fuentes": [
+    "LEY"
+   ],
+   "usos": [
+    "M3.4a",
+    "M4.5b"
+   ]
+  },
+  "circuito": {
+   "termino": "Persona en el circuito, sobre el circuito y al mando",
+   "modulo": "M3",
+   "leccion": "M3.6a",
+   "def": "Tres grados de supervisión humana. En el circuito: una persona puede intervenir en cada decisión del sistema. Sobre el circuito: interviene al diseñarlo y monitorea su funcionamiento. Al mando: supervisa su actividad general, decide cuándo y cómo usarlo, y puede no usarlo o anular una decisión. (Grupo de Expertos de Alto Nivel sobre IA, 2019)",
+   "ejemplo": "",
+   "relacionados": [
+    "revision-humana"
+   ],
+   "fuentes": [
+    "HLEG"
+   ],
+   "usos": [
+    "M3.6a"
+   ]
+  },
+  "calidad-datos": {
+   "termino": "Calidad de los datos",
+   "modulo": "M4",
+   "leccion": "M4.1b",
+   "def": "Seis dimensiones sirven de guía: completitud (que estén todos los registros), unicidad (sin duplicados), consistencia (sin contradicciones), actualidad (que reflejen el período que dicen), validez (rango y formato esperados) y exactitud (que coincidan con la realidad). (Government Data Quality Hub, 2020)",
+   "ejemplo": "",
+   "relacionados": [
+    "metadatos",
+    "representatividad",
+    "gobernanza-datos"
+   ],
+   "fuentes": [
+    "UKDQ"
+   ],
+   "usos": [
+    "M3.2a",
+    "M4.1b",
+    "M6.2a"
+   ]
+  },
+  "gobernanza-datos": {
+   "termino": "Gobernanza de datos",
+   "modulo": "M4",
+   "leccion": "M4.2a",
+   "def": "El conjunto de reglas, roles y procesos que definen quién decide sobre los datos, cómo se cuidan y cómo se usan.",
+   "ejemplo": "",
+   "relacionados": [
+    "calidad-datos",
+    "metadatos"
+   ],
+   "fuentes": [],
+   "usos": [
+    "M4.2a",
+    "M8.3b"
+   ]
+  },
+  "metadatos": {
+   "termino": "Metadatos",
+   "modulo": "M4",
+   "leccion": "M4.1c",
+   "def": "Información sobre los datos: qué contienen, de dónde vienen, cuándo se actualizaron, qué significa cada columna. Sin ellos no se puede saber si un conjunto de datos sirve. (Government Data Quality Hub, 2020)",
+   "ejemplo": "",
+   "relacionados": [
+    "calidad-datos",
+    "c2pa"
+   ],
+   "fuentes": [
+    "UKDQ"
+   ],
+   "usos": [
+    "M4.1c",
+    "M4.2a",
+    "M4.4a",
+    "M4.5b",
+    "M7.4a"
+   ]
+  },
+  "estructurados": {
+   "termino": "Datos estructurados y no estructurados",
+   "modulo": "M4",
+   "leccion": "M4.1a",
+   "def": "Los estructurados están en filas y columnas, como una planilla de beneficiarios. Los no estructurados son textos de expedientes, fotos o audios; los modelos de lenguaje permiten aprovecharlos mucho mejor. (Mollick, 2024, cap. 1)",
+   "ejemplo": "Los expedientes de tu oficina, en papel o en PDF escaneado, son datos no estructurados. Mientras no estén digitalizados y ordenados, ningún sistema puede aprender de ellos.",
+   "relacionados": [
+    "lago-datos",
+    "llm"
+   ],
+   "fuentes": [
+    "MOL"
+   ],
+   "usos": [
+    "M4.1a",
+    "M4.3a"
+   ]
+  },
+  "lago-datos": {
+   "termino": "Lago de datos",
+   "modulo": "M4",
+   "leccion": "M4.3a",
+   "def": "Un lugar que guarda grandes volúmenes de datos crudos, en su formato original y a bajo costo. Se usa para aprendizaje automático y ciencia de datos, pero si no se ordena puede convertirse en un «pantano de datos». (IBM, s. f.-a)",
+   "ejemplo": "",
+   "relacionados": [
+    "estructurados"
+   ],
+   "fuentes": [
+    "IBM-DW"
+   ],
+   "usos": [
+    "M4.3a"
+   ]
+  },
+  "embedding": {
+   "termino": "Embedding y base de datos vectorial",
+   "modulo": "M4",
+   "leccion": "M4.3b",
+   "def": "Un embedding convierte textos o imágenes en listas de números; textos con significados parecidos quedan con números parecidos. Una base de datos vectorial guarda esos embeddings y los indexa para buscarlos rápido. (IBM, s. f.-c)",
+   "ejemplo": "",
+   "relacionados": [
+    "busqueda-semantica",
+    "rag"
+   ],
+   "fuentes": [
+    "IBM-VDB"
+   ],
+   "usos": [
+    "M4.3b",
+    "M7.3d"
+   ]
+  },
+  "busqueda-semantica": {
+   "termino": "Búsqueda semántica",
+   "modulo": "M4",
+   "leccion": "M4.3b",
+   "def": "Buscar resultados relacionados por su significado, no solo por las palabras exactas. Es posible porque textos con significados parecidos quedan con números parecidos. (IBM, s. f.-c)",
+   "ejemplo": "",
+   "relacionados": [
+    "embedding",
+    "rag"
+   ],
+   "fuentes": [
+    "IBM-VDB"
+   ],
+   "usos": [
+    "M4.3b"
+   ]
+  },
+  "rag": {
+   "termino": "Generación aumentada por recuperación (RAG)",
+   "modulo": "M4",
+   "leccion": "M4.3b",
+   "def": "El asistente primero busca en documentos propios de la organización y después responde apoyado en ellos, lo que ayuda a reducir las alucinaciones. (IBM, s. f.-c)",
+   "ejemplo": "",
+   "relacionados": [
+    "embedding",
+    "alucinacion"
+   ],
+   "fuentes": [
+    "IBM-VDB"
+   ],
+   "usos": [
+    "M4.3b"
+   ]
+  },
+  "datos-abiertos": {
+   "termino": "Datos abiertos",
+   "modulo": "M4",
+   "leccion": "M4.4a",
+   "def": "Datos que cualquiera puede acceder, usar y compartir. Permiten comparar, combinar y seguir las conexiones entre distintos conjuntos de datos. (Carta Internacional de Datos Abiertos, 2015)",
+   "ejemplo": "",
+   "relacionados": [
+    "reidentificacion",
+    "metadatos"
+   ],
+   "fuentes": [
+    "ODC"
+   ],
+   "usos": [
+    "M4.2a",
+    "M4.4a"
+   ]
+  },
+  "anonimizacion": {
+   "termino": "Anonimización",
+   "modulo": "M4",
+   "leccion": "M4.4b",
+   "def": "Quitar o cambiar los datos que permiten identificar a una persona. Quitar el nombre o la cédula no siempre alcanza: la combinación de otros datos puede identificarla. Al consultar a un asistente: identificá los datos sensibles, cambialos por términos genéricos, revisá el contexto y confirmá que no se pueda rastrear a la persona. (Asociación Española… Contratación Pública, 2024)",
+   "ejemplo": "«Expediente 123/2024 de [nombre] sobre licencia de obra en [calle y número]» pasa a «Expediente de licencia de obra en zona residencial del centro».",
+   "relacionados": [
+    "reidentificacion",
+    "herramienta-publica",
+    "datos-sinteticos"
+   ],
+   "fuentes": [
+    "GUIA-CP"
+   ],
+   "usos": [
+    "M2.4a",
+    "M4.4b"
+   ]
+  },
+  "reidentificacion": {
+   "termino": "Reidentificación",
+   "modulo": "M4",
+   "leccion": "M4.4b",
+   "def": "Volver a identificar a una persona en datos que se presentaban como anónimos, combinando otros datos. Un estudio de 2019 estimó que el 99,98 % de las personas de Estados Unidos podría reidentificarse con 15 características, como edad, género y estado civil. (Brogan, 2019)",
+   "ejemplo": "",
+   "relacionados": [
+    "anonimizacion",
+    "datos-abiertos"
+   ],
+   "fuentes": [
+    "IMP"
+   ],
+   "usos": [
+    "M4.4b"
+   ]
+  },
+  "interoperabilidad": {
+   "termino": "Interoperabilidad",
+   "modulo": "M4",
+   "leccion": "M4.5a",
+   "def": "La capacidad de distintas organizaciones y sistemas de intercambiar información y usarla. El Marco Europeo de Interoperabilidad la organiza en cuatro niveles: jurídico, organizativo, semántico y técnico. (Interoperable Europe, s. f.)",
+   "ejemplo": "",
+   "relacionados": [
+    "una-sola-vez",
+    "metadatos"
+   ],
+   "fuentes": [
+    "EIF"
+   ],
+   "usos": [
+    "M4.5a",
+    "M4.5b"
+   ]
+  },
+  "una-sola-vez": {
+   "termino": "Principio «una sola vez»",
+   "modulo": "M4",
+   "leccion": "M4.5b",
+   "def": "Procurar que las personas no tengan que dar al Estado información que ya está en poder de otra entidad pública. En Uruguay surge del principio de finalidad del decreto sobre intercambio de información. (Decreto N.º 178/013, 2013, art. 4)",
+   "ejemplo": "",
+   "relacionados": [
+    "interoperabilidad",
+    "finalidad"
+   ],
+   "fuentes": [
+    "D178"
+   ],
+   "usos": [
+    "M4.5b"
+   ]
+  },
+  "datos-etiquetados": {
+   "termino": "Datos etiquetados",
+   "modulo": "M4",
+   "leccion": "M4.6a",
+   "def": "Ejemplos anotados con la respuesta correcta, como fotos con el nombre de quien aparece. (Mollick, 2024, cap. 1) Etiquetar lleva trabajo humano y criterio: quien etiqueta decide qué es «correcto», y esas decisiones quedan en el modelo.",
+   "ejemplo": "",
+   "relacionados": [
+    "supervisado",
+    "representatividad"
+   ],
+   "fuentes": [
+    "MOL"
+   ],
+   "usos": [
+    "M4.6a"
+   ]
+  },
+  "representatividad": {
+   "termino": "Representatividad",
+   "modulo": "M4",
+   "leccion": "M4.6a",
+   "def": "Que los datos con los que se entrena un sistema representen a la población atendida. La Estrategia Nacional de Datos la incluye en el principio de calidad. (Agesic, 2024c)",
+   "ejemplo": "",
+   "relacionados": [
+    "sesgo",
+    "calidad-datos",
+    "datos-etiquetados"
+   ],
+   "fuentes": [
+    "ENDAT"
+   ],
+   "usos": [
+    "M4.6a"
+   ]
+  },
+  "datos-sinteticos": {
+   "termino": "Datos sintéticos",
+   "modulo": "M4",
+   "leccion": "M4.6b",
+   "def": "Datos generados artificialmente que imitan las características de datos reales. Sirven para probar sistemas, capacitar o compartir información sin exponer los originales. No están libres de riesgo: cuanto más se parecen a los reales, más pueden coincidir con información de personas reales. (UK Statistics Authority, 2022)",
+   "ejemplo": "",
+   "relacionados": [
+    "anonimizacion",
+    "reidentificacion"
+   ],
+   "fuentes": [
+    "UKSA"
+   ],
+   "usos": [
+    "M4.6b"
+   ]
+  },
+  "nube": {
+   "termino": "Nube",
+   "modulo": "M5",
+   "leccion": "M5.2a",
+   "def": "Un modelo para acceder por la red, cuando se necesita, a un conjunto compartido de recursos de cómputo (redes, servidores, almacenamiento, aplicaciones) que se asignan y liberan rápido y con poco esfuerzo de gestión. (Mell y Grance, 2011)",
+   "ejemplo": "",
+   "relacionados": [
+    "iaas",
+    "transferencia",
+    "autonomia-digital"
+   ],
+   "fuentes": [
+    "NIST"
+   ],
+   "usos": [
+    "M1.2b",
+    "M5.2a",
+    "M5.2b",
+    "M5.2c",
+    "M5.5a",
+    "M5.6b",
+    "M8.3a"
+   ]
+  },
+  "iaas": {
+   "termino": "IaaS, PaaS y SaaS",
+   "modulo": "M5",
+   "leccion": "M5.2b",
+   "def": "Los tres modelos de servicio de la nube. En IaaS se alquila infraestructura (procesamiento, almacenamiento, redes) y se instala lo que se quiera. En PaaS se suben aplicaciones propias a una plataforma del proveedor. En SaaS se usa una aplicación del proveedor y solo se ajusta la configuración. (Mell y Grance, 2011)",
+   "ejemplo": "",
+   "relacionados": [
+    "nube",
+    "api"
+   ],
+   "fuentes": [
+    "NIST"
+   ],
+   "usos": [
+    "M5.2b",
+    "M5.4a"
+   ]
+  },
+  "api": {
+   "termino": "Modelo por API",
+   "modulo": "M5",
+   "leccion": "M5.2b",
+   "def": "Un modelo de IA que se usa desde otro programa: le manda texto y recibe la respuesta. Funciona como un SaaS: el proveedor administra el modelo y los servidores, y el cliente paga por uso. (Mell y Grance, 2011; Anthropic, s. f.-b)",
+   "ejemplo": "",
+   "relacionados": [
+    "iaas",
+    "token",
+    "costo-total"
+   ],
+   "fuentes": [
+    "NIST",
+    "ANTH-PRE"
+   ],
+   "usos": [
+    "M5.2b",
+    "M5.4a"
+   ]
+  },
+  "transferencia": {
+   "termino": "Transferencia internacional de datos",
+   "modulo": "M5",
+   "leccion": "M5.2c",
+   "def": "El envío de datos personales a otro país, por ejemplo cuando el servicio o los respaldos están fuera de Uruguay. Hacia un país no adecuado hay que acreditar consentimiento, cláusulas contractuales u otra hipótesis de la ley, y hacer una evaluación de impacto. (Agesic, 2022; Ley N.º 18.331, 2008, art. 23)",
+   "ejemplo": "",
+   "relacionados": [
+    "nube",
+    "evaluacion-impacto"
+   ],
+   "fuentes": [
+    "NUBE",
+    "LEY"
+   ],
+   "usos": [
+    "M5.2c"
+   ]
+  },
+  "parametros": {
+   "termino": "Parámetros (pesos)",
+   "modulo": "M5",
+   "leccion": "M5.3a",
+   "def": "Los números que un modelo aprendió durante el entrenamiento. Un modelo de pesos abiertos los publica, así que se puede descargar y correr en servidores propios. (Open Source Initiative, s. f.)",
+   "ejemplo": "",
+   "relacionados": [
+    "modelo",
+    "abierto-cerrado"
+   ],
+   "fuentes": [
+    "OSI-FAQ"
+   ],
+   "usos": [
+    "M5.3a"
+   ]
+  },
+  "abierto-cerrado": {
+   "termino": "Modelo cerrado, de pesos abiertos y de código abierto",
+   "modulo": "M5",
+   "leccion": "M5.3a",
+   "def": "Un modelo cerrado solo se usa a través del servicio de la empresa. Uno de pesos abiertos publica sus parámetros, pero eso no alcanza para ser de código abierto. (Open Source Initiative, s. f.) Uno de código abierto permite usar, estudiar, modificar y compartir sin pedir permiso, y para eso publica datos, código y parámetros. (Open Source Initiative, 2024)",
+   "ejemplo": "",
+   "relacionados": [
+    "parametros",
+    "autonomia-digital"
+   ],
+   "fuentes": [
+    "OSI-FAQ",
+    "OSI"
+   ],
+   "usos": [
+    "M5.3a"
+   ]
+  },
+  "costo-total": {
+   "termino": "Costo total",
+   "modulo": "M5",
+   "leccion": "M5.4a",
+   "def": "La suma de todos los costos de una solución de IA, no solo la tarifa: consumo, integración con los sistemas, operación, capacitación y lo que costaría cambiar de proveedor. (RIL, 2026a)",
+   "ejemplo": "Dos ofertas para un asistente: una más barata por licencia, pero que cobra cada consulta excedente y no permite exportar los datos; otra más cara, con consumo incluido y portabilidad. El costo total puede invertir la comparación.",
+   "relacionados": [
+    "lock-in",
+    "api",
+    "portabilidad"
+   ],
+   "fuentes": [
+    "RIL-MAN"
+   ],
+   "usos": [
+    "M5.4a",
+    "M8.3a"
+   ]
+  },
+  "autonomia-digital": {
+   "termino": "Autonomía digital",
+   "modulo": "M5",
+   "leccion": "M5.5a",
+   "def": "La capacidad de un organismo de definir y controlar la gestión de sus activos de información. Contratar un proveedor no le da derecho a usar esa información para sus fines. Es uno de los principios de Agesic para la nube pública en el Estado. (Agesic, 2023)",
+   "ejemplo": "",
+   "relacionados": [
+    "lock-in",
+    "nube",
+    "abierto-cerrado"
+   ],
+   "fuentes": [
+    "NUBEP"
+   ],
+   "usos": [
+    "M5.4a",
+    "M5.5a"
+   ]
+  },
+  "pue": {
+   "termino": "PUE",
+   "modulo": "M5",
+   "leccion": "M5.6b",
+   "def": "Indicador de eficiencia de un centro de datos: cuánta energía total usa por cada unidad que usan los equipos. La guía del PNUMA recomienda, para 2025, un PUE de 1,5 o menos en centros de datos existentes. (Programa de las Naciones Unidas para el Medio Ambiente, 2025)",
+   "ejemplo": "",
+   "relacionados": [
+    "wue"
+   ],
+   "fuentes": [
+    "U4E"
+   ],
+   "usos": [
+    "M5.6b",
+    "M5.6c"
+   ]
+  },
+  "wue": {
+   "termino": "WUE",
+   "modulo": "M5",
+   "leccion": "M5.6b",
+   "def": "Indicador de uso de agua de un centro de datos: litros por kWh. La guía del PNUMA recomienda mirarlo junto con el PUE, y fija para 2025 un WUE de 1,5 litros por kWh o menos. (Programa de las Naciones Unidas para el Medio Ambiente, 2025) Enfriar con agua suele bajar el consumo eléctrico pero sube el de agua. (Lipstein, 2026)",
+   "ejemplo": "",
+   "relacionados": [
+    "pue"
+   ],
+   "fuentes": [
+    "U4E",
+    "DS-GREEN"
+   ],
+   "usos": [
+    "M5.6b",
+    "M5.6c"
+   ]
+  },
+  "riesgo-principios": {
+   "termino": "Regulación por riesgo y por principios",
+   "modulo": "M6",
+   "leccion": "M6.1a",
+   "def": "Dos formas de regular la IA. Por riesgo, las reglas dependen de cuánto daño puede causar el uso, como en el reglamento europeo. (Comisión Europea, 2026) Por principios, se fijan valores generales (equidad, transparencia, rendición de cuentas) y cada organismo los aplica, como en la Recomendación de la OCDE. (OCDE, 2024)",
+   "ejemplo": "",
+   "relacionados": [
+    "alto-riesgo",
+    "riesgo-inaceptable"
+   ],
+   "fuentes": [
+    "EUAI",
+    "OCDE"
+   ],
+   "usos": [
+    "M6.1a"
+   ]
+  },
+  "riesgo-inaceptable": {
+   "termino": "Riesgo inaceptable",
+   "modulo": "M6",
+   "leccion": "M6.2a",
+   "def": "El nivel más estricto del reglamento europeo: usos prohibidos por ser una amenaza para la seguridad y los derechos, como la puntuación social o el reconocimiento de emociones en el trabajo y en la educación. (Comisión Europea, 2026)",
+   "ejemplo": "",
+   "relacionados": [
+    "alto-riesgo",
+    "riesgo-principios"
+   ],
+   "fuentes": [
+    "EUAI"
+   ],
+   "usos": [
+    "M6.2a"
+   ]
+  },
+  "alto-riesgo": {
+   "termino": "Alto riesgo",
+   "modulo": "M6",
+   "leccion": "M6.2a",
+   "def": "Usos permitidos, pero con obligaciones estrictas: evaluar y mitigar riesgos, datos de calidad, registro de actividad, documentación, supervisión humana, robustez y ciberseguridad. Incluye el acceso a servicios públicos esenciales, la educación, el empleo, la policía, la migración y la justicia. (Comisión Europea, 2026)",
+   "ejemplo": "Un traductor automático para borradores internos es de riesgo mínimo. Un modelo que prioriza a quién se inspecciona por fraude en prestaciones conviene tratarlo como de alto riesgo: afecta el acceso a un servicio público esencial.",
+   "relacionados": [
+    "riesgo-inaceptable",
+    "revision-humana",
+    "matriz"
+   ],
+   "fuentes": [
+    "EUAI"
+   ],
+   "usos": [
+    "M2.3c",
+    "M3.3b",
+    "M6.2a",
+    "M6.2b",
+    "M6.4a",
+    "M8.3b",
+    "M8.5a"
+   ]
+  },
+  "proposito-general": {
+   "termino": "Modelo de propósito general",
+   "modulo": "M6",
+   "leccion": "M6.2b",
+   "def": "Los grandes modelos que sirven para muchas tareas. El reglamento europeo les pide transparencia y respeto de los derechos de autor; a los que tienen riesgo sistémico, además, evaluar y mitigar esos riesgos. (Comisión Europea, 2026)",
+   "ejemplo": "",
+   "relacionados": [
+    "llm",
+    "alto-riesgo"
+   ],
+   "fuentes": [
+    "EUAI"
+   ],
+   "usos": [
+    "M6.2b"
+   ]
+  },
+  "sandbox": {
+   "termino": "Entorno controlado de prueba",
+   "modulo": "M6",
+   "leccion": "M6.1a",
+   "def": "Un espacio temporal y supervisado para probar proyectos innovadores, a veces con excepciones a las reglas. Uruguay los reguló en 2025. (Decreto N.º 276/025, 2025)",
+   "ejemplo": "",
+   "relacionados": [
+    "piloto"
+   ],
+   "fuentes": [
+    "D276"
+   ],
+   "usos": [
+    "M6.1a",
+    "M6.3b",
+    "M8.2b"
+   ]
+  },
+  "inventario": {
+   "termino": "Inventario de sistemas de IA",
+   "modulo": "M6",
+   "leccion": "M6.5a",
+   "def": "La lista de los sistemas de IA que usa un organismo. El marco del NIST pide tener mecanismos para hacerlo, junto con roles claros, revisiones periódicas y procesos para retirar sistemas de forma segura. (National Institute of Standards and Technology, 2023)",
+   "ejemplo": "",
+   "relacionados": [
+    "nist-rmf",
+    "registro-algoritmos"
+   ],
+   "fuentes": [
+    "RMF"
+   ],
+   "usos": [
+    "M6.5a",
+    "M6.6b"
+   ]
+  },
+  "registro-algoritmos": {
+   "termino": "Registro de algoritmos",
+   "modulo": "M6",
+   "leccion": "M6.6a",
+   "def": "Un sitio público donde un gobierno cuenta qué sistemas usa, para qué y quién responde por ellos.",
+   "ejemplo": "",
+   "relacionados": [
+    "transparencia",
+    "inventario",
+    "acceso-info"
+   ],
+   "fuentes": [],
+   "usos": [
+    "M6.6a",
+    "M8.3b",
+    "M8.5a"
+   ]
+  },
+  "nist-rmf": {
+   "termino": "Marco de gestión de riesgos de IA del NIST",
+   "modulo": "M6",
+   "leccion": "M6.5a",
+   "def": "Un marco voluntario de Estados Unidos (2023) que organiza la gestión de riesgos de IA en cuatro funciones: gobernar, mapear, medir y gestionar. No es una lista de control ni pasos fijos: se aplica de forma continua en todo el ciclo de vida del sistema. (National Institute of Standards and Technology, 2023)",
+   "ejemplo": "",
+   "relacionados": [
+    "inventario",
+    "ciclo-vida"
+   ],
+   "fuentes": [
+    "RMF"
+   ],
+   "usos": [
+    "M6.1a",
+    "M6.5a",
+    "M8.2a"
+   ]
+  },
+  "acceso-info": {
+   "termino": "Acceso a la información pública",
+   "modulo": "M6",
+   "leccion": "M6.6b",
+   "def": "El derecho de todas las personas a pedir información a un organismo público, por escrito y sin justificar para qué. (Ley N.º 18.381, 2008, arts. 3 y 13) Si el organismo se niega o no responde en plazo, se puede presentar una acción de acceso a la información ante la Justicia. (Ley N.º 18.381, 2008, arts. 22 y 23)",
+   "ejemplo": "",
+   "relacionados": [
+    "transparencia",
+    "registro-algoritmos"
+   ],
+   "fuentes": [
+    "L18381"
+   ],
+   "usos": [
+    "M3.3a",
+    "M6.1a",
+    "M6.3a",
+    "M6.6b"
+   ]
+  },
+  "phishing": {
+   "termino": "Phishing",
+   "modulo": "M7.1",
+   "leccion": "M7.1a",
+   "def": "Un mensaje que se hace pasar por alguien de confianza (un banco, un organismo, tu jefa) para que hagas clic en un enlace, des una contraseña o pagues algo.",
+   "ejemplo": "",
+   "relacionados": [
+    "segundo-canal",
+    "deepfake",
+    "certuy"
+   ],
+   "fuentes": [],
+   "usos": [
+    "M7.1a",
+    "M7.5a"
+   ]
+  },
+  "deepfake": {
+   "termino": "Deepfake",
+   "modulo": "M7.1",
+   "leccion": "M7.1b",
+   "def": "Un audio, una imagen o un video generado o alterado con IA para que alguien parezca decir o hacer algo que nunca dijo ni hizo.",
+   "ejemplo": "",
+   "relacionados": [
+    "segundo-canal",
+    "palabra-clave",
+    "c2pa"
+   ],
+   "fuentes": [],
+   "usos": [
+    "M6.2a",
+    "M7.1b",
+    "M7.1c",
+    "M7.4a"
+   ]
+  },
+  "segundo-canal": {
+   "termino": "Verificación por un segundo canal",
+   "modulo": "M7.1",
+   "leccion": "M7.1c",
+   "def": "Cortar la llamada o no responder el mensaje, y contactar a la persona o la institución por un medio que ya conocías: su número agendado, el teléfono oficial del banco, el sitio web escrito a mano. (Ministerio del Interior, 2026a; FBI, 2024; Agesic, 2026c)",
+   "ejemplo": "",
+   "relacionados": [
+    "palabra-clave",
+    "phishing",
+    "deepfake"
+   ],
+   "fuentes": [
+    "MI-DF",
+    "IC3",
+    "AG-PH"
+   ],
+   "usos": [
+    "M7.1c"
+   ]
+  },
+  "palabra-clave": {
+   "termino": "Palabra clave",
+   "modulo": "M7.1",
+   "leccion": "M7.1c",
+   "def": "Una palabra o frase secreta que acordás con tu familia para confirmar identidades en una emergencia. (Ministerio del Interior, 2026a; FBI, 2024)",
+   "ejemplo": "Te escribe «tu hija» desde un número nuevo: «Se me rompió el celular, necesito que me transfieras ya». La llamás al número de siempre o le preguntás la palabra clave.",
+   "relacionados": [
+    "segundo-canal",
+    "deepfake"
+   ],
+   "fuentes": [
+    "MI-DF",
+    "IC3"
+   ],
+   "usos": [
+    "M1.1a",
+    "M7.1c"
+   ]
+  },
+  "certuy": {
+   "termino": "CERTuy",
+   "modulo": "M7.1",
+   "leccion": "M7.1d",
+   "def": "El Centro Nacional de Respuesta a Incidentes de Seguridad Informática de Uruguay. Recibe reportes las 24 horas. (CERTuy, 2026)",
+   "ejemplo": "",
+   "relacionados": [
+    "phishing"
+   ],
+   "fuentes": [
+    "CERT"
+   ],
+   "usos": [
+    "M7.1a",
+    "M7.1d",
+    "M7.4a",
+    "M7.6b"
+   ]
+  },
+  "info-sensible": {
+   "termino": "Divulgación de información sensible",
+   "modulo": "M7",
+   "leccion": "M7.2a",
+   "def": "El riesgo de que un sistema muestre en sus respuestas datos personales, financieros o de salud, secretos de una organización o credenciales. Es uno de los diez riesgos principales de OWASP. (OWASP Gen AI Security Project, 2025)",
+   "ejemplo": "",
+   "relacionados": [
+    "memorizacion",
+    "owasp",
+    "herramienta-publica"
+   ],
+   "fuentes": [
+    "OWASP"
+   ],
+   "usos": [
+    "M7.2a",
+    "M7.3d"
+   ]
+  },
+  "memorizacion": {
+   "termino": "Memorización",
+   "modulo": "M7",
+   "leccion": "M7.2a",
+   "def": "Cuando un modelo guarda textos de su entrenamiento y puede repetirlos. Un estudio extrajo de GPT-2 nombres, teléfonos y correos de personas con solo hacerle preguntas; los modelos más grandes eran más vulnerables. (Carlini et al., 2021)",
+   "ejemplo": "",
+   "relacionados": [
+    "info-sensible"
+   ],
+   "fuentes": [
+    "CAR"
+   ],
+   "usos": [
+    "M7.2a"
+   ]
+  },
+  "inyeccion": {
+   "termino": "Inyección de instrucciones",
+   "modulo": "M7",
+   "leccion": "M7.3a",
+   "def": "Meter órdenes nuevas en el texto que recibe un modelo para que las obedezca. Es directa si las escribe la persona que usa el sistema, e indirecta si vienen escondidas en una página, un archivo o un correo que el sistema lee. Es el riesgo número uno de OWASP. (OWASP Gen AI Security Project, 2025)",
+   "ejemplo": "",
+   "relacionados": [
+    "agente",
+    "owasp",
+    "privilegio-minimo"
+   ],
+   "fuentes": [
+    "OWASP"
+   ],
+   "usos": [
+    "M7.3a",
+    "M7.3b",
+    "M7.3d"
+   ]
+  },
+  "agente": {
+   "termino": "Agente de IA",
+   "modulo": "M7",
+   "leccion": "M7.3b",
+   "def": "Un sistema que percibe su entorno y actúa sobre él con cierto grado de autonomía, usando herramientas para lograr objetivos, como buscar en la web o completar un formulario. (Rendtorff-Smith et al., 2026) Con demasiadas funciones, permisos o autonomía aparece la agencia excesiva. (OWASP Gen AI Security Project, 2025)",
+   "ejemplo": "",
+   "relacionados": [
+    "privilegio-minimo",
+    "inyeccion"
+   ],
+   "fuentes": [
+    "OCDE-AG",
+    "OWASP"
+   ],
+   "usos": [
+    "M1.3a",
+    "M1.3b",
+    "M5.6a",
+    "M7.3b",
+    "M8.1b"
+   ]
+  },
+  "privilegio-minimo": {
+   "termino": "Privilegio mínimo",
+   "modulo": "M7",
+   "leccion": "M7.3b",
+   "def": "Dar a un sistema solo las funciones y los permisos que necesita. Si un componente de IA dispara acciones, hay que restringirlas así. (National Cyber Security Centre et al., 2023; OWASP Gen AI Security Project, 2025)",
+   "ejemplo": "",
+   "relacionados": [
+    "agente",
+    "inyeccion"
+   ],
+   "fuentes": [
+    "NCSC-SEC",
+    "OWASP"
+   ],
+   "usos": [
+    "M7.3b"
+   ]
+  },
+  "envenenamiento": {
+   "termino": "Envenenamiento de datos",
+   "modulo": "M7",
+   "leccion": "M7.3c",
+   "def": "Manipular los datos con los que se entrena o ajusta un modelo para meterle errores, sesgos o puertas traseras. (OWASP Gen AI Security Project, 2025) Ataca los datos; los ejemplos adversarios atacan las entradas.",
+   "ejemplo": "",
+   "relacionados": [
+    "adversarios",
+    "owasp"
+   ],
+   "fuentes": [
+    "OWASP"
+   ],
+   "usos": [
+    "M7.3c",
+    "M7.3d"
+   ]
+  },
+  "adversarios": {
+   "termino": "Ejemplos adversarios",
+   "modulo": "M7",
+   "leccion": "M7.3c",
+   "def": "Entradas con cambios mínimos, hechos a propósito, que engañan al modelo. En un estudio clásico, una foto de un panda pasó a clasificarse como «gibón» con un 99,3 % de confianza después de agregarle una perturbación imperceptible. (Goodfellow et al., 2015)",
+   "ejemplo": "",
+   "relacionados": [
+    "envenenamiento"
+   ],
+   "fuentes": [
+    "GOO"
+   ],
+   "usos": [
+    "M7.3c"
+   ]
+  },
+  "owasp": {
+   "termino": "OWASP Top 10",
+   "modulo": "M7",
+   "leccion": "M7.3d",
+   "def": "La lista de los diez riesgos principales para aplicaciones con modelos de lenguaje, que publica la organización OWASP. Incluye la inyección de instrucciones, la divulgación de información sensible, el envenenamiento de datos y la agencia excesiva. (OWASP Gen AI Security Project, 2025)",
+   "ejemplo": "",
+   "relacionados": [
+    "inyeccion",
+    "info-sensible",
+    "atlas",
+    "modelar-amenazas"
+   ],
+   "fuentes": [
+    "OWASP"
+   ],
+   "usos": [
+    "M7.2a",
+    "M7.3a",
+    "M7.3b",
+    "M7.3c",
+    "M7.3d"
+   ]
+  },
+  "atlas": {
+   "termino": "MITRE ATLAS",
+   "modulo": "M7",
+   "leccion": "M7.3d",
+   "def": "Una base de conocimiento de tácticas, técnicas y casos de ataques contra sistemas de aprendizaje automático, construida sobre el modelo de MITRE ATT&CK. (National Cyber Security Centre et al., 2023)",
+   "ejemplo": "",
+   "relacionados": [
+    "owasp",
+    "modelar-amenazas"
+   ],
+   "fuentes": [
+    "NCSC-SEC"
+   ],
+   "usos": [
+    "M7.3d"
+   ]
+  },
+  "modelar-amenazas": {
+   "termino": "Modelado de amenazas",
+   "modulo": "M7",
+   "leccion": "M7.3d",
+   "def": "Revisar, antes de implementar un sistema, qué riesgos aplican y qué impacto tendrían, y documentar las decisiones. (National Cyber Security Centre et al., 2023)",
+   "ejemplo": "",
+   "relacionados": [
+    "owasp",
+    "atlas",
+    "red-teaming"
+   ],
+   "fuentes": [
+    "NCSC-SEC"
+   ],
+   "usos": [
+    "M7.3d",
+    "M7.6a"
+   ]
+  },
+  "red-teaming": {
+   "termino": "Red teaming",
+   "modulo": "M7",
+   "leccion": "M7.6a",
+   "def": "Una prueba en la que se intenta engañar a propósito a un sistema antes de publicarlo, para encontrar y corregir sus fallas. Las guías de desarrollo seguro piden publicar solo después de pruebas como esta. (National Cyber Security Centre et al., 2023)",
+   "ejemplo": "Antes de publicar un asistente para trámites, el equipo hace una prueba en la que intenta engañarlo a propósito y corrige lo que encuentra.",
+   "relacionados": [
+    "modelar-amenazas",
+    "adversarios"
+   ],
+   "fuentes": [
+    "NCSC-SEC"
+   ],
+   "usos": [
+    "M7.6a"
+   ]
+  },
+  "c2pa": {
+   "termino": "Procedencia del contenido (C2PA)",
+   "modulo": "M7",
+   "leccion": "M7.4a",
+   "def": "Un estándar abierto que agrega a un archivo «credenciales de contenido»: de dónde viene y qué ediciones tuvo. No dice si el contenido es verdadero, y no tenerlas no prueba que algo sea falso. (Coalition for Content Provenance and Authenticity, s. f.)",
+   "ejemplo": "",
+   "relacionados": [
+    "deepfake",
+    "lectura-lateral",
+    "metadatos"
+   ],
+   "fuentes": [
+    "C2PA"
+   ],
+   "usos": [
+    "M7.4a"
+   ]
+  },
+  "linea-base": {
+   "termino": "Línea de base",
+   "modulo": "M8",
+   "leccion": "M8.4b",
+   "def": "Cómo estaba el servicio antes del proyecto. Hace falta para poder medir si el proyecto funcionó.",
+   "ejemplo": "Línea de base: los reclamos tardan 15 días en derivarse. Meta: 5 días en tres meses, sin bajar la satisfacción ni aumentar los errores de derivación.",
+   "relacionados": [
+    "piloto"
+   ],
+   "fuentes": [],
+   "usos": [
+    "M8.4b"
+   ]
+  },
+  "viabilidad": {
+   "termino": "Viabilidad: precondición, complejidad y sostenimiento",
+   "modulo": "M8",
+   "leccion": "M8.1b",
+   "def": "Los tres momentos con los que el mapa de viabilidad de RIL compara soluciones de IA para gobiernos locales: qué precondiciones piden, qué tan complejo es implementarlas y qué exige sostenerlas. (RIL, 2026b)",
+   "ejemplo": "",
+   "relacionados": [
+    "piloto",
+    "costo-total"
+   ],
+   "fuentes": [
+    "RIL-MAPA"
+   ],
+   "usos": [
+    "M8.1b"
+   ]
+  },
+  "ciclo-vida": {
+   "termino": "Ciclo de vida",
+   "modulo": "M8",
+   "leccion": "M8.2a",
+   "def": "Las etapas de un sistema de IA, que no termina al instalarse: diseño, desarrollo, despliegue y operación, hasta el retiro seguro del sistema. Los riesgos se gestionan en todas. (National Cyber Security Centre et al., 2023; National Institute of Standards and Technology, 2023)",
+   "ejemplo": "",
+   "relacionados": [
+    "piloto",
+    "nist-rmf"
+   ],
+   "fuentes": [
+    "NCSC-SEC",
+    "RMF"
+   ],
+   "usos": [
+    "M4.1a",
+    "M6.5a",
+    "M7.6a",
+    "M8.2a",
+    "M8.4a"
+   ]
+  },
+  "piloto": {
+   "termino": "Piloto",
+   "modulo": "M8",
+   "leccion": "M8.2b",
+   "def": "Una prueba en pequeño: un problema prioritario, un piloto acotado con revisión humana y una meta medible. Al terminar se decide si corresponde escalar, ajustar o detener. (RIL, 2026a)",
+   "ejemplo": "Un piloto de tres meses en una sola oficina, con la meta de bajar el tiempo de derivación de reclamos de 15 a 5 días y revisión humana de cada derivación.",
+   "relacionados": [
+    "linea-base",
+    "sandbox",
+    "ciclo-vida"
+   ],
+   "fuentes": [
+    "RIL-MAN"
+   ],
+   "usos": [
+    "M8.2b"
+   ]
+  },
+  "lock-in": {
+   "termino": "Dependencia del proveedor (lock-in)",
+   "modulo": "M8",
+   "leccion": "M8.3a",
+   "def": "Quedar atado a un proveedor del que cuesta salir. Se evita antes de firmar: que la plataforma permita integrar distintos modelos, use estándares abiertos, deje llevarse los datos y configuraciones, y registre sus acciones. (RIL, 2026a)",
+   "ejemplo": "",
+   "relacionados": [
+    "portabilidad",
+    "costo-total",
+    "autonomia-digital"
+   ],
+   "fuentes": [
+    "RIL-MAN"
+   ],
+   "usos": [
+    "M8.3a"
+   ]
+  },
+  "portabilidad": {
+   "termino": "Portabilidad de los datos",
+   "modulo": "M8",
+   "leccion": "M8.3b",
+   "def": "Poder llevarse los datos para cambiar de proveedor. Es una de las cláusulas que no pueden faltar en una compra de IA, junto con la auditoría y las condiciones de salida. (RIL, 2026a)",
+   "ejemplo": "",
+   "relacionados": [
+    "lock-in",
+    "costo-total"
+   ],
+   "fuentes": [
+    "RIL-MAN"
+   ],
+   "usos": [
+    "M8.3a",
+    "M8.3b"
+   ]
+  },
+  "matriz": {
+   "termino": "Matriz de riesgo y control",
+   "modulo": "M8",
+   "leccion": "M8.4a",
+   "def": "Una herramienta del manual de RIL que ubica cada uso en un nivel de riesgo, con sus controles. Bajo (redactar, resumir, traducir): sin datos personales y revisar antes de publicar. Medio (priorizar reclamos, clasificar expedientes): fuentes trazables y validar con una persona. Alto (beneficios, sanciones, inspecciones): sin resolución automática y con decisión humana. (RIL, 2026a)",
+   "ejemplo": "",
+   "relacionados": [
+    "alto-riesgo",
+    "aia",
+    "revision-humana"
+   ],
+   "fuentes": [
+    "RIL-MAN"
+   ],
+   "usos": [
+    "M8.4a"
+   ]
+  },
+  "aia": {
+   "termino": "Evaluación de impacto algorítmico",
+   "modulo": "M8",
+   "leccion": "M8.4a",
+   "def": "Un cuestionario obligatorio en Canadá para los sistemas de decisión automatizada. Ubica al sistema en un nivel de impacto, de I a IV, y ese nivel define qué controles se exigen. Se completa al comienzo del diseño y antes de la puesta en producción, y sus resultados se publican. (Gobierno de Canadá, s. f.)",
+   "ejemplo": "",
+   "relacionados": [
+    "evaluacion-impacto",
+    "matriz"
+   ],
+   "fuentes": [
+    "AIA"
+   ],
+   "usos": [
+    "M8.4a"
+   ]
+  }
+ },
  "referencias": {
   "ASO": {
    "apa": "Narayanan, A. y Kapoor, S. (2024). *AI snake oil: What artificial intelligence can do, what it can't, and how to tell the difference*. Princeton University Press.",
